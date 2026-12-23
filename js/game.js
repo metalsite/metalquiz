@@ -5,7 +5,7 @@ const screens = ["homeScreen","gameScreen","resultScreen","rankingScreen","revie
 let selectedLevel = 1, gameSize = 15;
 let deck = [], current = 0, score = 0, lives = 3, correct = 0, wrong = 0;
 let timer = 20, timerId = null, locked = false, soundOn = true, audioCtx = null;
-let answersLog = [], hintUsed = false;
+let answersLog = [], hintUsed = false, pendingGlobalScore = null;
 
 const seenKey = (level) => `metalquiz_seen_level_${level}`;
 function getSeen(level){ try{ return new Set(JSON.parse(localStorage.getItem(seenKey(level))||"[]")); }catch(e){ return new Set(); } }
@@ -156,6 +156,9 @@ function saveRanking(){
 
 function finishGame(){
   clearInterval(timerId); saveRanking(); showScreen("resultScreen");
+  pendingGlobalScore = {score, correct, total:deck.length, level:selectedLevel, size:gameSize};
+  const saveBtn = $("saveGlobalButton");
+  if(saveBtn){ saveBtn.disabled = false; }
   $("finalScore").textContent = String(score).padStart(4,"0");
   $("correctCount").textContent = correct; $("wrongCount").textContent = wrong;
   $("accuracyValue").textContent = `${Math.round(correct/Math.max(1,correct+wrong)*100)}%`;
@@ -199,9 +202,22 @@ function renderReview(){
 
 $("startButton").addEventListener("click", startGame);
 $("againButton").addEventListener("click", startGame);
+$("saveGlobalButton").addEventListener("click", async ()=>{
+  if(!pendingGlobalScore || !window.__mqSaveScore) return;
+  const btn = $("saveGlobalButton"); btn.disabled = true; btn.textContent = "GRAVANDO...";
+  try{
+    const saved = await window.__mqSaveScore(pendingGlobalScore);
+    if(saved){ btn.textContent = "PONTUAÇÃO GRAVADA ✓"; pendingGlobalScore = null; toast("Você entrou para o ranking global!"); if(window.__mqLoadGlobal) window.__mqLoadGlobal(); }
+    else { btn.disabled = false; btn.textContent = "ENTRAR COM GOOGLE E GRAVAR"; }
+  }catch(e){
+    console.warn("Ranking global:", e);
+    btn.disabled = false; btn.textContent = "ENTRAR COM GOOGLE E GRAVAR";
+    toast("Login cancelado ou falhou. Sua pontuação local está salva.");
+  }
+});
 $("nextButton").addEventListener("click", nextQuestion);
 $("hintButton").addEventListener("click", useHint);
-$("rankingButton").addEventListener("click", ()=>{ renderRanking(); showScreen("rankingScreen"); });
+$("rankingButton").addEventListener("click", ()=>{ renderRanking(); if(window.__mqLoadGlobal) window.__mqLoadGlobal(); showScreen("rankingScreen"); });
 $("reviewButton").addEventListener("click", ()=>{ renderReview(); showScreen("reviewScreen"); });
 $("homeButton").addEventListener("click", ()=>showScreen("homeScreen"));
 $("brandHome").addEventListener("click", (e)=>{ e.preventDefault(); clearInterval(timerId); showScreen("homeScreen"); });
