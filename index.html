@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="Metal Quiz — quiz de rock, metal e subculturas em 5 níveis, com centenas de perguntas e sem repetição entre partidas.">
+<title>METAL QUIZ — Rock, Metal e Subculturas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Metal+Mania&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="vignette"></div>
+<header class="topbar">
+  <a class="brand" href="#" id="brandHome" aria-label="Metal Quiz início"><span class="brand-mark">✠</span> METAL <b>QUIZ</b></a>
+  <div class="top-actions">
+    <span class="system-status"><i></i> <span id="bankStatus">BANCO CARREGANDO</span></span>
+    <button class="icon-button" id="soundToggle" aria-label="Alternar efeitos sonoros" title="Som ligado/desligado">♫</button>
+  </div>
+</header>
+
+<main class="shell">
+  <section id="homeScreen" class="screen active">
+    <p class="eyebrow">ROCK · METAL · SUBCULTURAS // 5 NÍVEIS</p>
+    <h1>METAL<br><span>QUIZ</span></h1>
+    <p class="hero-sub">15 perguntas. 3 vidas. Nenhuma repetição.</p>
+    <p class="intro">Do rock'n'roll ao deathcore: bandas, álbuns, cenas, gêneros, subgêneros e as subculturas que cercam a música pesada. O jogo lembra as perguntas que você já viu e só recicla o banco quando ele esgota.</p>
+
+    <h2 class="section-title">ESCOLHA O NÍVEL</h2>
+    <div id="levelGrid" class="level-grid"></div>
+
+    <h2 class="section-title">TAMANHO DA PARTIDA</h2>
+    <div class="mode-row" id="modeRow">
+      <button class="mode-button" data-size="10">RÁPIDO<br><strong>10</strong></button>
+      <button class="mode-button selected" data-size="15">CLÁSSICO<br><strong>15</strong></button>
+      <button class="mode-button" data-size="30">MARATONA<br><strong>30</strong></button>
+    </div>
+
+    <div class="hero-buttons">
+      <button class="primary-button" id="startButton">INICIAR PARTIDA <span>▶</span></button>
+      <button class="secondary-button" id="rankingButton">RANKING <span>↗</span></button>
+    </div>
+    <div class="feature-strip">
+      <div><strong id="totalQuestions">—</strong><small>PERGUNTAS NO BANCO</small></div>
+      <div><strong>05</strong><small>NÍVEIS</small></div>
+      <div><strong>03</strong><small>VIDAS</small></div>
+      <div><strong>0</strong><small>REPETIÇÕES ATÉ ESGOTAR</small></div>
+    </div>
+    <div class="home-footer"><span>OLD SCHOOL SPIRIT</span><span>NO GENRE LIMITS // ONLY KNOWLEDGE</span><span>V. 2.0</span></div>
+  </section>
+
+  <section id="gameScreen" class="screen">
+    <div class="game-head">
+      <div><p class="eyebrow">DESAFIO EM ANDAMENTO</p><h2 id="levelName">NÍVEL 1</h2></div>
+      <div class="game-stats">
+        <div class="stat"><small>PONTOS</small><strong id="scoreValue">0000</strong></div>
+        <div class="stat"><small>VIDAS</small><strong id="livesValue" class="lives">♥ ♥ ♥</strong></div>
+        <div class="stat"><small>TEMPO</small><strong id="timerValue">20</strong></div>
+      </div>
+    </div>
+    <div class="progress-track"><div id="progressBar"></div></div>
+    <div class="question-meta"><span id="questionCounter">PERGUNTA 01 / 15</span><span id="genreLabel">GÊNERO</span><span id="categoryLabel">CATEGORIA</span></div>
+    <article class="question-panel">
+      <p class="eyebrow">IDENTIFIQUE O FATO</p>
+      <h3 id="questionText">Carregando pergunta...</h3>
+      <div id="answerGrid" class="answer-grid"></div>
+      <div id="feedbackBox" class="feedback-box" aria-live="polite"></div>
+      <div class="game-actions">
+        <button class="secondary-button" id="hintButton">DICA (ELIMINA 2)</button>
+        <button class="primary-button" id="nextButton" disabled>PRÓXIMA ▶</button>
+      </div>
+    </article>
+  </section>
+
+  <section id="resultScreen" class="screen">
+    <p class="eyebrow">RESULTADO</p>
+    <h2 id="resultTitle" class="result-title">SUA MARCA</h2>
+    <p id="resultMessage" class="intro"></p>
+    <div class="feature-strip">
+      <div><strong id="finalScore">0000</strong><small>PONTOS</small></div>
+      <div><strong id="correctCount">0</strong><small>ACERTOS</small></div>
+      <div><strong id="wrongCount">0</strong><small>ERROS</small></div>
+      <div><strong id="accuracyValue">0%</strong><small>PRECISÃO</small></div>
+    </div>
+    <p class="intro" id="bankProgress"></p>
+    <div class="hero-buttons">
+      <button class="primary-button" id="againButton">JOGAR DE NOVO ▶</button>
+      <button class="secondary-button" id="reviewButton">REVISAR RESPOSTAS</button>
+      <button class="secondary-button" id="homeButton">INÍCIO</button>
+    </div>
+  </section>
+
+  <section id="rankingScreen" class="screen">
+    <p class="eyebrow">RANKING LOCAL</p>
+    <h2 class="result-title">SUAS MELHORES MARCAS</h2>
+    <div id="rankingList" class="ranking-list"></div>
+    <div class="hero-buttons"><button class="secondary-button" data-home>VOLTAR</button></div>
+  </section>
+
+  <section id="reviewScreen" class="screen">
+    <p class="eyebrow">REVISÃO</p>
+    <h2 class="result-title">RESPOSTAS DA PARTIDA</h2>
+    <div id="reviewList" class="review-list"></div>
+    <div class="hero-buttons"><button class="secondary-button" data-home>VOLTAR</button></div>
+  </section>
+</main>
+<div id="toast" class="toast" role="status"></div>
+<script type="module" src="js/game.js"></script>
+</body>
+</html>
