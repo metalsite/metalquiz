@@ -85,6 +85,14 @@
       <div><strong id="accuracyValue">0%</strong><small>PRECISÃO</small></div>
     </div>
     <p class="intro" id="bankProgress"></p>
+    <div class="question-panel" id="rankingPrompt">
+      <p class="eyebrow">RANKING GLOBAL</p>
+      <h3 style="margin:.2rem 0 .6rem">Quer entrar para o ranking global?</h3>
+      <p class="intro" id="rankingPromptText">O jogo é livre, sem login. Só se quiser gravar esta pontuação no Top 20 é que você entra com sua conta Google.</p>
+      <div class="hero-buttons" style="margin:.8rem 0 0">
+        <button class="primary-button" id="saveGlobalButton">ENTRAR COM GOOGLE E GRAVAR</button>
+      </div>
+    </div>
     <div class="hero-buttons">
       <button class="primary-button" id="againButton">JOGAR DE NOVO ▶</button>
       <button class="secondary-button" id="reviewButton">REVISAR RESPOSTAS</button>
@@ -93,8 +101,11 @@
   </section>
 
   <section id="rankingScreen" class="screen">
-    <p class="eyebrow">RANKING LOCAL</p>
-    <h2 class="result-title">SUAS MELHORES MARCAS</h2>
+    <p class="eyebrow">RANKING GLOBAL</p>
+    <h2 class="result-title">TOP 20 DO MUNDO</h2>
+    <p class="intro">O acesso ao jogo é livre, sem login. Quem quiser, grava a pontuação aqui ao fim da partida entrando com a conta Google.</p>
+    <div id="globalRankingList" class="ranking-list"></div>
+    <h2 class="section-title">SUAS MELHORES MARCAS NESTE APARELHO</h2>
     <div id="rankingList" class="ranking-list"></div>
     <div class="hero-buttons"><button class="secondary-button" data-home>VOLTAR</button></div>
   </section>
@@ -108,5 +119,6 @@
 </main>
 <div id="toast" class="toast" role="status"></div>
 <script type="module" src="js/game.js"></script>
+<script type="module" src="js/ranking.js"></script>
 </body>
 </html>
