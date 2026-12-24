@@ -1,4 +1,4 @@
-// Banco de perguntas do Metal Quiz — fase 1: 300 perguntas (60 por nível). Meta fase 2: 600.
+// Banco de perguntas do Metal Quiz — 323 perguntas (níveis: 60/64/69/67/63), incluindo 23 do Death Metal Quiz original. Meta fase 2: 600.
 export const LEVELS = [
  {
   "level": 1,
@@ -1829,6 +1829,66 @@ export const QUESTIONS = [
  },
  {
   "a": [
+   "Possessed",
+   "Autopsy",
+   "Immolation",
+   "Incantation"
+  ],
+  "category": "História",
+  "correct": 0,
+  "explanation": "Possessed lançou Seven Churches em 1985. O disco é frequentemente apontado como uma obra pioneira na transição do thrash extremo para o Death Metal.",
+  "genre": "Death Metal",
+  "level": 2,
+  "q": "Qual banda norte-americana lançou o álbum “Seven Churches” em 1985, influenciando a formação do Death Metal?",
+  "id": "L2-061"
+ },
+ {
+  "a": [
+   "Ritmos simples e repetitivos",
+   "Estruturas complexas e execução instrumental virtuosa",
+   "Uso exclusivo de sintetizadores",
+   "Vocais predominantemente limpos"
+  ],
+  "category": "Subgêneros",
+  "correct": 1,
+  "explanation": "O Technical Death Metal costuma explorar mudanças rítmicas, estruturas elaboradas, precisão instrumental e alto grau de virtuosismo.",
+  "genre": "Death Metal",
+  "level": 2,
+  "q": "Qual característica é mais associada ao Technical Death Metal?",
+  "id": "L2-062"
+ },
+ {
+  "a": [
+   "Frank Mullen",
+   "George “Corpsegrinder” Fisher",
+   "David Vincent",
+   "Mike DiSalvo"
+  ],
+  "category": "Vocalista",
+  "correct": 1,
+  "explanation": "George “Corpsegrinder” Fisher entrou no Cannibal Corpse em 1995, estreando em Vile (1996).",
+  "genre": "Death Metal",
+  "level": 2,
+  "q": "Qual vocalista é conhecido por sua atuação no Cannibal Corpse a partir de 1995, substituindo Chris Barnes?",
+  "id": "L2-063"
+ },
+ {
+  "a": [
+   "Erik Rutan",
+   "Trey Azagthoth",
+   "James Murphy",
+   "Pat O’Brien"
+  ],
+  "category": "Músicos",
+  "correct": 1,
+  "explanation": "Trey Azagthoth é o guitarrista fundador do Morbid Angel e uma figura central na identidade musical da banda.",
+  "genre": "Death Metal",
+  "level": 2,
+  "q": "Qual guitarrista é o principal fundador e compositor associado ao Morbid Angel?",
+  "id": "L2-064"
+ },
+ {
+  "a": [
    "Left Hand Path",
    "Wolverine Blues",
    "Morning Star",
@@ -2726,6 +2786,141 @@ export const QUESTIONS = [
   "level": 3,
   "q": "O Morrisound Recording, estúdio lendário do death metal, ficava em qual cidade da Flórida?",
   "id": "L3-060"
+ },
+ {
+  "a": [
+   "Suffocation",
+   "Cryptopsy",
+   "Dying Fetus",
+   "Disgorge"
+  ],
+  "category": "Álbuns",
+  "correct": 0,
+  "explanation": "Effigy of the Forgotten é o álbum de estreia do Suffocation, conhecido pela combinação de brutalidade, técnica e breakdowns.",
+  "genre": "Brutal death metal",
+  "level": 3,
+  "q": "Qual banda lançou “Effigy of the Forgotten” em 1991, álbum fundamental para o Brutal Death Metal?",
+  "id": "L3-061"
+ },
+ {
+  "a": [
+   "Guitarras com timbre serrilhado e saturado",
+   "Uso predominante de blast beats eletrônicos",
+   "Afinação limpa e guitarras acústicas",
+   "Vocais operísticos"
+  ],
+  "category": "Características",
+  "correct": 0,
+  "explanation": "O timbre de guitarra serrilhado, frequentemente associado ao pedal Boss HM-2, tornou-se uma marca da cena sueca.",
+  "genre": "Death metal sueco",
+  "level": 3,
+  "q": "O chamado Swedish Death Metal clássico é especialmente associado a qual característica sonora?",
+  "id": "L3-062"
+ },
+ {
+  "a": [
+   "Krisiun",
+   "Sarcófago",
+   "Ratos de Porão",
+   "Sepultura"
+  ],
+  "category": "Álbuns",
+  "correct": 1,
+  "explanation": "Sarcófago lançou The Laws of Scourge em 1991, incorporando uma abordagem mais técnica e polida sem abandonar sua identidade extrema.",
+  "genre": "Death metal brasileiro",
+  "level": 3,
+  "q": "Qual banda brasileira lançou “The Laws of Scourge” em 1991?",
+  "id": "L3-063"
+ },
+ {
+  "a": [
+   "Canadá",
+   "Estados Unidos",
+   "França",
+   "Alemanha"
+  ],
+  "category": "Origem",
+  "correct": 0,
+  "explanation": "Gorguts foi formada em Quebec, Canadá, e tornou-se conhecida por sua evolução em direção a formas altamente dissonantes e técnicas.",
+  "genre": "Death Metal",
+  "level": 3,
+  "q": "A banda Gorguts surgiu em qual país?",
+  "id": "L3-064"
+ },
+ {
+  "a": [
+   "Suffocation",
+   "Monstrosity",
+   "Malevolent Creation",
+   "Broken Hope"
+  ],
+  "category": "Álbuns",
+  "correct": 0,
+  "explanation": "Pierced from Within é o terceiro álbum de estúdio do Suffocation.",
+  "genre": "Brutal death metal",
+  "level": 3,
+  "q": "Qual banda lançou “Pierced from Within” em 1995?",
+  "id": "L3-065"
+ },
+ {
+  "a": [
+   "Cryptopsy",
+   "Origin",
+   "Decapitated",
+   "Nile"
+  ],
+  "category": "Álbuns",
+  "correct": 0,
+  "explanation": "None So Vile é o segundo álbum do Cryptopsy, frequentemente citado entre os discos mais influentes do Brutal/Technical Death Metal.",
+  "genre": "Brutal death metal",
+  "level": 3,
+  "q": "“None So Vile” (1996) é um álbum de qual banda?",
+  "id": "L3-066"
+ },
+ {
+  "a": [
+   "Bolt Thrower",
+   "Carcass",
+   "Benediction",
+   "Napalm Death"
+  ],
+  "category": "Álbuns",
+  "correct": 1,
+  "explanation": "Heartwork, do Carcass, ajudou a estabelecer uma abordagem melódica e harmonizada que influenciou o desenvolvimento do Melodic Death Metal.",
+  "genre": "Melodic death metal",
+  "level": 3,
+  "q": "Qual banda britânica lançou “Heartwork” em 1993, disco importante para a evolução do Melodic Death Metal?",
+  "id": "L3-067"
+ },
+ {
+  "a": [
+   "Fusão de Death Metal com andamento lento, peso e atmosfera sombria",
+   "Fusão de Death Metal com música eletrônica dançante",
+   "Death Metal tocado exclusivamente em alta velocidade",
+   "Uso exclusivo de vocais limpos e arranjos sinfônicos"
+  ],
+  "category": "Subgêneros",
+  "correct": 0,
+  "explanation": "Death/Doom combina vocais e riffs extremos do Death Metal com tempos lentos, densidade e atmosferas associadas ao Doom Metal.",
+  "genre": "Death/doom",
+  "level": 3,
+  "q": "Qual descrição melhor caracteriza o Death/Doom?",
+  "id": "L3-068"
+ },
+ {
+  "a": [
+   "Incantation",
+   "Immolation",
+   "Disma",
+   "Dead Congregation"
+  ],
+  "category": "Álbuns",
+  "correct": 0,
+  "explanation": "Incantation lançou Onward to Golgotha em 1992, um clássico do Death Metal sombrio e cavernoso.",
+  "genre": "Death Metal",
+  "level": 3,
+  "q": "“Onward to Golgotha” (1992) é o álbum de estreia de qual banda?",
+  "id": "L3-069"
  },
  {
   "a": [
@@ -3629,6 +3824,111 @@ export const QUESTIONS = [
  },
  {
   "a": [
+   "Earache Records",
+   "Roadrunner Records",
+   "Nuclear Blast",
+   "Peaceville Records"
+  ],
+  "category": "Selos",
+  "correct": 1,
+  "explanation": "A Roadrunner Records lançou álbuns importantes de bandas como Obituary, Deicide e Morbid Angel, ajudando a ampliar o alcance da cena.",
+  "genre": "Death metal da Flórida",
+  "level": 4,
+  "q": "Qual selo lançou diversos discos fundamentais da cena Death Metal da Flórida no fim dos anos 1980 e início dos 1990?",
+  "id": "L4-061"
+ },
+ {
+  "a": [
+   "Crystal Mountain",
+   "Zero Tolerance",
+   "Symbolic",
+   "Empty Words"
+  ],
+  "category": "Músicas",
+  "correct": 2,
+  "explanation": "A faixa-título Symbolic abre o álbum lançado em 1995.",
+  "genre": "Death Metal",
+  "level": 4,
+  "q": "Qual faixa abre o álbum “Symbolic”, do Death?",
+  "id": "L4-062"
+ },
+ {
+  "a": [
+   "Immolation",
+   "Incantation",
+   "Nile",
+   "Pestilence"
+  ],
+  "category": "Álbuns",
+  "correct": 0,
+  "explanation": "Close to a World Below é um dos álbuns mais celebrados do Immolation, conhecido por riffs dissonantes e atmosfera opressiva.",
+  "genre": "Death Metal",
+  "level": 4,
+  "q": "Qual banda lançou “Close to a World Below” em 2000?",
+  "id": "L4-063"
+ },
+ {
+  "a": [
+   "Covenant",
+   "Domination",
+   "Blessed Are the Sick",
+   "Gateways to Annihilation"
+  ],
+  "category": "Músicas",
+  "correct": 1,
+  "explanation": "Where the Slime Live aparece em Domination, lançado em 1995.",
+  "genre": "Death Metal",
+  "level": 4,
+  "q": "“Where the Slime Live” pertence a qual álbum do Morbid Angel?",
+  "id": "L4-064"
+ },
+ {
+  "a": [
+   "Consuming Impulse",
+   "Testimony of the Ancients",
+   "Malleus Maleficarum",
+   "Spheres"
+  ],
+  "category": "Álbuns",
+  "correct": 0,
+  "explanation": "Consuming Impulse, lançado em 1989, consolidou o Pestilence com uma abordagem mais técnica do death metal, caminho que a banda aprofundaria com influências de jazz fusion nos discos seguintes.",
+  "genre": "Death metal técnico",
+  "level": 4,
+  "q": "Qual álbum do Pestilence, lançado em 1989, é reconhecido por sua abordagem técnica e influência do jazz fusion?",
+  "id": "L4-065"
+ },
+ {
+  "a": [
+   "Gene Hoglan",
+   "Sean Reinert",
+   "Pete Sandoval",
+   "Richard Christy"
+  ],
+  "category": "Músicos",
+  "correct": 1,
+  "explanation": "Sean Reinert gravou bateria em Human, álbum que também contou com Paul Masvidal, Steve Di Giorgio e Chuck Schuldiner.",
+  "genre": "Death Metal",
+  "level": 4,
+  "q": "Qual baterista tocou em “Human” (1991), do Death?",
+  "id": "L4-066"
+ },
+ {
+  "a": [
+   "Earache Records",
+   "Metal Blade Records",
+   "Relapse Records",
+   "Century Media"
+  ],
+  "category": "Selos",
+  "correct": 0,
+  "explanation": "A Earache Records teve papel central na circulação internacional de importantes bandas de metal extremo, especialmente na cena britânica.",
+  "genre": "Selos e produção",
+  "level": 4,
+  "q": "Qual gravadora britânica ficou fortemente associada à divulgação internacional de bandas extremas e lançou títulos de Napalm Death, Carcass e Bolt Thrower?",
+  "id": "L4-067"
+ },
+ {
+  "a": [
    "Brighton",
    "Liverpool",
    "Blackpool",
@@ -4526,5 +4826,50 @@ export const QUESTIONS = [
   "level": 5,
   "q": "A battle jacket do metalhead, colete de jeans cheio de patches, herdou a ideia dos 'cuts' de qual cultura?",
   "id": "L5-060"
+ },
+ {
+  "a": [
+   "Suffocation",
+   "Immolation",
+   "Incantation",
+   "Internal Bleeding"
+  ],
+  "category": "Underground",
+  "correct": 0,
+  "explanation": "Suffocation desenvolveu sua linguagem extrema na cena de Nova York e circulou demos antes do álbum Effigy of the Forgotten.",
+  "genre": "Death Metal",
+  "level": 5,
+  "q": "Qual banda lançou a demo “Rehearsal 1989”, registro inicial associado ao desenvolvimento do Death Metal técnico de Nova York?",
+  "id": "L5-061"
+ },
+ {
+  "a": [
+   "Finlândia",
+   "Suécia",
+   "Noruega",
+   "Polônia"
+  ],
+  "category": "Origem",
+  "correct": 0,
+  "explanation": "Demilich foi formada na Finlândia e tornou-se cultuada pelo álbum Nespithe (1993).",
+  "genre": "Death Metal",
+  "level": 5,
+  "q": "A banda Demilich, conhecida pelo vocal extremamente grave e cavernoso, surgiu em qual país?",
+  "id": "L5-062"
+ },
+ {
+  "a": [
+   "Harmonias consonantes e refrões pop",
+   "Riffs atonais, intervalos dissonantes e atmosfera opressiva",
+   "Arranjos de cordas como elemento dominante",
+   "Estrutura fixa de verso e refrão"
+  ],
+  "category": "Subgêneros",
+  "correct": 1,
+  "explanation": "A abordagem dissonante/cavernosa enfatiza tensão harmônica, riffs pouco convencionais, timbres densos e atmosferas sombrias.",
+  "genre": "Death Metal",
+  "level": 5,
+  "q": "Qual elemento é especialmente associado ao Death Metal dissonante/cavernoso?",
+  "id": "L5-063"
  }
 ];
