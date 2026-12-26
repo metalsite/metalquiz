@@ -178,6 +178,7 @@ function renderRanking(){
   let ranking = [];
   try{ ranking = JSON.parse(localStorage.getItem("metalquiz_ranking")||"[]"); }catch(e){}
   const list = $("rankingList"); list.innerHTML = "";
+  const clearBtn = $("clearLocalRankingButton"); if(clearBtn) clearBtn.hidden = !ranking.length;
   if(!ranking.length){ list.innerHTML = `<div class="ranking-item">Nenhuma partida registrada neste aparelho ainda. Jogue a primeira!</div>`; return; }
   ranking.forEach((r,i)=>{
     const d = document.createElement("div"); d.className = "ranking-item";
@@ -218,6 +219,12 @@ $("saveGlobalButton").addEventListener("click", async ()=>{
 $("nextButton").addEventListener("click", nextQuestion);
 $("hintButton").addEventListener("click", useHint);
 $("rankingButton").addEventListener("click", ()=>{ renderRanking(); if(window.__mqLoadGlobal) window.__mqLoadGlobal(); showScreen("rankingScreen"); });
+$("clearLocalRankingButton").addEventListener("click", ()=>{
+  if(!confirm("Apagar suas melhores marcas deste aparelho?")) return;
+  try{ localStorage.removeItem("metalquiz_ranking"); }catch(e){}
+  renderRanking();
+  toast("Marcas deste aparelho apagadas.");
+});
 $("reviewButton").addEventListener("click", ()=>{ renderReview(); showScreen("reviewScreen"); });
 $("homeButton").addEventListener("click", ()=>showScreen("homeScreen"));
 $("brandHome").addEventListener("click", (e)=>{ e.preventDefault(); clearInterval(timerId); showScreen("homeScreen"); });

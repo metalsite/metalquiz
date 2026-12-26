@@ -78,3 +78,5 @@ h1 span{color:var(--red2)}
 .review-item .no{color:var(--red2);font-weight:700}
 .toast{position:fixed;left:50%;bottom:1.2rem;transform:translate(-50%,20px);background:#1d1d1d;border:1px solid var(--gold);color:var(--text);padding:.7rem 1.1rem;border-radius:.7rem;opacity:0;pointer-events:none;transition:.25s;z-index:20;font-weight:600}
 .toast.show{opacity:1;transform:translate(-50%,0)}
+.danger-outline-button{background:transparent;color:var(--red2);border:1px solid var(--red2);border-radius:.7rem;padding:.8rem 1.2rem;font-family:inherit;font-weight:700;letter-spacing:.08em;font-size:.95rem;cursor:pointer;margin:.2rem 0 1rem;max-width:100%}
+.danger-outline-button:hover{background:rgba(180,20,20,.12)}
