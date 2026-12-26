@@ -1,4 +1,4 @@
-// Banco de perguntas do Metal Quiz — 630 perguntas (126 por nível), expansão horária +10/hora sem limite desde 26/12/2026.
+// Banco de perguntas do Metal Quiz — 640 perguntas (128 por nível), expansão horária +10/hora sem limite desde 26/12/2026.
 export const LEVELS = [
  {
   "level": 1,
@@ -1919,6 +1919,36 @@ export const QUESTIONS = [
 },
 {
  "a": [
+  "Eliminator",
+  "Tres Hombres",
+  "Degüello",
+  "Afterburner"
+ ],
+ "category": "Álbuns",
+ "correct": 1,
+ "explanation": "'La Grange' saiu em 'Tres Hombres' (1973), terceiro álbum do ZZ Top.",
+ "genre": "Blues rock",
+ "id": "L1-127",
+ "level": 1,
+ "q": "O clássico 'La Grange', do ZZ Top, foi lançado em qual álbum de 1973?"
+},
+{
+ "a": [
+  "Journey",
+  "Styx",
+  "Foreigner",
+  "Boston"
+ ],
+ "category": "Músicas",
+ "correct": 2,
+ "explanation": "'Juke Box Hero' (1981) é do Foreigner, do álbum '4'.",
+ "genre": "Rock clássico",
+ "id": "L1-128",
+ "level": 1,
+ "q": "'Juke Box Hero' (1981), sobre um garoto que sonha virar estrela do rock, é de qual banda?"
+},
+{
+ "a": [
   "Judas Priest",
   "Saxon",
   "Iron Maiden",
@@ -3806,6 +3836,36 @@ export const QUESTIONS = [
  "id": "L2-126",
  "level": 2,
  "q": "Quem é o vocalista e baixista do Sodom, banda alemã de thrash de 'Agent Orange' (1989)?"
+},
+{
+ "a": [
+  "Death Angel",
+  "Exodus",
+  "Testament",
+  "Forbidden"
+ ],
+ "category": "Álbuns",
+ "correct": 0,
+ "explanation": "'The Ultra-Violence' (1987) é a estreia do Death Angel, banda da Bay Area.",
+ "genre": "Thrash Metal",
+ "id": "L2-127",
+ "level": 2,
+ "q": "'The Ultra-Violence' (1987), estreia gravada por uma banda bem jovem da Bay Area, é de qual grupo?"
+},
+{
+ "a": [
+  "Dimension Hatröss",
+  "Killing Technology",
+  "Nothingface",
+  "Angel Rat"
+ ],
+ "category": "Álbuns",
+ "correct": 1,
+ "explanation": "'Killing Technology' (1987) é o terceiro álbum do Voivod, marco do thrash sci-fi.",
+ "genre": "Thrash progressivo",
+ "id": "L2-128",
+ "level": 2,
+ "q": "Qual álbum de 1987 do Voivod consolidou o thrash sci-fi da banda canadense?"
 },
 {
  "a": [
@@ -5699,6 +5759,36 @@ export const QUESTIONS = [
 },
 {
  "a": [
+  "Ulcerate",
+  "Portal",
+  "Gorguts",
+  "Artificial Brain"
+ ],
+ "category": "Álbuns",
+ "correct": 1,
+ "explanation": "'Vexovoid' (2013) é do Portal, banda australiana de death metal dissonante.",
+ "genre": "Death metal dissonante",
+ "id": "L3-127",
+ "level": 3,
+ "q": "'Vexovoid' (2013), death metal dissonante e labiríntico, é de qual banda australiana?"
+},
+{
+ "a": [
+  "Deathspell Omega",
+  "Blut aus Nord",
+  "Belenos",
+  "Mütiilation"
+ ],
+ "category": "Álbuns",
+ "correct": 1,
+ "explanation": "'Memoria Vetusta I – Fathers of the Icy Age' (1996) é do Blut aus Nord, da França.",
+ "genre": "Black metal atmosférico",
+ "id": "L3-128",
+ "level": 3,
+ "q": "'Memoria Vetusta I – Fathers of the Icy Age' (1996) é clássico de qual banda francesa de black metal?"
+},
+{
+ "a": [
   "1968",
   "1970",
   "1972",
@@ -7589,6 +7679,36 @@ export const QUESTIONS = [
 },
 {
  "a": [
+  "Matthew Jacobson",
+  "Digby Pearson",
+  "Markus Staiger",
+  "Monte Conner"
+ ],
+ "category": "Selos",
+ "correct": 0,
+ "explanation": "A Relapse Records foi fundada em 1990 por Matthew Jacobson, nos Estados Unidos.",
+ "genre": "Selos e indústria",
+ "id": "L4-127",
+ "level": 4,
+ "q": "Quem fundou a Relapse Records, selo americano de metal extremo, em 1990?"
+},
+{
+ "a": [
+  "Hammy",
+  "Michael Berberian",
+  "Robert Kampf",
+  "Brian Slagel"
+ ],
+ "category": "Selos",
+ "correct": 1,
+ "explanation": "A Season of Mist foi fundada em 1996 por Michael Berberian, na França.",
+ "genre": "Selos e indústria",
+ "id": "L4-128",
+ "level": 4,
+ "q": "Quem fundou a Season of Mist, selo francês de metal, em 1996?"
+},
+{
+ "a": [
   "Brighton",
   "Liverpool",
   "Blackpool",
@@ -9476,5 +9596,35 @@ export const QUESTIONS = [
  "id": "L5-126",
  "level": 5,
  "q": "O Obscene Extreme, festival tcheco de grindcore e metal extremo, acontece em qual cidade?"
+},
+{
+ "a": [
+  "Tampere",
+  "Turku",
+  "Helsinque",
+  "Oulu"
+ ],
+ "category": "Festivais",
+ "correct": 2,
+ "explanation": "O Tuska Open Air acontece em Helsinque, capital da Finlândia, desde 1998.",
+ "genre": "Festivais e cultura",
+ "id": "L5-127",
+ "level": 5,
+ "q": "O Tuska Open Air, festival finlandês de metal, acontece em qual cidade?"
+},
+{
+ "a": [
+  "Catton Park",
+  "Donington Park",
+  "Knebworth",
+  "Milton Keynes Bowl"
+ ],
+ "category": "Festivais",
+ "correct": 0,
+ "explanation": "O Bloodstock Open Air acontece em Catton Park, em Derbyshire, na Inglaterra.",
+ "genre": "Festivais e cultura",
+ "id": "L5-128",
+ "level": 5,
+ "q": "O Bloodstock Open Air, festival inglês de metal, acontece em qual local?"
 }
 ];

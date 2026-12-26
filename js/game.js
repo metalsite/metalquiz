@@ -1,4 +1,4 @@
-import { QUESTIONS, LEVELS } from "./questions.js?v=3.3";
+import { QUESTIONS, LEVELS } from "./questions.js?v=3.4";
 
 const $ = (id) => document.getElementById(id);
 const screens = ["homeScreen","gameScreen","resultScreen","rankingScreen","reviewScreen"];
