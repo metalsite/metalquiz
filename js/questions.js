@@ -1,4 +1,4 @@
-// Banco de perguntas do Metal Quiz — 610 perguntas (122 por nível), expansão horária +10/hora sem limite desde 26/12/2026.
+// Banco de perguntas do Metal Quiz — 620 perguntas (124 por nível), expansão horária +10/hora sem limite desde 26/12/2026.
 export const LEVELS = [
  {
   "level": 1,
@@ -1859,6 +1859,36 @@ export const QUESTIONS = [
  },
  {
   "a": [
+   "Eric Clapton",
+   "Mark Knopfler",
+   "David Gilmour",
+   "Brian May"
+  ],
+  "category": "Músicos",
+  "correct": 1,
+  "explanation": "Mark Knopfler é o vocalista e guitarrista do Dire Straits, autor de 'Sultans of Swing' (1978).",
+  "genre": "Rock clássico",
+  "level": 1,
+  "q": "Quem é o vocalista e guitarrista do Dire Straits, banda de 'Sultans of Swing'?",
+  "id": "L1-123"
+ },
+ {
+  "a": [
+   "Banjo",
+   "Ukulele",
+   "Mandolim",
+   "Cítara"
+  ],
+  "category": "Música",
+  "correct": 2,
+  "explanation": "O riff principal de 'Losing My Religion' (1991), do R.E.M., é tocado por Peter Buck no mandolim.",
+  "genre": "Rock alternativo",
+  "level": 1,
+  "q": "Qual instrumento de cordas comanda o riff de 'Losing My Religion', do R.E.M.?",
+  "id": "L1-124"
+ },
+ {
+  "a": [
    "Judas Priest",
    "Saxon",
    "Iron Maiden",
@@ -3686,6 +3716,36 @@ export const QUESTIONS = [
   "level": 2,
   "q": "Quem é o líder e vocalista por trás dos personagens Papa Emeritus, da banda Ghost?",
   "id": "L2-122"
+ },
+ {
+  "a": [
+   "Drácula",
+   "Frankenstein",
+   "Dom Quixote",
+   "Moby Dick"
+  ],
+  "category": "Álbuns",
+  "correct": 3,
+  "explanation": "'Leviathan' (2004), do Mastodon, é um álbum conceitual inspirado em 'Moby Dick', de Herman Melville.",
+  "genre": "Sludge/Prog Metal",
+  "level": 2,
+  "q": "O álbum 'Leviathan' (2004), do Mastodon, foi inspirado em qual romance clássico sobre uma baleia branca?",
+  "id": "L2-123"
+ },
+ {
+  "a": [
+   "The Dillinger Escape Plan",
+   "Converge",
+   "Botch",
+   "Coalesce"
+  ],
+  "category": "Álbuns",
+  "correct": 0,
+  "explanation": "'Calculating Infinity' (1999), do The Dillinger Escape Plan, é um marco do mathcore.",
+  "genre": "Mathcore",
+  "level": 2,
+  "q": "'Calculating Infinity' (1999), marco do mathcore, é o álbum de estreia de qual banda americana?",
+  "id": "L2-124"
  },
  {
   "a": [
@@ -5519,6 +5579,36 @@ export const QUESTIONS = [
  },
  {
   "a": [
+   "Holanda",
+   "Bélgica",
+   "Alemanha",
+   "França"
+  ],
+  "category": "Cenas regionais",
+  "correct": 1,
+  "explanation": "O Amenra surgiu em Kortrijk, na Bélgica, e é referência do post-metal/sludge atmosférico com álbuns da série 'Mass'.",
+  "genre": "Post-metal",
+  "level": 3,
+  "q": "A banda Amenra, da série de álbuns 'Mass', surgiu em qual país europeu?",
+  "id": "L3-123"
+ },
+ {
+  "a": [
+   "Insomnium",
+   "Kalmah",
+   "Oranssi Pazuzu",
+   "Swallow the Sun"
+  ],
+  "category": "Álbuns",
+  "correct": 2,
+  "explanation": "'Mestarin kynsi' (2020) é do Oranssi Pazuzu, banda finlandesa que mistura black metal e psicodelia.",
+  "genre": "Black metal psicodélico",
+  "level": 3,
+  "q": "'Mestarin kynsi' (2020), que mistura black metal e psicodelia, é de qual banda finlandesa?",
+  "id": "L3-124"
+ },
+ {
+  "a": [
    "1968",
    "1970",
    "1972",
@@ -7349,6 +7439,36 @@ export const QUESTIONS = [
  },
  {
   "a": [
+   "Storm Thorgerson",
+   "Roger Dean",
+   "Derek Riggs",
+   "Travis Smith"
+  ],
+  "category": "Capas",
+  "correct": 3,
+  "explanation": "Travis Smith assinou capas e artes clássicas de bandas como Opeth, Katatonia e Anathema.",
+  "genre": "Selos e produção",
+  "level": 4,
+  "q": "Qual designer gráfico assinou capas clássicas de Opeth, Katatonia e Anathema?",
+  "id": "L4-123"
+ },
+ {
+  "a": [
+   "Paul 'Hammy' Halmshaw",
+   "Digby Pearson",
+   "Markus Staiger",
+   "Monte Conner"
+  ],
+  "category": "Selo",
+  "correct": 0,
+  "explanation": "Paul 'Hammy' Halmshaw fundou a Peaceville Records em 1987, selo de Paradise Lost, My Dying Bride e Anathema.",
+  "genre": "Selos e produção",
+  "level": 4,
+  "q": "Quem fundou a Peaceville Records, selo inglês de Paradise Lost e My Dying Bride?",
+  "id": "L4-124"
+ },
+ {
+  "a": [
    "Brighton",
    "Liverpool",
    "Blackpool",
@@ -9176,5 +9296,35 @@ export const QUESTIONS = [
   "level": 5,
   "q": "O festival 70000 Tons of Metal acontece em qual tipo de local?",
   "id": "L5-122"
+ },
+ {
+  "a": [
+   "Amsterdã",
+   "Tilburg",
+   "Roterdã",
+   "Utrecht"
+  ],
+  "category": "Festivais",
+  "correct": 1,
+  "explanation": "O Roadburn Festival acontece em Tilburg, nos Países Baixos, centrado no complexo 013.",
+  "genre": "Festivais e cultura",
+  "level": 5,
+  "q": "O Roadburn Festival, referência do metal experimental e psicodélico, acontece em qual cidade dos Países Baixos?",
+  "id": "L5-123"
+ },
+ {
+  "a": [
+   "Barcelona",
+   "Madri",
+   "Viveiro",
+   "Bilbao"
+  ],
+  "category": "Festivais",
+  "correct": 2,
+  "explanation": "O Resurrection Fest acontece em Viveiro, na Galiza, Espanha, desde 2006.",
+  "genre": "Festivais e cultura",
+  "level": 5,
+  "q": "O Resurrection Fest, grande festival espanhol de metal e hardcore, acontece em qual cidade da Galiza?",
+  "id": "L5-124"
  }
 ];
