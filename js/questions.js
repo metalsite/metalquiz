@@ -1,4 +1,4 @@
-// Banco de perguntas do Metal Quiz — 640 perguntas (128 por nível), expansão horária +10/hora sem limite desde 26/12/2026.
+// Banco de perguntas do Metal Quiz — 650 perguntas (130 por nível), expansão horária +10/hora sem limite desde 26/12/2026.
 export const LEVELS = [
  {
   "level": 1,
@@ -1949,6 +1949,36 @@ export const QUESTIONS = [
 },
 {
  "a": [
+  "A Day at the Races",
+  "A Night at the Opera",
+  "Sheer Heart Attack",
+  "News of the World"
+ ],
+ "category": "Álbuns",
+ "correct": 1,
+ "explanation": "'Bohemian Rhapsody' saiu em A Night at the Opera (1975), quarto álbum do Queen.",
+ "genre": "Rock clássico",
+ "id": "L1-129",
+ "level": 1,
+ "q": "'Bohemian Rhapsody', clássico do Queen de 1975, pertence a qual álbum da banda?"
+},
+{
+ "a": [
+  "5150",
+  "OU812",
+  "1984",
+  "Fair Warning"
+ ],
+ "category": "Álbuns",
+ "correct": 2,
+ "explanation": "'Jump' abre o álbum 1984, o mais vendido da fase de David Lee Roth no Van Halen.",
+ "genre": "Hard rock",
+ "id": "L1-130",
+ "level": 1,
+ "q": "'Jump', maior sucesso do Van Halen com sintetizador, pertence a qual álbum da banda?"
+},
+{
+ "a": [
   "Judas Priest",
   "Saxon",
   "Iron Maiden",
@@ -3866,6 +3896,36 @@ export const QUESTIONS = [
  "id": "L2-128",
  "level": 2,
  "q": "Qual álbum de 1987 do Voivod consolidou o thrash sci-fi da banda canadense?"
+},
+{
+ "a": [
+  "Daron Malakian",
+  "Shavo Odadjian",
+  "John Dolmayan",
+  "Serj Tankian"
+ ],
+ "category": "Vocalista",
+ "correct": 3,
+ "explanation": "Serj Tankian é o vocalista do System of a Down, de álbuns como Toxicity (2001).",
+ "genre": "Metal alternativo",
+ "id": "L2-129",
+ "level": 2,
+ "q": "Quem é o vocalista do System of a Down, banda de 'Chop Suey!' e 'Toxicity'?"
+},
+{
+ "a": [
+  "Suécia",
+  "Noruega",
+  "Finlândia",
+  "Dinamarca"
+ ],
+ "category": "Bandas",
+ "correct": 0,
+ "explanation": "O Sabaton é sueco, de Falun, e canta sobre guerras e batalhas históricas.",
+ "genre": "Power metal",
+ "id": "L2-130",
+ "level": 2,
+ "q": "O Sabaton, banda de power metal com letras sobre guerras históricas, veio de qual país?"
 },
 {
  "a": [
@@ -5789,6 +5849,36 @@ export const QUESTIONS = [
 },
 {
  "a": [
+  "Áustria",
+  "Alemanha",
+  "Suíça",
+  "Holanda"
+ ],
+ "category": "Cenas por país",
+ "correct": 2,
+ "explanation": "O Bölzer é um duo de Zurique, na Suíça, de black/death metal atmosférico.",
+ "genre": "Black metal",
+ "id": "L3-129",
+ "level": 3,
+ "q": "O Bölzer, duo extremo de álbuns como Hero (2016), é de qual país?"
+},
+{
+ "a": [
+  "Janne Wirman",
+  "Alexi Laiho",
+  "Henkka Seppälä",
+  "Jaska Raatikainen"
+ ],
+ "category": "Músicos",
+ "correct": 1,
+ "explanation": "Alexi Laiho fundou o Children of Bodom e foi seu vocalista e guitarrista até morrer, em 2020.",
+ "genre": "Melodic death metal",
+ "id": "L3-130",
+ "level": 3,
+ "q": "Quem foi o vocalista, guitarrista e fundador do Children of Bodom, morto em 2020?"
+},
+{
+ "a": [
   "1968",
   "1970",
   "1972",
@@ -7709,6 +7799,36 @@ export const QUESTIONS = [
 },
 {
  "a": [
+  "Fascination Street Studios",
+  "Studio Fredman",
+  "Abyss Studio",
+  "Sunlight Studio"
+ ],
+ "category": "Produção",
+ "correct": 0,
+ "explanation": "Jens Bogren comanda o Fascination Street Studios, em Örebro, na Suécia.",
+ "genre": "Produtores",
+ "id": "L4-129",
+ "level": 4,
+ "q": "Qual estúdio sueco é comandado pelo produtor Jens Bogren, de trabalhos com Opeth e Katatonia?"
+},
+{
+ "a": [
+  "Alemanha",
+  "Áustria",
+  "Suécia",
+  "Holanda"
+ ],
+ "category": "Selos",
+ "correct": 1,
+ "explanation": "A Napalm Records foi fundada em 1992 na Áustria, por Markus Riedler.",
+ "genre": "Selos",
+ "id": "L4-130",
+ "level": 4,
+ "q": "Em qual país foi fundada a Napalm Records, selo de bandas como HammerFall e Alestorm?"
+},
+{
+ "a": [
   "Brighton",
   "Liverpool",
   "Blackpool",
@@ -9626,5 +9746,35 @@ export const QUESTIONS = [
  "id": "L5-128",
  "level": 5,
  "q": "O Bloodstock Open Air, festival inglês de metal, acontece em qual local?"
+},
+{
+ "a": [
+  "Bergen",
+  "Estocolmo",
+  "Oslo",
+  "Copenhague"
+ ],
+ "category": "Festivais",
+ "correct": 2,
+ "explanation": "O Inferno Metal Festival acontece em Oslo, na Noruega, desde 2001, no feriado de Páscoa.",
+ "genre": "Festivais e cultura",
+ "id": "L5-129",
+ "level": 5,
+ "q": "O Inferno Metal Festival, tradicional festival norueguês de metal extremo, acontece em qual cidade?"
+},
+{
+ "a": [
+  "Polônia",
+  "República Tcheca",
+  "Áustria",
+  "Alemanha"
+ ],
+ "category": "Festivais",
+ "correct": 3,
+ "explanation": "O Party.San Open Air acontece em Schlotheim, na Turíngia, Alemanha, desde 1996.",
+ "genre": "Festivais e cultura",
+ "id": "L5-130",
+ "level": 5,
+ "q": "O Party.San Open Air, festival underground de death e black metal, acontece em qual país?"
 }
 ];
