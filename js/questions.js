@@ -1,4 +1,4 @@
-// Banco de perguntas do Metal Quiz — 690 perguntas (138 por nível), expansão horária +10/hora sem limite desde 26/12/2026.
+// Banco de perguntas do Metal Quiz — 700 perguntas (140 por nível), expansão horária +10/hora sem limite desde 26/12/2026.
 export const LEVELS = [
  {
   "description": "Clássicos de rock e metal que todo mundo conhece.",
@@ -2099,6 +2099,36 @@ export const QUESTIONS = [
 },
 {
  "a": [
+  "Elton John",
+  "Bruce Springsteen",
+  "Billy Joel",
+  "Bob Dylan"
+ ],
+ "category": "Músicas",
+ "correct": 2,
+ "explanation": "'Piano Man' (1973) é a canção-assinatura de Billy Joel, inspirada no período em que tocava piano em um bar de Los Angeles.",
+ "genre": "Rock clássico",
+ "id": "L1-139",
+ "level": 1,
+ "q": "Quem gravou 'Piano Man' (1973), clássico sobre um pianista tocando em um bar?"
+},
+{
+ "a": [
+  "Carlos Santana",
+  "Eric Clapton",
+  "Jeff Beck",
+  "Peter Green"
+ ],
+ "category": "Músicos",
+ "correct": 0,
+ "explanation": "Carlos Santana lidera a banda Santana, de 'Abraxas' (1970), misturando rock, blues e ritmos latinos.",
+ "genre": "Rock clássico",
+ "id": "L1-140",
+ "level": 1,
+ "q": "Qual guitarrista mexicano lidera a banda Santana, autora do álbum 'Abraxas' (1970)?"
+},
+{
+ "a": [
   "Judas Priest",
   "Saxon",
   "Iron Maiden",
@@ -4166,6 +4196,36 @@ export const QUESTIONS = [
  "id": "L2-138",
  "level": 2,
  "q": "Quem canta no Architects, banda britânica autora de 'Holy Hell' (2018)?"
+},
+{
+ "a": [
+  "Misha Mansoor",
+  "Tosin Abasi",
+  "John Petrucci",
+  "Paul Gilbert"
+ ],
+ "category": "Músicos",
+ "correct": 1,
+ "explanation": "Tosin Abasi é o guitarrista e fundador do Animals as Leaders, trio instrumental americano de metal progressivo.",
+ "genre": "Metal progressivo instrumental",
+ "id": "L2-139",
+ "level": 2,
+ "q": "Quem é o guitarrista fundador do Animals as Leaders, trio instrumental de metal progressivo?"
+},
+{
+ "a": [
+  "Jake Bowen",
+  "Mark Holcomb",
+  "Adam 'Nolly' Getgood",
+  "Misha Mansoor"
+ ],
+ "category": "Músicos",
+ "correct": 3,
+ "explanation": "Misha Mansoor fundou o Periphery, banda americana associada ao djent, em Washington, D.C.",
+ "genre": "Djent / metal progressivo",
+ "id": "L2-140",
+ "level": 2,
+ "q": "Quem fundou o Periphery, banda americana associada ao djent, de álbuns como 'Periphery II'?"
 },
 {
  "a": [
@@ -6239,6 +6299,36 @@ export const QUESTIONS = [
 },
 {
  "a": [
+  "Atheist",
+  "Pestilence",
+  "Cynic",
+  "Death"
+ ],
+ "category": "Álbuns",
+ "correct": 2,
+ "explanation": "'Focus' (1993) é a estreia do Cynic, da Flórida, misturando death metal técnico, jazz fusion e vocais com vocoder.",
+ "genre": "Death metal técnico",
+ "id": "L3-139",
+ "level": 3,
+ "q": "'Focus' (1993), que mistura death metal técnico e jazz fusion, é a estreia de qual banda da Flórida?"
+},
+{
+ "a": [
+  "Unquestionable Presence",
+  "Piece of Time",
+  "Elements",
+  "Jupiter"
+ ],
+ "category": "Álbuns",
+ "correct": 0,
+ "explanation": "'Unquestionable Presence' (1991) é o segundo álbum do Atheist e um marco do death metal técnico.",
+ "genre": "Death metal técnico",
+ "id": "L3-140",
+ "level": 3,
+ "q": "Qual álbum de 1991 do Atheist, da Flórida, é considerado um marco do death metal técnico?"
+},
+{
+ "a": [
   "1968",
   "1970",
   "1972",
@@ -8309,6 +8399,36 @@ export const QUESTIONS = [
 },
 {
  "a": [
+  "Jens Bogren",
+  "Tue Madsen",
+  "Andy Sneap",
+  "Jacob Hansen"
+ ],
+ "category": "Produtores",
+ "correct": 1,
+ "explanation": "Tue Madsen comanda o Antfarm Studio, na Dinamarca, e produziu bandas como The Haunted, Meshuggah e Sick of It All.",
+ "genre": "Produtores",
+ "id": "L4-139",
+ "level": 4,
+ "q": "Qual produtor dinamarquês comanda o Antfarm Studio, com trabalhos para The Haunted e Meshuggah?"
+},
+{
+ "a": [
+  "Hammy",
+  "Digby Pearson",
+  "Markus Staiger",
+  "Chris Bruni"
+ ],
+ "category": "Selos",
+ "correct": 3,
+ "explanation": "Chris Bruni fundou a Profound Lore Records, selo canadense de metal extremo e experimental, em 2004.",
+ "genre": "Selos e produção",
+ "id": "L4-140",
+ "level": 4,
+ "q": "Quem fundou a Profound Lore Records, selo canadense de metal extremo e experimental criado em 2004?"
+},
+{
+ "a": [
   "Brighton",
   "Liverpool",
   "Blackpool",
@@ -10376,5 +10496,35 @@ export const QUESTIONS = [
  "id": "L5-138",
  "level": 5,
  "q": "Quem criou o festival Lollapalooza, lançado em 1991 nos Estados Unidos?"
+},
+{
+ "a": [
+  "Roberto Justus",
+  "Roberto Medina",
+  "Luiz Oscar Niemeyer",
+  "Fernando Alterio"
+ ],
+ "category": "Festivais",
+ "correct": 1,
+ "explanation": "Roberto Medina criou o Rock in Rio, cuja primeira edição aconteceu em 1985, no Rio de Janeiro.",
+ "genre": "Festivais e cultura",
+ "id": "L5-139",
+ "level": 5,
+ "q": "Quem criou o Rock in Rio, festival brasileiro lançado em 1985?"
+},
+{
+ "a": [
+  "Bruges",
+  "Ghent",
+  "Kortrijk",
+  "Antwerp"
+ ],
+ "category": "Festivais",
+ "correct": 2,
+ "explanation": "O Alcatraz Open Air acontece em Kortrijk, na Bélgica, e reúne heavy metal, hard rock e metal extremo.",
+ "genre": "Festivais e cultura",
+ "id": "L5-140",
+ "level": 5,
+ "q": "O Alcatraz Open Air, festival belga de heavy metal, acontece em qual cidade?"
 }
 ];
