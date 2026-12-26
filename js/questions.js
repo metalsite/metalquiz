@@ -1,4 +1,4 @@
-// Banco de perguntas do Metal Quiz — 323 perguntas (níveis: 60/64/69/67/63), incluindo 23 do Death Metal Quiz original. Meta fase 2: 600.
+// Banco de perguntas do Metal Quiz — 600 perguntas (120 por nível), incluindo as 23 do Death Metal Quiz original. Fase 2 concluída.
 export const LEVELS = [
  {
   "level": 1,
@@ -926,6 +926,906 @@ export const QUESTIONS = [
   "level": 1,
   "q": "A Stratocaster, guitarra usada por Hendrix e Clapton, é fabricada por qual marca?",
   "id": "L1-060"
+ },
+ {
+  "a": [
+   "Ringo Starr",
+   "Charlie Watts",
+   "Keith Moon",
+   "John Bonham"
+  ],
+  "category": "Músicos",
+  "correct": 0,
+  "explanation": "Ringo Starr foi o baterista dos Beatles na formação clássica com Lennon, McCartney e Harrison.",
+  "genre": "Rock clássico",
+  "level": 1,
+  "q": "Quem era o baterista da formação clássica dos Beatles?",
+  "id": "L1-061"
+ },
+ {
+  "a": [
+   "Let It Be",
+   "Abbey Road",
+   "Revolver",
+   "Help!"
+  ],
+  "category": "Álbuns",
+  "correct": 1,
+  "explanation": "A capa de Abbey Road (1969) mostra os Beatles atravessando a rua em frente ao estúdio londrino.",
+  "genre": "Rock clássico",
+  "level": 1,
+  "q": "Qual álbum dos Beatles mostra os quatro atravessando uma faixa de pedestres na capa?",
+  "id": "L1-062"
+ },
+ {
+  "a": [
+   "Mick Taylor",
+   "Brian Jones",
+   "Keith Richards",
+   "Ronnie Wood"
+  ],
+  "category": "Músicos",
+  "correct": 2,
+  "explanation": "Keith Richards fundou os Rolling Stones com Mick Jagger e forma com ele a dupla de compositores da banda.",
+  "genre": "Rock clássico",
+  "level": 1,
+  "q": "Quem é o guitarrista fundador dos Rolling Stones e parceiro de Mick Jagger nas composições?",
+  "id": "L1-063"
+ },
+ {
+  "a": [
+   "Paint It Black",
+   "Gimme Shelter",
+   "Angie",
+   "Sympathy for the Devil"
+  ],
+  "category": "Músicas",
+  "correct": 3,
+  "explanation": "Em 'Sympathy for the Devil' (1968), Mick Jagger canta como o diabo pedindo que o ouvinte adivinhe seu nome.",
+  "genre": "Rock clássico",
+  "level": 1,
+  "q": "Qual música dos Rolling Stones é cantada do ponto de vista do diabo se apresentando?",
+  "id": "L1-064"
+ },
+ {
+  "a": [
+   "Robert Plant",
+   "Roger Daltrey",
+   "Ian Gillan",
+   "Freddie Mercury"
+  ],
+  "category": "Músicos",
+  "correct": 0,
+  "explanation": "Robert Plant foi a voz do Led Zeppelin durante toda a carreira da banda.",
+  "genre": "Rock clássico",
+  "level": 1,
+  "q": "Quem foi o vocalista do Led Zeppelin?",
+  "id": "L1-065"
+ },
+ {
+  "a": [
+   "Wish You Were Here",
+   "The Dark Side of the Moon",
+   "Animals",
+   "Meddle"
+  ],
+  "category": "Álbuns",
+  "correct": 1,
+  "explanation": "A capa de The Dark Side of the Moon (1973) traz o famoso prisma que separa a luz em um arco-íris.",
+  "genre": "Prog rock",
+  "level": 1,
+  "q": "Qual álbum do Pink Floyd tem um prisma dispersando luz na capa?",
+  "id": "L1-066"
+ },
+ {
+  "a": [
+   "Pete Townshend",
+   "John Entwistle",
+   "Roger Daltrey",
+   "Keith Moon"
+  ],
+  "category": "Músicos",
+  "correct": 2,
+  "explanation": "Roger Daltrey é o vocalista principal do The Who desde a formação da banda nos anos 1960.",
+  "genre": "Rock clássico",
+  "level": 1,
+  "q": "Quem é o vocalista principal do The Who?",
+  "id": "L1-067"
+ },
+ {
+  "a": [
+   "Eric Clapton",
+   "Jimmy Page",
+   "Jeff Beck",
+   "Jimi Hendrix"
+  ],
+  "category": "História",
+  "correct": 3,
+  "explanation": "Jimi Hendrix era canhoto e tocava uma Stratocaster de destro virada, reencordoada para canhoto.",
+  "genre": "Blues rock",
+  "level": 1,
+  "q": "Qual guitarrista dos anos 1960 ficou famoso por tocar uma Fender Stratocaster como canhoto?",
+  "id": "L1-068"
+ },
+ {
+  "a": [
+   "John Fogerty",
+   "Tom Fogerty",
+   "Doug Clifford",
+   "Stu Cook"
+  ],
+  "category": "Músicos",
+  "correct": 0,
+  "explanation": "John Fogerty liderou o Creedence Clearwater Revival como vocalista, guitarrista e compositor.",
+  "genre": "Rock clássico",
+  "level": 1,
+  "q": "Quem era o vocalista, guitarrista e principal compositor do Creedence Clearwater Revival?",
+  "id": "L1-069"
+ },
+ {
+  "a": [
+   "David Coverdale",
+   "Ian Gillan",
+   "Ronnie James Dio",
+   "Robert Plant"
+  ],
+  "category": "Músicos",
+  "correct": 1,
+  "explanation": "Ian Gillan era o vocalista do Deep Purple em Machine Head, álbum de 'Highway Star' e 'Smoke on the Water'.",
+  "genre": "Rock clássico",
+  "level": 1,
+  "q": "Quem cantava no Deep Purple na fase do álbum 'Machine Head' (1972)?",
+  "id": "L1-070"
+ },
+ {
+  "a": [
+   "Mike Love",
+   "Carl Wilson",
+   "Brian Wilson",
+   "Al Jardine"
+  ],
+  "category": "Músicos",
+  "correct": 2,
+  "explanation": "Brian Wilson compôs e produziu Pet Sounds, considerado a obra-prima dos Beach Boys.",
+  "genre": "Rock'n'roll anos 50/60",
+  "level": 1,
+  "q": "Quem foi o principal líder criativo dos Beach Boys no álbum 'Pet Sounds' (1966)?",
+  "id": "L1-071"
+ },
+ {
+  "a": [
+   "John Cale",
+   "Sterling Morrison",
+   "Moe Tucker",
+   "Lou Reed"
+  ],
+  "category": "Músicos",
+  "correct": 3,
+  "explanation": "Lou Reed foi o vocalista, guitarrista e principal compositor do Velvet Underground.",
+  "genre": "Rock clássico",
+  "level": 1,
+  "q": "Quem era o vocalista principal e guitarrista do Velvet Underground?",
+  "id": "L1-072"
+ },
+ {
+  "a": [
+   "Bohemian Rhapsody",
+   "Killer Queen",
+   "Somebody to Love",
+   "We Are the Champions"
+  ],
+  "category": "Músicas",
+  "correct": 0,
+  "explanation": "'Bohemian Rhapsody', do álbum A Night at the Opera, é a famosa suíte operística do Queen.",
+  "genre": "Rock clássico",
+  "level": 1,
+  "q": "Qual música do Queen, de 1975, mistura balada, ópera e hard rock?",
+  "id": "L1-073"
+ },
+ {
+  "a": [
+   "Elton John",
+   "David Bowie",
+   "Marc Bolan",
+   "Iggy Pop"
+  ],
+  "category": "História",
+  "correct": 1,
+  "explanation": "David Bowie criou o personagem Ziggy Stardust para o álbum de 1972 sobre uma estrela do rock alienígena.",
+  "genre": "Rock clássico",
+  "level": 1,
+  "q": "Ziggy Stardust foi o alter ego de qual artista britânico?",
+  "id": "L1-074"
+ },
+ {
+  "a": [
+   "Fleetwood Mac",
+   "The Doobie Brothers",
+   "Eagles",
+   "America"
+  ],
+  "category": "Bandas",
+  "correct": 2,
+  "explanation": "'Hotel California' é a música mais famosa dos Eagles, lançada no álbum de mesmo nome.",
+  "genre": "Rock clássico",
+  "level": 1,
+  "q": "Qual banda americana gravou o clássico 'Hotel California' (1976)?",
+  "id": "L1-075"
+ },
+ {
+  "a": [
+   "Boston",
+   "Aja",
+   "The Stranger",
+   "Rumours"
+  ],
+  "category": "Álbuns",
+  "correct": 3,
+  "explanation": "Rumours (1977) é o álbum mais vendido do Fleetwood Mac e um dos maiores da história do rock.",
+  "genre": "Rock clássico",
+  "level": 1,
+  "q": "Qual álbum do Fleetwood Mac, de 1977, traz 'Go Your Own Way' e 'Dreams'?",
+  "id": "L1-076"
+ },
+ {
+  "a": [
+   "Lynyrd Skynyrd",
+   "The Allman Brothers Band",
+   "ZZ Top",
+   "Creedence Clearwater Revival"
+  ],
+  "category": "Bandas",
+  "correct": 0,
+  "explanation": "'Sweet Home Alabama' é o hino mais conhecido do Lynyrd Skynyrd.",
+  "genre": "Rock clássico",
+  "level": 1,
+  "q": "Qual banda de rock sulista gravou 'Sweet Home Alabama' (1974)?",
+  "id": "L1-077"
+ },
+ {
+  "a": [
+   "The Doors",
+   "Jefferson Airplane",
+   "Grateful Dead",
+   "The Byrds"
+  ],
+  "category": "Bandas",
+  "correct": 1,
+  "explanation": "'White Rabbit' (1967), do Jefferson Airplane, virou símbolo da era psicodélica.",
+  "genre": "Rock clássico",
+  "level": 1,
+  "q": "Qual banda de São Francisco gravou 'White Rabbit', hino psicodélico cantado por Grace Slick?",
+  "id": "L1-078"
+ },
+ {
+  "a": [
+   "The Who",
+   "The Rolling Stones",
+   "The Kinks",
+   "The Animals"
+  ],
+  "category": "Bandas",
+  "correct": 2,
+  "explanation": "'You Really Got Me', dos Kinks, ajudou a definir o som do rock britânico com sua guitarra distorcida.",
+  "genre": "Rock'n'roll anos 50/60",
+  "level": 1,
+  "q": "Qual banda inglesa estourou em 1964 com o riff distorcido de 'You Really Got Me'?",
+  "id": "L1-079"
+ },
+ {
+  "a": [
+   "The Kinks",
+   "The Yardbirds",
+   "The Zombies",
+   "The Animals"
+  ],
+  "category": "Bandas",
+  "correct": 3,
+  "explanation": "A versão dos Animals, com a voz de Eric Burdon, levou 'The House of the Rising Sun' ao topo das paradas.",
+  "genre": "Blues rock",
+  "level": 1,
+  "q": "Qual banda britânica fez sucesso em 1964 com a versão elétrica de 'The House of the Rising Sun'?",
+  "id": "L1-080"
+ },
+ {
+  "a": [
+   "The Spencer Davis Group",
+   "Traffic",
+   "Blind Faith",
+   "Free"
+  ],
+  "category": "Bandas",
+  "correct": 0,
+  "explanation": "'Gimme Some Lovin'' (1966) foi o grande sucesso do Spencer Davis Group, com Steve Winwood nos vocais e no órgão.",
+  "genre": "Blues rock",
+  "level": 1,
+  "q": "Qual banda de Steve Winwood gravou 'Gimme Some Lovin'', sucesso de 1966?",
+  "id": "L1-081"
+ },
+ {
+  "a": [
+   "Bad Company",
+   "Free",
+   "Humble Pie",
+   "Faces"
+  ],
+  "category": "Bandas",
+  "correct": 1,
+  "explanation": "'All Right Now' foi o grande sucesso do Free, banda do vocalista Paul Rodgers.",
+  "genre": "Blues rock",
+  "level": 1,
+  "q": "Qual banda britânica de blues rock gravou 'All Right Now', sucesso de 1970?",
+  "id": "L1-082"
+ },
+ {
+  "a": [
+   "Proud Mary",
+   "Bad Moon Rising",
+   "Fortunate Son",
+   "Green River"
+  ],
+  "category": "Músicas",
+  "correct": 2,
+  "explanation": "'Fortunate Son' (1969) virou um dos hinos de protesto contra a Guerra do Vietnã.",
+  "genre": "Rock clássico",
+  "level": 1,
+  "q": "Qual música do Creedence Clearwater Revival critica a Guerra do Vietnã e os privilegiados que escapavam do recrutamento?",
+  "id": "L1-083"
+ },
+ {
+  "a": [
+   "Led Zeppelin",
+   "The Who",
+   "Queen",
+   "Pink Floyd"
+  ],
+  "category": "Bandas",
+  "correct": 3,
+  "explanation": "'Another Brick in the Wall' é o maior sucesso comercial do Pink Floyd.",
+  "genre": "Prog rock",
+  "level": 1,
+  "q": "Qual banda gravou 'Another Brick in the Wall', do álbum 'The Wall' (1979)?",
+  "id": "L1-084"
+ },
+ {
+  "a": [
+   "Whole Lotta Love",
+   "Black Dog",
+   "Rock and Roll",
+   "Kashmir"
+  ],
+  "category": "Músicas",
+  "correct": 0,
+  "explanation": "'Whole Lotta Love' abre Led Zeppelin II e é um dos maiores clássicos da banda.",
+  "genre": "Rock clássico",
+  "level": 1,
+  "q": "Qual música abre o álbum 'Led Zeppelin II' (1969) com um riff pesado e o famoso grito de Robert Plant?",
+  "id": "L1-085"
+ },
+ {
+  "a": [
+   "Let It Be",
+   "Hey Jude",
+   "Yesterday",
+   "Help!"
+  ],
+  "category": "Músicas",
+  "correct": 1,
+  "explanation": "'Hey Jude' (1968), escrita por Paul McCartney, termina com vários minutos do refrão 'na na na'.",
+  "genre": "Rock clássico",
+  "level": 1,
+  "q": "Qual música dos Beatles é famosa pelo longo refrão final cantando 'na na na'?",
+  "id": "L1-086"
+ },
+ {
+  "a": [
+   "Hound Dog",
+   "Heartbreak Hotel",
+   "Jailhouse Rock",
+   "Blue Suede Shoes"
+  ],
+  "category": "Músicas",
+  "correct": 2,
+  "explanation": "'Jailhouse Rock' (1957) é um dos maiores clássicos de Elvis Presley, do filme de mesmo nome.",
+  "genre": "Rock'n'roll anos 50/60",
+  "level": 1,
+  "q": "Qual música de Elvis Presley, de 1957, virou também o título de um filme em que ele atua como presidiário cantor?",
+  "id": "L1-087"
+ },
+ {
+  "a": [
+   "Bridge over Troubled Water",
+   "Cecilia",
+   "Mrs. Robinson",
+   "The Sound of Silence"
+  ],
+  "category": "Músicas",
+  "correct": 3,
+  "explanation": "'The Sound of Silence' lançou Simon & Garfunkel ao sucesso em 1965.",
+  "genre": "Rock clássico",
+  "level": 1,
+  "q": "Qual música foi o primeiro grande sucesso da dupla Simon & Garfunkel, em 1965?",
+  "id": "L1-088"
+ },
+ {
+  "a": [
+   "Bruce Springsteen",
+   "Bob Dylan",
+   "Tom Petty",
+   "John Mellencamp"
+  ],
+  "category": "Músicos",
+  "correct": 0,
+  "explanation": "Bruce Springsteen ganhou o apelido 'The Boss' e estourou com o álbum Born to Run (1975).",
+  "genre": "Rock clássico",
+  "level": 1,
+  "q": "Qual cantor e compositor americano é conhecido pelo apelido 'The Boss'?",
+  "id": "L1-089"
+ },
+ {
+  "a": [
+   "Grace Slick",
+   "Janis Joplin",
+   "Mama Cass Elliot",
+   "Joan Baez"
+  ],
+  "category": "Músicos",
+  "correct": 1,
+  "explanation": "A versão de Janis Joplin para 'Me and Bobby McGee' chegou ao topo das paradas após sua morte.",
+  "genre": "Blues rock",
+  "level": 1,
+  "q": "Quem gravou 'Me and Bobby McGee', sucesso lançado no álbum póstumo 'Pearl' (1971)?",
+  "id": "L1-090"
+ },
+ {
+  "a": [
+   "Bon Scott",
+   "Steven Tyler",
+   "David Lee Roth",
+   "Ozzy Osbourne"
+  ],
+  "category": "Músicos",
+  "correct": 0,
+  "explanation": "Brian Johnson entrou no AC/DC após a morte de Bon Scott, em 1980.",
+  "genre": "Hard rock",
+  "level": 1,
+  "q": "Brian Johnson assumiu os vocais do AC/DC no lugar de qual cantor?",
+  "id": "L1-091"
+ },
+ {
+  "a": [
+   "Terno de gala",
+   "Uniforme escolar",
+   "Roupa de cowboy",
+   "Armadura medieval"
+  ],
+  "category": "Músicos",
+  "correct": 1,
+  "explanation": "Angus Young ficou famoso tocando guitarra com uniforme escolar.",
+  "genre": "Hard rock",
+  "level": 1,
+  "q": "Angus Young, guitarrista do AC/DC, ficou famoso no palco usando qual visual?",
+  "id": "L1-092"
+ },
+ {
+  "a": [
+   "Aerosmith",
+   "Van Halen",
+   "Kiss",
+   "Bon Jovi"
+  ],
+  "category": "Músicas",
+  "correct": 2,
+  "explanation": "'Rock and Roll All Nite' é um dos maiores hinos do Kiss.",
+  "genre": "Hard rock",
+  "level": 1,
+  "q": "'Rock and Roll All Nite' é o hino de festa de qual banda mascarada?",
+  "id": "L1-093"
+ },
+ {
+  "a": [
+   "Public Enemy",
+   "Beastie Boys",
+   "LL Cool J",
+   "Run-DMC"
+  ],
+  "category": "História",
+  "correct": 3,
+  "explanation": "Em 1986, o Run-DMC regravou 'Walk This Way' com Steven Tyler e Joe Perry.",
+  "genre": "Hard rock",
+  "level": 1,
+  "q": "Qual grupo de hip-hop regravou 'Walk This Way' com o Aerosmith em 1986?",
+  "id": "L1-094"
+ },
+ {
+  "a": [
+   "News of the World",
+   "A Night at the Opera",
+   "The Game",
+   "Innuendo"
+  ],
+  "category": "Álbuns",
+  "correct": 0,
+  "explanation": "As duas faixas abrem News of the World (1977), do Queen.",
+  "genre": "Hard rock",
+  "level": 1,
+  "q": "'We Will Rock You' e 'We Are the Champions', do Queen, estão em qual álbum de 1977?",
+  "id": "L1-095"
+ },
+ {
+  "a": [
+   "Jimmy Page",
+   "Brian May",
+   "Slash",
+   "Angus Young"
+  ],
+  "category": "Músicos",
+  "correct": 1,
+  "explanation": "Brian May é o guitarrista e cofundador do Queen.",
+  "genre": "Hard rock",
+  "level": 1,
+  "q": "Quem é o guitarrista do Queen, conhecido pela guitarra Red Special?",
+  "id": "L1-096"
+ },
+ {
+  "a": [
+   "Jon Bon Jovi",
+   "Vince Neil",
+   "Axl Rose",
+   "Sebastian Bach"
+  ],
+  "category": "Músicos",
+  "correct": 2,
+  "explanation": "Axl Rose é o vocalista e cofundador do Guns N' Roses.",
+  "genre": "Hard rock",
+  "level": 1,
+  "q": "Quem é o vocalista do Guns N' Roses?",
+  "id": "L1-097"
+ },
+ {
+  "a": [
+   "Use Your Illusion I",
+   "Chinese Democracy",
+   "G N' R Lies",
+   "Appetite for Destruction"
+  ],
+  "category": "Álbuns",
+  "correct": 3,
+  "explanation": "'Appetite for Destruction', de 1987, é a estreia do Guns N' Roses.",
+  "genre": "Hard rock",
+  "level": 1,
+  "q": "Qual é o álbum de estreia do Guns N' Roses, lançado em 1987?",
+  "id": "L1-098"
+ },
+ {
+  "a": [
+   "Slippery When Wet",
+   "New Jersey",
+   "Keep the Faith",
+   "Crush"
+  ],
+  "category": "Álbuns",
+  "correct": 0,
+  "explanation": "'Slippery When Wet', de 1986, consagrou o Bon Jovi mundialmente.",
+  "genre": "Glam/hair metal",
+  "level": 1,
+  "q": "Qual álbum de 1986 do Bon Jovi traz 'You Give Love a Bad Name' e 'Livin' on a Prayer'?",
+  "id": "L1-099"
+ },
+ {
+  "a": [
+   "Whitesnake",
+   "Scorpions",
+   "Europe",
+   "Def Leppard"
+  ],
+  "category": "Músicas",
+  "correct": 1,
+  "explanation": "'Still Loving You' é a balada mais famosa do Scorpions.",
+  "genre": "Heavy metal clássico",
+  "level": 1,
+  "q": "A balada 'Still Loving You' é o maior sucesso romântico de qual banda?",
+  "id": "L1-100"
+ },
+ {
+  "a": [
+   "1975",
+   "1979",
+   "1982",
+   "1990"
+  ],
+  "category": "História",
+  "correct": 2,
+  "explanation": "O episódio do morcego aconteceu em um show em Des Moines, em 1982.",
+  "genre": "Heavy metal clássico",
+  "level": 1,
+  "q": "Em que ano Ozzy Osbourne mordeu um morcego durante um show?",
+  "id": "L1-101"
+ },
+ {
+  "a": [
+   "Deep Purple",
+   "Rainbow",
+   "Whitesnake",
+   "Black Sabbath"
+  ],
+  "category": "Bandas",
+  "correct": 3,
+  "explanation": "Dio estreou no Black Sabbath com o álbum 'Heaven and Hell', de 1980.",
+  "genre": "Heavy metal clássico",
+  "level": 1,
+  "q": "Ronnie James Dio gravou o álbum 'Heaven and Hell' (1980) como vocalista de qual banda?",
+  "id": "L1-102"
+ },
+ {
+  "a": [
+   "Whitesnake",
+   "Foreigner",
+   "Journey",
+   "Boston"
+  ],
+  "category": "Músicas",
+  "correct": 0,
+  "explanation": "'Here I Go Again' é o maior sucesso do Whitesnake.",
+  "genre": "Hard rock",
+  "level": 1,
+  "q": "'Here I Go Again' é o maior sucesso de qual banda de David Coverdale?",
+  "id": "L1-103"
+ },
+ {
+  "a": [
+   "Led Zeppelin",
+   "Deep Purple",
+   "Black Sabbath",
+   "Uriah Heep"
+  ],
+  "category": "História",
+  "correct": 1,
+  "explanation": "David Coverdale cantou no Deep Purple antes de fundar o Whitesnake.",
+  "genre": "Hard rock",
+  "level": 1,
+  "q": "Antes de fundar o Whitesnake, David Coverdale foi vocalista de qual banda?",
+  "id": "L1-104"
+ },
+ {
+  "a": [
+   "Violino",
+   "Saxofone",
+   "Sintetizador",
+   "Flauta"
+  ],
+  "category": "Músicas",
+  "correct": 2,
+  "explanation": "O riff principal de 'Jump' é tocado em um sintetizador.",
+  "genre": "Hard rock",
+  "level": 1,
+  "q": "Qual instrumento toca o riff principal de 'Jump', do Van Halen?",
+  "id": "L1-105"
+ },
+ {
+  "a": [
+   "Sammy Hagar",
+   "Gary Cherone",
+   "Michael Anthony",
+   "David Lee Roth"
+  ],
+  "category": "Músicos",
+  "correct": 3,
+  "explanation": "David Lee Roth foi o vocalista original do Van Halen.",
+  "genre": "Hard rock",
+  "level": 1,
+  "q": "Quem foi o vocalista original do Van Halen, nos álbuns dos anos 1970 e 1980?",
+  "id": "L1-106"
+ },
+ {
+  "a": [
+   "Nevermind",
+   "In Utero",
+   "Bleach",
+   "Incesticide"
+  ],
+  "category": "Álbuns",
+  "correct": 0,
+  "explanation": "'Nevermind', de 1991, levou o Nirvana ao sucesso mundial.",
+  "genre": "Grunge",
+  "level": 1,
+  "q": "'Smells Like Teen Spirit', do Nirvana, está em qual álbum?",
+  "id": "L1-107"
+ },
+ {
+  "a": [
+   "Vs.",
+   "Ten",
+   "Vitalogy",
+   "Yield"
+  ],
+  "category": "Álbuns",
+  "correct": 1,
+  "explanation": "'Ten', de 1991, é a estreia do Pearl Jam.",
+  "genre": "Grunge",
+  "level": 1,
+  "q": "Qual é o álbum de estreia do Pearl Jam, com 'Alive' e 'Jeremy'?",
+  "id": "L1-108"
+ },
+ {
+  "a": [
+   "Pearl Jam",
+   "Alice in Chains",
+   "Soundgarden",
+   "Stone Temple Pilots"
+  ],
+  "category": "Músicas",
+  "correct": 2,
+  "explanation": "'Black Hole Sun' é o maior sucesso do Soundgarden.",
+  "genre": "Grunge",
+  "level": 1,
+  "q": "'Black Hole Sun' é o maior sucesso de qual banda grunge?",
+  "id": "L1-109"
+ },
+ {
+  "a": [
+   "Eddie Vedder",
+   "Kurt Cobain",
+   "Chris Cornell",
+   "Layne Staley"
+  ],
+  "category": "Músicos",
+  "correct": 3,
+  "explanation": "Layne Staley foi o vocalista clássico do Alice in Chains.",
+  "genre": "Grunge",
+  "level": 1,
+  "q": "Quem foi o vocalista clássico do Alice in Chains?",
+  "id": "L1-110"
+ },
+ {
+  "a": [
+   "Slash",
+   "Joe Perry",
+   "Richie Sambora",
+   "Mick Mars"
+  ],
+  "category": "Músicos",
+  "correct": 0,
+  "explanation": "Slash é o guitarrista clássico do Guns N' Roses, reconhecível pela cartola e pelos cachos.",
+  "genre": "Hard rock",
+  "level": 1,
+  "q": "Quem é o guitarrista de cartola do Guns N' Roses, autor dos solos de 'Sweet Child O' Mine'?",
+  "id": "L1-111"
+ },
+ {
+  "a": [
+   "Jimmy Page",
+   "Ritchie Blackmore",
+   "Tony Iommi",
+   "Brian May"
+  ],
+  "category": "Músicos",
+  "correct": 1,
+  "explanation": "Ritchie Blackmore criou e tocou o riff de 'Smoke on the Water' no Deep Purple.",
+  "genre": "Hard rock",
+  "level": 1,
+  "q": "O riff de 'Smoke on the Water', do Deep Purple, é tocado por qual guitarrista?",
+  "id": "L1-112"
+ },
+ {
+  "a": [
+   "Iron Maiden",
+   "Judas Priest",
+   "Black Sabbath",
+   "Motörhead"
+  ],
+  "category": "Músicas",
+  "correct": 2,
+  "explanation": "'Iron Man' é um dos clássicos do Black Sabbath, do álbum 'Paranoid'.",
+  "genre": "Heavy metal clássico",
+  "level": 1,
+  "q": "O riff pesado de 'Iron Man' é um clássico de qual banda?",
+  "id": "L1-113"
+ },
+ {
+  "a": [
+   "Saxon",
+   "Accept",
+   "Dio",
+   "Iron Maiden"
+  ],
+  "category": "Músicas",
+  "correct": 3,
+  "explanation": "'Run to the Hills' é um dos hinos do Iron Maiden.",
+  "genre": "Heavy metal clássico",
+  "level": 1,
+  "q": "'Run to the Hills' é um hino de qual banda britânica de metal?",
+  "id": "L1-114"
+ },
+ {
+  "a": [
+   "Judas Priest",
+   "Iron Maiden",
+   "Scorpions",
+   "Accept"
+  ],
+  "category": "Músicas",
+  "correct": 0,
+  "explanation": "'Breaking the Law' é um dos clássicos do Judas Priest.",
+  "genre": "Heavy metal clássico",
+  "level": 1,
+  "q": "'Breaking the Law' é um clássico de qual banda de Rob Halford?",
+  "id": "L1-115"
+ },
+ {
+  "a": [
+   "AC/DC",
+   "Motörhead",
+   "Judas Priest",
+   "Saxon"
+  ],
+  "category": "Músicas",
+  "correct": 1,
+  "explanation": "'Ace of Spades' é a música mais famosa do Motörhead.",
+  "genre": "Heavy metal clássico",
+  "level": 1,
+  "q": "'Ace of Spades' é a música mais famosa de qual banda de Lemmy?",
+  "id": "L1-116"
+ },
+ {
+  "a": [
+   "Tommy Lee",
+   "Lars Ulrich",
+   "Rick Allen",
+   "Phil Rudd"
+  ],
+  "category": "Músicos",
+  "correct": 2,
+  "explanation": "Rick Allen continuou no Def Leppard após perder um braço em 1984.",
+  "genre": "Glam/hair metal",
+  "level": 1,
+  "q": "Qual baterista do Def Leppard continuou tocando após perder um braço em um acidente de carro?",
+  "id": "L1-117"
+ },
+ {
+  "a": [
+   "Foreigner",
+   "Boston",
+   "Toto",
+   "Journey"
+  ],
+  "category": "Músicas",
+  "correct": 3,
+  "explanation": "'Don't Stop Believin'' é o maior hino do Journey.",
+  "genre": "Hard rock",
+  "level": 1,
+  "q": "'Don't Stop Believin'' é o hino de qual banda de rock de arena?",
+  "id": "L1-118"
+ },
+ {
+  "a": [
+   "Boston",
+   "Kansas",
+   "Styx",
+   "Foreigner"
+  ],
+  "category": "Músicas",
+  "correct": 0,
+  "explanation": "'More Than a Feeling' é o maior sucesso do Boston.",
+  "genre": "Hard rock",
+  "level": 1,
+  "q": "'More Than a Feeling' é o maior sucesso de qual banda americana?",
+  "id": "L1-119"
+ },
+ {
+  "a": [
+   "John Bonham",
+   "Neil Peart",
+   "Keith Moon",
+   "Ian Paice"
+  ],
+  "category": "Músicos",
+  "correct": 1,
+  "explanation": "Neil Peart foi o baterista e letrista do Rush por mais de 40 anos.",
+  "genre": "Hard rock",
+  "level": 1,
+  "q": "Quem foi o lendário baterista e letrista do Rush?",
+  "id": "L1-120"
  },
  {
   "a": [
@@ -1886,6 +2786,846 @@ export const QUESTIONS = [
   "level": 2,
   "q": "Qual guitarrista é o principal fundador e compositor associado ao Morbid Angel?",
   "id": "L2-064"
+ },
+ {
+  "a": [
+   "Glenn Tipton e K. K. Downing",
+   "Dave Murray e Adrian Smith",
+   "Rudolf Schenker e Matthias Jabs",
+   "Tony Iommi e Geezer Butler"
+  ],
+  "category": "Músicos",
+  "correct": 0,
+  "explanation": "Glenn Tipton e K. K. Downing foram a dupla clássica de guitarras do Judas Priest.",
+  "genre": "Heavy Metal",
+  "level": 2,
+  "q": "Quais guitarristas formaram a dupla clássica do Judas Priest nos anos 1970 e 1980?",
+  "id": "L2-065"
+ },
+ {
+  "a": [
+   "British Steel",
+   "Screaming for Vengeance",
+   "Painkiller",
+   "Turbo"
+  ],
+  "category": "Músicas",
+  "correct": 1,
+  "explanation": "'You've Got Another Thing Comin'' é faixa de Screaming for Vengeance (1982), do Judas Priest.",
+  "genre": "Heavy Metal",
+  "level": 2,
+  "q": "Qual álbum do Judas Priest, de 1982, traz 'You've Got Another Thing Comin''?",
+  "id": "L2-066"
+ },
+ {
+  "a": [
+   "Deep Purple",
+   "Whitesnake",
+   "Rainbow",
+   "Uriah Heep"
+  ],
+  "category": "História",
+  "correct": 2,
+  "explanation": "Dio foi o vocalista original do Rainbow, banda fundada por Ritchie Blackmore em 1975.",
+  "genre": "Heavy Metal",
+  "level": 2,
+  "q": "Antes de entrar no Black Sabbath, Ronnie James Dio cantou em qual banda fundada por Ritchie Blackmore?",
+  "id": "L2-067"
+ },
+ {
+  "a": [
+   "Xadrez",
+   "Roleta",
+   "Bilhar",
+   "Pôquer"
+  ],
+  "category": "Músicas",
+  "correct": 3,
+  "explanation": "A música de Lemmy é construída em torno de imagens do pôquer e do ás de espadas.",
+  "genre": "Heavy Metal",
+  "level": 2,
+  "q": "A letra de 'Ace of Spades', do Motörhead, usa como tema principal qual jogo?",
+  "id": "L2-068"
+ },
+ {
+  "a": [
+   "Udo Dirkschneider",
+   "Biff Byford",
+   "Rob Halford",
+   "Klaus Meine"
+  ],
+  "category": "Músicos",
+  "correct": 0,
+  "explanation": "Udo Dirkschneider é a voz clássica do Accept.",
+  "genre": "Heavy Metal",
+  "level": 2,
+  "q": "Quem é o vocalista clássico de voz rasgada do Accept, de 'Balls to the Wall'?",
+  "id": "L2-069"
+ },
+ {
+  "a": [
+   "Blackout",
+   "Love at First Sting",
+   "Crazy World",
+   "Animal Magnetism"
+  ],
+  "category": "Álbuns",
+  "correct": 1,
+  "explanation": "A faixa está em Love at First Sting, lançado em 1984.",
+  "genre": "Heavy Metal",
+  "level": 2,
+  "q": "'Rock You Like a Hurricane', do Scorpions, está em qual álbum?",
+  "id": "L2-070"
+ },
+ {
+  "a": [
+   "Virgin Steele",
+   "Cirith Ungol",
+   "Manowar",
+   "Jag Panzer"
+  ],
+  "category": "Bandas",
+  "correct": 2,
+  "explanation": "Kings of Metal (1988) é o álbum-manifesto do Manowar.",
+  "genre": "Heavy Metal",
+  "level": 2,
+  "q": "Qual banda americana de heavy metal épico se apresenta como os 'Kings of Metal'?",
+  "id": "L2-071"
+ },
+ {
+  "a": [
+   "Diamond Head",
+   "Raven",
+   "Tygers of Pan Tang",
+   "Saxon"
+  ],
+  "category": "Músicas",
+  "correct": 3,
+  "explanation": "Denim and Leather (1981) é um dos hinos do Saxon.",
+  "genre": "NWOBHM",
+  "level": 2,
+  "q": "'Denim and Leather', hino dedicado aos fãs de metal, é uma música de qual banda da NWOBHM?",
+  "id": "L2-072"
+ },
+ {
+  "a": [
+   "Hysteria",
+   "Pyromania",
+   "High 'n' Dry",
+   "Adrenalize"
+  ],
+  "category": "Álbuns",
+  "correct": 0,
+  "explanation": "As duas faixas estão em Hysteria (1987), maior sucesso do Def Leppard.",
+  "genre": "NWOBHM",
+  "level": 2,
+  "q": "'Pour Some Sugar on Me' e 'Love Bites' estão em qual álbum do Def Leppard?",
+  "id": "L2-073"
+ },
+ {
+  "a": [
+   "Ian Hill",
+   "Geezer Butler",
+   "Cliff Burton",
+   "Steve Harris"
+  ],
+  "category": "Músicos",
+  "correct": 3,
+  "explanation": "Steve Harris fundou o Iron Maiden em Londres, em 1975.",
+  "genre": "NWOBHM",
+  "level": 2,
+  "q": "Quem é o baixista fundador e principal compositor do Iron Maiden?",
+  "id": "L2-074"
+ },
+ {
+  "a": [
+   "Killers",
+   "Powerslave",
+   "Piece of Mind",
+   "Somewhere in Time"
+  ],
+  "category": "Álbuns",
+  "correct": 2,
+  "explanation": "The Trooper é faixa de Piece of Mind (1983).",
+  "genre": "NWOBHM",
+  "level": 2,
+  "q": "'The Trooper', clássico do Iron Maiden inspirado na Guerra da Crimeia, está em qual álbum?",
+  "id": "L2-075"
+ },
+ {
+  "a": [
+   "Rock Goddess",
+   "Girlschool",
+   "Vixen",
+   "The Runaways"
+  ],
+  "category": "Bandas",
+  "correct": 1,
+  "explanation": "O Girlschool, de Londres, estreou com Demolition em 1980.",
+  "genre": "NWOBHM",
+  "level": 2,
+  "q": "Qual banda feminina britânica se destacou na NWOBHM com o álbum 'Demolition' (1980)?",
+  "id": "L2-076"
+ },
+ {
+  "a": [
+   "Samson",
+   "Praying Mantis",
+   "Blitzkrieg",
+   "Angel Witch"
+  ],
+  "category": "História",
+  "correct": 0,
+  "explanation": "Dickinson gravou dois álbuns com o Samson antes de ir para o Iron Maiden.",
+  "genre": "NWOBHM",
+  "level": 2,
+  "q": "Bruce Dickinson cantava em qual banda da NWOBHM antes de entrar no Iron Maiden?",
+  "id": "L2-077"
+ },
+ {
+  "a": [
+   "Witchfinder General",
+   "Cloven Hoof",
+   "Grim Reaper",
+   "Tokyo Blade"
+  ],
+  "category": "Álbuns",
+  "correct": 2,
+  "explanation": "See You in Hell lançou o Grim Reaper, do vocalista Steve Grimmett.",
+  "genre": "NWOBHM",
+  "level": 2,
+  "q": "'See You in Hell' (1983) é o álbum de estreia de qual banda da NWOBHM?",
+  "id": "L2-078"
+ },
+ {
+  "a": [
+   "Andi Deris",
+   "Joacim Cans",
+   "Tobias Sammet",
+   "Hansi Kürsch"
+  ],
+  "category": "Músicos",
+  "correct": 3,
+  "explanation": "Hansi Kürsch canta no Blind Guardian desde a fundação, nos anos 1980.",
+  "genre": "Power Metal",
+  "level": 2,
+  "q": "Quem é o vocalista e cofundador do Blind Guardian?",
+  "id": "L2-079"
+ },
+ {
+  "a": [
+   "Tales from the Twilight World",
+   "Somewhere Far Beyond",
+   "Imaginations from the Other Side",
+   "Nightfall in Middle-Earth"
+  ],
+  "category": "Álbuns",
+  "correct": 3,
+  "explanation": "Nightfall in Middle-Earth (1998) narra histórias de O Silmarillion.",
+  "genre": "Power Metal",
+  "level": 2,
+  "q": "Qual álbum do Blind Guardian é totalmente inspirado em 'O Silmarillion', de Tolkien?",
+  "id": "L2-080"
+ },
+ {
+  "a": [
+   "Timo Kotipelto",
+   "Tony Kakko",
+   "Jarkko Ahola",
+   "Marco Hietala"
+  ],
+  "category": "Músicos",
+  "correct": 0,
+  "explanation": "Timo Kotipelto assumiu os vocais do Stratovarius em 1994.",
+  "genre": "Power Metal",
+  "level": 2,
+  "q": "Quem é o vocalista do Stratovarius desde o álbum 'Fourth Dimension' (1995)?",
+  "id": "L2-081"
+ },
+ {
+  "a": [
+   "Episode",
+   "Destiny",
+   "Infinite",
+   "Visions"
+  ],
+  "category": "Álbuns",
+  "correct": 3,
+  "explanation": "Black Diamond abre Visions, lançado em 1997.",
+  "genre": "Power Metal",
+  "level": 2,
+  "q": "'Black Diamond', um dos maiores clássicos do Stratovarius, está em qual álbum?",
+  "id": "L2-082"
+ },
+ {
+  "a": [
+   "Kai Hansen",
+   "Michael Kiske",
+   "Andi Deris",
+   "Ralf Scheepers"
+  ],
+  "category": "Músicos",
+  "correct": 1,
+  "explanation": "Michael Kiske foi o vocalista da fase Keeper of the Seven Keys.",
+  "genre": "Power Metal",
+  "level": 2,
+  "q": "Quem cantava no Helloween na época dos dois álbuns 'Keeper of the Seven Keys'?",
+  "id": "L2-083"
+ },
+ {
+  "a": [
+   "Markus Grosskopf",
+   "Michael Weikath",
+   "Kai Hansen",
+   "Ingo Schwichtenberg"
+  ],
+  "category": "História",
+  "correct": 2,
+  "explanation": "Kai Hansen deixou o Helloween e fundou o Gamma Ray.",
+  "genre": "Power Metal",
+  "level": 2,
+  "q": "O Gamma Ray foi fundado em 1989 por qual músico que havia saído do Helloween?",
+  "id": "L2-084"
+ },
+ {
+  "a": [
+   "HammerFall",
+   "Nocturnal Rites",
+   "Lost Horizon",
+   "Evergrey"
+  ],
+  "category": "Álbuns",
+  "correct": 0,
+  "explanation": "Glory to the Brave lançou o HammerFall, de Gotemburgo.",
+  "genre": "Power Metal",
+  "level": 2,
+  "q": "'Glory to the Brave' (1997) é o álbum de estreia de qual banda sueca de power metal?",
+  "id": "L2-085"
+ },
+ {
+  "a": [
+   "Charlie Dominici",
+   "James LaBrie",
+   "John Arch",
+   "Geoff Tate"
+  ],
+  "category": "Músicos",
+  "correct": 1,
+  "explanation": "O canadense James LaBrie entrou no Dream Theater em 1991.",
+  "genre": "Prog Metal",
+  "level": 2,
+  "q": "Quem é o vocalista do Dream Theater desde 'Images and Words' (1992)?",
+  "id": "L2-086"
+ },
+ {
+  "a": [
+   "Mike Mangini",
+   "Neil Peart",
+   "Mike Portnoy",
+   "Danny Carey"
+  ],
+  "category": "Músicos",
+  "correct": 2,
+  "explanation": "Mike Portnoy cofundou o Dream Theater e saiu em 2010, retornando em 2023.",
+  "genre": "Prog Metal",
+  "level": 2,
+  "q": "Qual baterista foi cofundador do Dream Theater e ficou na banda até 2010?",
+  "id": "L2-087"
+ },
+ {
+  "a": [
+   "Alex Lifeson",
+   "Geddy Lee",
+   "John Petrucci",
+   "Les Claypool"
+  ],
+  "category": "Músicos",
+  "correct": 1,
+  "explanation": "Geddy Lee é vocalista, baixista e tecladista do Rush.",
+  "genre": "Prog Metal",
+  "level": 2,
+  "q": "Quem canta e toca baixo e teclados no trio canadense Rush?",
+  "id": "L2-088"
+ },
+ {
+  "a": [
+   "Permanent Waves",
+   "Hemispheres",
+   "Moving Pictures",
+   "Signals"
+  ],
+  "category": "História",
+  "correct": 2,
+  "explanation": "'Tom Sawyer' e 'YYZ' são faixas de Moving Pictures (1981), do Rush.",
+  "genre": "Prog Metal",
+  "level": 2,
+  "q": "Qual álbum do Rush, de 1981, traz 'Tom Sawyer' e 'YYZ'?",
+  "id": "L2-089"
+ },
+ {
+  "a": [
+   "Geoff Tate",
+   "Ray Alder",
+   "Todd La Torre",
+   "James LaBrie"
+  ],
+  "category": "Músicos",
+  "correct": 0,
+  "explanation": "Geoff Tate foi a voz clássica do Queensrÿche até 2012.",
+  "genre": "Prog Metal",
+  "level": 2,
+  "q": "Quem era o vocalista do Queensrÿche na época de 'Operation: Mindcrime' e 'Empire'?",
+  "id": "L2-090"
+ },
+ {
+  "a": [
+   "Katatonia",
+   "Opeth",
+   "Pain of Salvation",
+   "Meshuggah"
+  ],
+  "category": "Bandas",
+  "correct": 1,
+  "explanation": "Åkerfeldt lidera o Opeth desde o início dos anos 1990.",
+  "genre": "Prog Metal",
+  "level": 2,
+  "q": "Mikael Åkerfeldt é o vocalista, guitarrista e líder de qual banda sueca de metal progressivo?",
+  "id": "L2-091"
+ },
+ {
+  "a": [
+   "Serj Tankian",
+   "Chino Moreno",
+   "Trent Reznor",
+   "Maynard James Keenan"
+  ],
+  "category": "Músicos",
+  "correct": 3,
+  "explanation": "Maynard James Keenan é o vocalista do Tool desde a fundação, em 1990.",
+  "genre": "Prog Metal",
+  "level": 2,
+  "q": "Quem é o vocalista do Tool, de álbuns como 'Lateralus' e 'Ænima'?",
+  "id": "L2-092"
+ },
+ {
+  "a": [
+   "1981",
+   "1983",
+   "1985",
+   "1987"
+  ],
+  "category": "Álbuns",
+  "correct": 1,
+  "explanation": "'Kill 'Em All', estreia do Metallica, foi lançado em 1983.",
+  "genre": "Thrash Metal",
+  "level": 2,
+  "q": "Em que ano o Metallica lançou seu álbum de estreia, 'Kill 'Em All'?",
+  "id": "L2-093"
+ },
+ {
+  "a": [
+   "South of Heaven",
+   "Divine Intervention",
+   "Seasons in the Abyss",
+   "God Hates Us All"
+  ],
+  "category": "Álbuns",
+  "correct": 2,
+  "explanation": "'War Ensemble' abre 'Seasons in the Abyss' (1990), do Slayer.",
+  "genre": "Thrash Metal",
+  "level": 2,
+  "q": "A faixa 'War Ensemble', do Slayer, abre qual álbum?",
+  "id": "L2-094"
+ },
+ {
+  "a": [
+   "Marty Friedman",
+   "Chris Poland",
+   "Jeff Young",
+   "Kiko Loureiro"
+  ],
+  "category": "Músicos",
+  "correct": 0,
+  "explanation": "Marty Friedman estreou no Megadeth em 'Rust in Peace'.",
+  "genre": "Thrash Metal",
+  "level": 2,
+  "q": "Quem era o guitarrista solo do Megadeth no álbum 'Rust in Peace' (1990)?",
+  "id": "L2-095"
+ },
+ {
+  "a": [
+   "John Bush",
+   "Neil Turbin",
+   "Dan Nelson",
+   "Joey Belladonna"
+  ],
+  "category": "Músicos",
+  "correct": 3,
+  "explanation": "Joey Belladonna é o vocalista clássico do Anthrax.",
+  "genre": "Thrash Metal",
+  "level": 2,
+  "q": "Quem é o vocalista da fase clássica do Anthrax, de álbuns como 'Among the Living'?",
+  "id": "L2-096"
+ },
+ {
+  "a": [
+   "Steve 'Zetro' Souza",
+   "Bobby 'Blitz' Ellsworth",
+   "Chuck Billy",
+   "Mark Osegueda"
+  ],
+  "category": "Músicos",
+  "correct": 2,
+  "explanation": "Chuck Billy canta no Testament desde os anos 1980.",
+  "genre": "Thrash Metal",
+  "level": 2,
+  "q": "Quem é o vocalista histórico do Testament?",
+  "id": "L2-097"
+ },
+ {
+  "a": [
+   "Rick Hunolt",
+   "Gary Holt",
+   "Lee Altus",
+   "Kirk Hammett"
+  ],
+  "category": "Músicos",
+  "correct": 1,
+  "explanation": "Gary Holt, do Exodus, substituiu Jeff Hanneman no Slayer.",
+  "genre": "Thrash Metal",
+  "level": 2,
+  "q": "Qual guitarrista do Exodus também tocou no Slayer entre 2011 e 2019?",
+  "id": "L2-098"
+ },
+ {
+  "a": [
+   "Ventor",
+   "Sami Yli-Sirniö",
+   "Christian Giesler",
+   "Mille Petrozza"
+  ],
+  "category": "Músicos",
+  "correct": 3,
+  "explanation": "Mille Petrozza lidera o Kreator desde a fundação da banda.",
+  "genre": "Thrash Metal",
+  "level": 2,
+  "q": "Quem é o vocalista e guitarrista líder do Kreator?",
+  "id": "L2-099"
+ },
+ {
+  "a": [
+   "Andreas Kisser",
+   "Paulo Jr.",
+   "Eloy Casagrande",
+   "Derrick Green"
+  ],
+  "category": "Músicos",
+  "correct": 0,
+  "explanation": "Andreas Kisser entrou no Sepultura em 1987.",
+  "genre": "Thrash Metal",
+  "level": 2,
+  "q": "Quem é o guitarrista do Sepultura desde o álbum 'Schizophrenia' (1987)?",
+  "id": "L2-100"
+ },
+ {
+  "a": [
+   "Em um acidente de ônibus durante turnê na Suécia",
+   "De overdose após um show",
+   "Em um acidente de carro nos Estados Unidos",
+   "De uma doença rara"
+  ],
+  "category": "História",
+  "correct": 0,
+  "explanation": "Cliff Burton morreu em acidente de ônibus na Suécia, em 1986.",
+  "genre": "Thrash Metal",
+  "level": 2,
+  "q": "Como morreu Cliff Burton, baixista do Metallica, em 1986?",
+  "id": "L2-101"
+ },
+ {
+  "a": [
+   "Ride the Lightning",
+   "Master of Puppets",
+   "Metallica (Black Album)",
+   "...And Justice for All"
+  ],
+  "category": "Músicas",
+  "correct": 3,
+  "explanation": "'One' é faixa de '...And Justice for All' (1988).",
+  "genre": "Thrash Metal",
+  "level": 2,
+  "q": "A música 'One', do Metallica, pertence a qual álbum?",
+  "id": "L2-102"
+ },
+ {
+  "a": [
+   "Rex Brown",
+   "Phil Anselmo",
+   "Vinnie Paul",
+   "Dimebag Darrell"
+  ],
+  "category": "Músicos",
+  "correct": 1,
+  "explanation": "Phil Anselmo assumiu os vocais do Pantera em 1987.",
+  "genre": "Groove Metal",
+  "level": 2,
+  "q": "Quem é o vocalista do Pantera na fase de 'Cowboys from Hell' em diante?",
+  "id": "L2-103"
+ },
+ {
+  "a": [
+   "Mark Morton",
+   "Willie Adler",
+   "Randy Blythe",
+   "Chris Adler"
+  ],
+  "category": "Músicos",
+  "correct": 2,
+  "explanation": "Randy Blythe é o vocalista do Lamb of God.",
+  "genre": "Groove Metal",
+  "level": 2,
+  "q": "Quem é o vocalista do Lamb of God?",
+  "id": "L2-104"
+ },
+ {
+  "a": [
+   "The Burning Red",
+   "Supercharger",
+   "Through the Ashes of Empires",
+   "Burn My Eyes"
+  ],
+  "category": "Álbuns",
+  "correct": 3,
+  "explanation": "'Burn My Eyes' (1994) é a estreia do Machine Head.",
+  "genre": "Groove Metal",
+  "level": 2,
+  "q": "Qual é o álbum de estreia do Machine Head, lançado em 1994?",
+  "id": "L2-105"
+ },
+ {
+  "a": [
+   "Chaos A.D.",
+   "Arise",
+   "Roots",
+   "Beneath the Remains"
+  ],
+  "category": "Músicas",
+  "correct": 0,
+  "explanation": "'Refuse/Resist' abre 'Chaos A.D.' (1993), do Sepultura.",
+  "genre": "Groove Metal",
+  "level": 2,
+  "q": "O clássico 'Refuse/Resist', do Sepultura, pertence a qual álbum?",
+  "id": "L2-106"
+ },
+ {
+  "a": [
+   "Entrou no Top 10, mas nunca chegou ao topo",
+   "Só fez sucesso nas paradas europeias",
+   "Estreou em 1º lugar na Billboard 200",
+   "Foi proibido de tocar nas rádios americanas"
+  ],
+  "category": "História",
+  "correct": 2,
+  "explanation": "'Far Beyond Driven' estreou no topo da Billboard 200.",
+  "genre": "Groove Metal",
+  "level": 2,
+  "q": "Qual feito o álbum 'Far Beyond Driven', do Pantera, alcançou nos Estados Unidos em 1994?",
+  "id": "L2-107"
+ },
+ {
+  "a": [
+   "Sacrament",
+   "Ashes of the Wake",
+   "Wrath",
+   "Resolution"
+  ],
+  "category": "Músicas",
+  "correct": 1,
+  "explanation": "'Laid to Rest' é de 'Ashes of the Wake' (2004).",
+  "genre": "Groove Metal",
+  "level": 2,
+  "q": "A faixa 'Laid to Rest', do Lamb of God, pertence a qual álbum?",
+  "id": "L2-108"
+ },
+ {
+  "a": [
+   "Jonathan Davis",
+   "Fieldy",
+   "Munky",
+   "Head"
+  ],
+  "category": "Músicos",
+  "correct": 0,
+  "explanation": "Jonathan Davis é o vocalista e frontman do Korn.",
+  "genre": "Nu Metal",
+  "level": 2,
+  "q": "Quem é o vocalista do Korn?",
+  "id": "L2-109"
+ },
+ {
+  "a": [
+   "Omaha, Nebraska",
+   "Kansas City, Missouri",
+   "Minneapolis, Minnesota",
+   "Des Moines, Iowa"
+  ],
+  "category": "Bandas",
+  "correct": 3,
+  "explanation": "O Slipknot foi formado em Des Moines, Iowa, em 1995.",
+  "genre": "Nu Metal",
+  "level": 2,
+  "q": "O Slipknot surgiu em qual cidade americana?",
+  "id": "L2-110"
+ },
+ {
+  "a": [
+   "Brad Delson",
+   "Rob Bourdon",
+   "Chester Bennington",
+   "Dave 'Phoenix' Farrell"
+  ],
+  "category": "Músicos",
+  "correct": 2,
+  "explanation": "Chester Bennington foi o vocalista principal do Linkin Park.",
+  "genre": "Nu Metal",
+  "level": 2,
+  "q": "Quem era o vocalista do Linkin Park conhecido pelos vocais melódicos e gritos, ao lado do rapper Mike Shinoda?",
+  "id": "L2-111"
+ },
+ {
+  "a": [
+   "Significant Other",
+   "Chocolate Starfish and the Hot Dog Flavored Water",
+   "Results May Vary",
+   "Gold Cobra"
+  ],
+  "category": "Músicas",
+  "correct": 1,
+  "explanation": "'Rollin'' é de 'Chocolate Starfish...' (2000).",
+  "genre": "Nu Metal",
+  "level": 2,
+  "q": "O hit 'Rollin'', do Limp Bizkit, pertence a qual álbum?",
+  "id": "L2-112"
+ },
+ {
+  "a": [
+   "Korn",
+   "Follow the Leader",
+   "Life Is Peachy",
+   "Issues"
+  ],
+  "category": "Álbuns",
+  "correct": 1,
+  "explanation": "'Freak on a Leash' é de 'Follow the Leader' (1998).",
+  "genre": "Nu Metal",
+  "level": 2,
+  "q": "A faixa 'Freak on a Leash', do Korn, pertence a qual álbum?",
+  "id": "L2-113"
+ },
+ {
+  "a": [
+   "Slipknot (álbum de estreia, 1999)",
+   "Iowa",
+   "Vol. 3: (The Subliminal Verses)",
+   "All Hope Is Gone"
+  ],
+  "category": "Músicas",
+  "correct": 0,
+  "explanation": "'Wait and Bleed' é do álbum de estreia do Slipknot (1999).",
+  "genre": "Nu Metal",
+  "level": 2,
+  "q": "A música 'Wait and Bleed', do Slipknot, pertence a qual álbum?",
+  "id": "L2-114"
+ },
+ {
+  "a": [
+   "Adam Dutkiewicz",
+   "Joel Stroetzel",
+   "Mike D'Antonio",
+   "Jesse Leach"
+  ],
+  "category": "História",
+  "correct": 3,
+  "explanation": "Jesse Leach, vocalista original, voltou ao Killswitch Engage em 2012.",
+  "genre": "Metalcore",
+  "level": 2,
+  "q": "Quem retornou aos vocais do Killswitch Engage em 2012, substituindo Howard Jones?",
+  "id": "L2-115"
+ },
+ {
+  "a": [
+   "Inglaterra",
+   "Escócia",
+   "País de Gales",
+   "Irlanda do Norte"
+  ],
+  "category": "Bandas",
+  "correct": 2,
+  "explanation": "O Bullet for My Valentine é de Bridgend, no País de Gales.",
+  "genre": "Metalcore",
+  "level": 2,
+  "q": "De qual país do Reino Unido veio a banda Bullet for My Valentine?",
+  "id": "L2-116"
+ },
+ {
+  "a": [
+   "Byron Bay",
+   "Melbourne",
+   "Brisbane",
+   "Perth"
+  ],
+  "category": "Bandas",
+  "correct": 0,
+  "explanation": "O Parkway Drive foi formado em Byron Bay, na Austrália.",
+  "genre": "Metalcore",
+  "level": 2,
+  "q": "O Parkway Drive surgiu em qual cidade australiana?",
+  "id": "L2-117"
+ },
+ {
+  "a": [
+   "That's the Spirit",
+   "Suicide Season",
+   "amo",
+   "Sempiternal"
+  ],
+  "category": "Álbuns",
+  "correct": 3,
+  "explanation": "'Sempiternal' (2013) é o quarto álbum do Bring Me the Horizon.",
+  "genre": "Metalcore",
+  "level": 2,
+  "q": "Qual álbum do Bring Me the Horizon, de 2013, traz faixas como 'Shadow Moses' e 'Sleepwalking'?",
+  "id": "L2-118"
+ },
+ {
+  "a": [
+   "You Fail Me",
+   "Jane Doe",
+   "Axe to Fall",
+   "All We Love We Leave Behind"
+  ],
+  "category": "Álbuns",
+  "correct": 1,
+  "explanation": "'Jane Doe' (2001), do Converge, é um marco do metalcore.",
+  "genre": "Metalcore",
+  "level": 2,
+  "q": "Qual álbum do Converge, lançado em 2001, é considerado um marco do metalcore?",
+  "id": "L2-119"
+ },
+ {
+  "a": [
+   "Lost Forever // Lost Together",
+   "All Our Gods Have Abandoned Us",
+   "Holy Hell",
+   "For Those That Wish to Exist"
+  ],
+  "category": "Álbuns",
+  "correct": 2,
+  "explanation": "'Doomsday' é faixa de 'Holy Hell' (2018), do Architects.",
+  "genre": "Metalcore",
+  "level": 2,
+  "q": "Qual álbum do Architects, de 2018, traz a faixa 'Doomsday'?",
+  "id": "L2-120"
  },
  {
   "a": [
@@ -2924,6 +4664,771 @@ export const QUESTIONS = [
  },
  {
   "a": [
+   "Leprosy",
+   "Human",
+   "Spiritual Healing",
+   "Individual Thought Patterns"
+  ],
+  "category": "Álbuns",
+  "correct": 0,
+  "explanation": "Leprosy (1988) é o segundo álbum do Death, sucessor de Scream Bloody Gore.",
+  "genre": "Death Metal",
+  "level": 3,
+  "q": "Qual álbum do Death, lançado em 1988, sucedeu a estreia Scream Bloody Gore?",
+  "id": "L3-070"
+ },
+ {
+  "a": [
+   "Steve Tucker",
+   "David Vincent",
+   "Erik Rutan",
+   "Pete Sandoval"
+  ],
+  "category": "Músicos",
+  "correct": 1,
+  "explanation": "David Vincent foi o vocalista e baixista da fase clássica do Morbid Angel.",
+  "genre": "Death Metal",
+  "level": 3,
+  "q": "Quem era o vocalista e baixista do Morbid Angel em álbuns como Blessed Are the Sick e Covenant?",
+  "id": "L3-071"
+ },
+ {
+  "a": [
+   "Chris Barnes",
+   "Jack Owen",
+   "Alex Webster",
+   "Paul Mazurkiewicz"
+  ],
+  "category": "Músicos",
+  "correct": 2,
+  "explanation": "Alex Webster é baixista e cofundador do Cannibal Corpse.",
+  "genre": "Death Metal",
+  "level": 3,
+  "q": "Qual baixista cofundou o Cannibal Corpse e permanece na banda desde 1988?",
+  "id": "L3-072"
+ },
+ {
+  "a": [
+   "Massacre",
+   "Death Strike",
+   "Master",
+   "Xecutioner"
+  ],
+  "category": "Bandas",
+  "correct": 3,
+  "explanation": "O Obituary foi formado em 1984 com o nome Xecutioner.",
+  "genre": "Death Metal",
+  "level": 3,
+  "q": "Com qual nome o Obituary foi formado em 1984, antes de adotar o nome atual?",
+  "id": "L3-073"
+ },
+ {
+  "a": [
+   "Wolverine Blues",
+   "Clandestine",
+   "Uprising",
+   "Morning Star"
+  ],
+  "category": "Subgêneros",
+  "correct": 0,
+  "explanation": "Wolverine Blues (1993) popularizou o termo death 'n' roll para o som do Entombed.",
+  "genre": "Death metal sueco",
+  "level": 3,
+  "q": "Qual álbum do Entombed, de 1993, popularizou o rótulo 'death n roll'?",
+  "id": "L3-074"
+ },
+ {
+  "a": [
+   "Steve Asheim",
+   "Glen Benton",
+   "Eric Hoffman",
+   "Brian Hoffman"
+  ],
+  "category": "Músicos",
+  "correct": 1,
+  "explanation": "Glen Benton é vocalista, baixista e fundador do Deicide.",
+  "genre": "Death Metal",
+  "level": 3,
+  "q": "Quem é o vocalista e baixista fundador do Deicide?",
+  "id": "L3-075"
+ },
+ {
+  "a": [
+   "Napalm Death",
+   "Benediction",
+   "Bolt Thrower",
+   "Cancer"
+  ],
+  "category": "Bandas",
+  "correct": 2,
+  "explanation": "O Bolt Thrower ficou conhecido pelas letras e artes inspiradas no universo Warhammer.",
+  "genre": "Death Metal",
+  "level": 3,
+  "q": "Qual banda inglesa de death metal ficou famosa pelas temáticas de guerra inspiradas no universo Warhammer?",
+  "id": "L3-076"
+ },
+ {
+  "a": [
+   "Mental Funeral",
+   "Acts of the Unspeakable",
+   "Shitfun",
+   "Severed Survival"
+  ],
+  "category": "Álbuns",
+  "correct": 3,
+  "explanation": "Severed Survival (1989) é a estreia do Autopsy, banda de Chris Reifert.",
+  "genre": "Death Metal",
+  "level": 3,
+  "q": "Qual é o álbum de estreia do Autopsy, lançado em 1989?",
+  "id": "L3-077"
+ },
+ {
+  "a": [
+   "Grave",
+   "Dismember",
+   "Unleashed",
+   "Entombed"
+  ],
+  "category": "Álbuns",
+  "correct": 0,
+  "explanation": "Into the Grave (1991) é a estreia da banda sueca Grave.",
+  "genre": "Death metal sueco",
+  "level": 3,
+  "q": "Into the Grave (1991) é o álbum de estreia de qual banda sueca?",
+  "id": "L3-078"
+ },
+ {
+  "a": [
+   "Terrance Hobbs",
+   "Frank Mullen",
+   "Mike Smith",
+   "Derek Boyer"
+  ],
+  "category": "Músicos",
+  "correct": 1,
+  "explanation": "Frank Mullen foi o vocalista original do Suffocation por três décadas.",
+  "genre": "Brutal death metal",
+  "level": 3,
+  "q": "Quem foi o vocalista original do Suffocation, presente desde Effigy of the Forgotten (1991)?",
+  "id": "L3-079"
+ },
+ {
+  "a": [
+   "Lord Worm",
+   "Christian Donaldson",
+   "Flo Mounier",
+   "Eric Langlois"
+  ],
+  "category": "Músicos",
+  "correct": 2,
+  "explanation": "Flo Mounier é o baterista e membro fundador do Cryptopsy.",
+  "genre": "Brutal death metal",
+  "level": 3,
+  "q": "Qual baterista é membro fundador do Cryptopsy e toca em None So Vile?",
+  "id": "L3-080"
+ },
+ {
+  "a": [
+   "Anders Björler",
+   "Jonas Björler",
+   "Adrian Erlandsson",
+   "Tomas Lindberg"
+  ],
+  "category": "Músicos",
+  "correct": 3,
+  "explanation": "Tomas Lindberg é o vocalista histórico do At the Gates.",
+  "genre": "Melodic death metal",
+  "level": 3,
+  "q": "Quem é o vocalista histórico do At the Gates, presente em Slaughter of the Soul?",
+  "id": "L3-081"
+ },
+ {
+  "a": [
+   "Necroticism – Descanting the Insalubrious",
+   "Reek of Putrefaction",
+   "Symphonies of Sickness",
+   "Surgical Steel"
+  ],
+  "category": "Álbuns",
+  "correct": 0,
+  "explanation": "Necroticism (1991) marcou a transição do Carcass do goregrind ao death metal técnico.",
+  "genre": "Death Metal",
+  "level": 3,
+  "q": "Qual álbum do Carcass, de 1991, marcou a transição do goregrind para um death metal mais técnico e estruturado?",
+  "id": "L3-082"
+ },
+ {
+  "a": [
+   "Christopher Amott",
+   "Michael Amott",
+   "Daniel Erlandsson",
+   "Sharlee D'Angelo"
+  ],
+  "category": "Músicos",
+  "correct": 1,
+  "explanation": "Michael Amott fundou o Arch Enemy em 1995, após sair do Carcass.",
+  "genre": "Melodic death metal",
+  "level": 3,
+  "q": "Qual guitarrista fundou o Arch Enemy em 1995, após deixar o Carcass?",
+  "id": "L3-083"
+ },
+ {
+  "a": [
+   "Mikael Stanne",
+   "Peter Iwers",
+   "Anders Fridén",
+   "Björn Gelotte"
+  ],
+  "category": "Músicos",
+  "correct": 2,
+  "explanation": "Anders Fridén assumiu os vocais do In Flames em 1995, estreando em The Jester Race.",
+  "genre": "Melodic death metal",
+  "level": 3,
+  "q": "Quem assumiu os vocais do In Flames em 1995 e estreou no álbum The Jester Race?",
+  "id": "L3-084"
+ },
+ {
+  "a": [
+   "Darkane",
+   "The Haunted",
+   "Scar Symmetry",
+   "Soilwork"
+  ],
+  "category": "Bandas",
+  "correct": 3,
+  "explanation": "The Chainheart Machine (1999) é o segundo álbum do Soilwork.",
+  "genre": "Melodic death metal",
+  "level": 3,
+  "q": "The Chainheart Machine (1999) é um álbum de qual banda sueca de death metal melódico?",
+  "id": "L3-085"
+ },
+ {
+  "a": [
+   "Hypocrisy",
+   "Amon Amarth",
+   "Evergrey",
+   "Opeth"
+  ],
+  "category": "Bandas",
+  "correct": 0,
+  "explanation": "Abducted (1996), de temática alienígena, é do Hypocrisy, banda de Peter Tägtgren.",
+  "genre": "Melodic death metal",
+  "level": 3,
+  "q": "Abducted (1996), álbum de temática alienígena, é de qual banda sueca?",
+  "id": "L3-086"
+ },
+ {
+  "a": [
+   "Lee Dorrian",
+   "Mark 'Barney' Greenway",
+   "Shane Embury",
+   "Danny Herrera"
+  ],
+  "category": "Músicos",
+  "correct": 1,
+  "explanation": "Mark 'Barney' Greenway é o vocalista do Napalm Death em Harmony Corruption (1990).",
+  "genre": "Grindcore",
+  "level": 3,
+  "q": "Qual vocalista cantou no álbum Harmony Corruption (1990), do Napalm Death?",
+  "id": "L3-087"
+ },
+ {
+  "a": [
+   "Assück",
+   "Discordance Axis",
+   "Brutal Truth",
+   "Phobia"
+  ],
+  "category": "Bandas",
+  "correct": 2,
+  "explanation": "Extreme Conditions Demand Extreme Responses (1992) é a estreia do Brutal Truth.",
+  "genre": "Grindcore",
+  "level": 3,
+  "q": "Extreme Conditions Demand Extreme Responses (1992) é o álbum de estreia de qual banda americana de grindcore?",
+  "id": "L3-088"
+ },
+ {
+  "a": [
+   "Terrorizer",
+   "Extreme Noise Terror",
+   "Heresy",
+   "Repulsion"
+  ],
+  "category": "Cenas",
+  "correct": 3,
+  "explanation": "Horrified, do Repulsion, foi gravado em 1986 e lançado em 1989, marco do proto-grindcore.",
+  "genre": "Grindcore",
+  "level": 3,
+  "q": "Horrified, gravado em 1986 e lançado em 1989 como marco do proto-grindcore, é de qual banda de Michigan?",
+  "id": "L3-089"
+ },
+ {
+  "a": [
+   "Nasum",
+   "Rotten Sound",
+   "Sayyadina",
+   "Gadget"
+  ],
+  "category": "Cenas",
+  "correct": 0,
+  "explanation": "Inhale/Exhale (1998) é a estreia do Nasum, nome central do grindcore sueco.",
+  "genre": "Grindcore",
+  "level": 3,
+  "q": "Inhale/Exhale (1998) é o álbum de estreia de qual banda sueca de grindcore?",
+  "id": "L3-090"
+ },
+ {
+  "a": [
+   "Uma orquestra de cordas",
+   "Bateria programada (drum machine)",
+   "Dois baixistas simultâneos",
+   "Apenas vocais a cappella"
+  ],
+  "category": "Subgêneros",
+  "correct": 1,
+  "explanation": "O Agoraphobic Nosebleed usa bateria programada, comandada pelo guitarrista Scott Hull.",
+  "genre": "Grindcore",
+  "level": 3,
+  "q": "No Agoraphobic Nosebleed, o que substitui o baterista humano nas gravações?",
+  "id": "L3-091"
+ },
+ {
+  "a": [
+   "Chris Garza",
+   "Mark Heylmun",
+   "Hernan 'Eddie' Hermida",
+   "Dan Kenny"
+  ],
+  "category": "Músicos",
+  "correct": 2,
+  "explanation": "Eddie Hermida assumiu os vocais do Suicide Silence após a morte de Mitch Lucker.",
+  "genre": "Deathcore",
+  "level": 3,
+  "q": "Quem assumiu os vocais do Suicide Silence após a morte de Mitch Lucker, estreando em You Can't Stop Me (2014)?",
+  "id": "L3-092"
+ },
+ {
+  "a": [
+   "Sempiternal",
+   "That's the Spirit",
+   "Suicide Season",
+   "Count Your Blessings"
+  ],
+  "category": "Subgêneros",
+  "correct": 3,
+  "explanation": "Count Your Blessings (2006), estreia do Bring Me the Horizon, é um disco de deathcore.",
+  "genre": "Deathcore",
+  "level": 3,
+  "q": "Qual álbum de estreia do Bring Me the Horizon, de 2006, pertence à fase deathcore da banda?",
+  "id": "L3-093"
+ },
+ {
+  "a": [
+   "Desolation of Eden",
+   "My Damnation",
+   "Ashes to Ashes",
+   "Self Inflicted"
+  ],
+  "category": "Álbuns",
+  "correct": 0,
+  "explanation": "Desolation of Eden (2010) é o álbum de estreia do Chelsea Grin.",
+  "genre": "Deathcore",
+  "level": 3,
+  "q": "Qual é o álbum de estreia do Chelsea Grin, lançado em 2010?",
+  "id": "L3-094"
+ },
+ {
+  "a": [
+   "Ben Savage",
+   "Phil Bozeman",
+   "Alex Wade",
+   "Zach Householder"
+  ],
+  "category": "Músicos",
+  "correct": 1,
+  "explanation": "Phil Bozeman é vocalista e cofundador do Whitechapel.",
+  "genre": "Deathcore",
+  "level": 3,
+  "q": "Quem é o vocalista e cofundador do Whitechapel?",
+  "id": "L3-095"
+ },
+ {
+  "a": [
+   "Enthrone Darkness Triumphant",
+   "Death Cult Armageddon",
+   "Puritanical Euphoric Misanthropia",
+   "In Sorte Diaboli"
+  ],
+  "category": "Álbuns",
+  "correct": 2,
+  "explanation": "Puritanical Euphoric Misanthropia (2001) consolidou o black metal sinfônico do Dimmu Borgir com orquestra.",
+  "genre": "Black Metal",
+  "level": 3,
+  "q": "Qual álbum de 2001 do Dimmu Borgir, gravado com orquestra, traz faixas como 'Kings of the Carnival Creation'?",
+  "id": "L3-096"
+ },
+ {
+  "a": [
+   "Gorgoroth",
+   "Marduk",
+   "Watain",
+   "Satyricon"
+  ],
+  "category": "Bandas",
+  "correct": 0,
+  "explanation": "Under the Sign of Hell (1997) é o terceiro álbum do Gorgoroth, de Bergen.",
+  "genre": "Black Metal",
+  "level": 3,
+  "q": "Under the Sign of Hell (1997), álbum cru e direto da segunda onda norueguesa, é de qual banda?",
+  "id": "L3-097"
+ },
+ {
+  "a": [
+   "Euronymous",
+   "Morgan Håkansson",
+   "Ihsahn",
+   "Fenriz"
+  ],
+  "category": "Músicos",
+  "correct": 1,
+  "explanation": "Morgan Håkansson fundou o Marduk em Norrköping, na Suécia, em 1990.",
+  "genre": "Black Metal",
+  "level": 3,
+  "q": "Quem é o guitarrista fundador do Marduk, banda sueca de Panzer Division Marduk (1999)?",
+  "id": "L3-098"
+ },
+ {
+  "a": [
+   "Jon Nödtveidt",
+   "Quorthon",
+   "Abbath",
+   "Erik Danielsson"
+  ],
+  "category": "Músicos",
+  "correct": 3,
+  "explanation": "Erik Danielsson é vocalista e baixista do Watain desde a formação, em 1998.",
+  "genre": "Black Metal",
+  "level": 3,
+  "q": "Quem é o vocalista e líder do Watain, banda sueca de Casus Luciferi (2003) e Lawless Darkness (2010)?",
+  "id": "L3-099"
+ },
+ {
+  "a": [
+   "Burzum",
+   "Ulver",
+   "Darkthrone",
+   "Emperor"
+  ],
+  "category": "Bandas",
+  "correct": 1,
+  "explanation": "Bergtatt (1995) mistura black metal e folk acústico na estreia do Ulver.",
+  "genre": "Black Metal",
+  "level": 3,
+  "q": "Bergtatt (1995), estreia que alterna black metal e passagens folk acústicas, é de qual banda norueguesa?",
+  "id": "L3-100"
+ },
+ {
+  "a": [
+   "Samoth",
+   "Demonaz",
+   "Ivar Bjørnson",
+   "Infernus"
+  ],
+  "category": "Músicos",
+  "correct": 2,
+  "explanation": "Ivar Bjørnson cofundou o Enslaved em Haugesund, em 1991, ainda adolescente.",
+  "genre": "Black Metal",
+  "level": 3,
+  "q": "Qual guitarrista cofundou o Enslaved, banda norueguesa que estreou com Vikingligr Veldi (1994)?",
+  "id": "L3-101"
+ },
+ {
+  "a": [
+   "Deathspell Omega",
+   "Blut aus Nord",
+   "Antaeus",
+   "Mütiilation"
+  ],
+  "category": "Bandas",
+  "correct": 0,
+  "explanation": "O Deathspell Omega é francês e fechou a trilogia metafísica com Paracletus (2010).",
+  "genre": "Black Metal",
+  "level": 3,
+  "q": "Qual banda francesa de black metal dissonante lançou a trilogia encerrada por Paracletus (2010)?",
+  "id": "L3-102"
+ },
+ {
+  "a": [
+   "Eric Wagner",
+   "Scott Weinrich",
+   "Lee Dorrian",
+   "Bobby Liebling"
+  ],
+  "category": "Músicos",
+  "correct": 3,
+  "explanation": "Bobby Liebling é o vocalista histórico do Pentagram, formado em 1971 na Virgínia.",
+  "genre": "Doom metal",
+  "level": 3,
+  "q": "Quem é o vocalista histórico do Pentagram, pioneiro americano do doom com Relentless (1985)?",
+  "id": "L3-103"
+ },
+ {
+  "a": [
+   "Dave Chandler",
+   "Scott 'Wino' Weinrich",
+   "Victor Griffin",
+   "Karl Agell"
+  ],
+  "category": "Músicos",
+  "correct": 1,
+  "explanation": "Scott 'Wino' Weinrich assumiu os vocais do Saint Vitus em Born Too Late (1986).",
+  "genre": "Doom metal",
+  "level": 3,
+  "q": "Qual vocalista estreou no Saint Vitus em Born Too Late (1986), clássico do doom americano?",
+  "id": "L3-104"
+ },
+ {
+  "a": [
+   "Houdini",
+   "Bullhead",
+   "Stoner Witch",
+   "Eggnog"
+  ],
+  "category": "Álbuns",
+  "correct": 0,
+  "explanation": "Houdini (1993) é o álbum mais conhecido do Melvins, com 'Hooch' e 'Honey Bucket'.",
+  "genre": "Sludge metal",
+  "level": 3,
+  "q": "Qual álbum de 1993 do Melvins, com 'Hooch' e 'Honey Bucket', virou referência do sludge e do grunge pesado?",
+  "id": "L3-105"
+ },
+ {
+  "a": [
+   "Pepper Keenan",
+   "Phil Anselmo",
+   "Kirk Windstein",
+   "Jimmy Bower"
+  ],
+  "category": "Músicos",
+  "correct": 2,
+  "explanation": "Kirk Windstein lidera o Crowbar, de Nova Orleans, desde 1990.",
+  "genre": "Sludge metal",
+  "level": 3,
+  "q": "Quem é o guitarrista, vocalista e líder do Crowbar, banda de sludge de Nova Orleans de Odd Fellows Rest (1998)?",
+  "id": "L3-106"
+ },
+ {
+  "a": [
+   "Welcome to Sky Valley",
+   "Blues for the Red Sun",
+   "…And the Circus Leaves Town",
+   "Wretch"
+  ],
+  "category": "Álbuns",
+  "correct": 1,
+  "explanation": "Blues for the Red Sun (1992) é o álbum definitivo do Kyuss e do stoner do deserto.",
+  "genre": "Stoner metal",
+  "level": 3,
+  "q": "Qual álbum de 1992 do Kyuss, com 'Green Machine', é considerado o marco do stoner rock do deserto californiano?",
+  "id": "L3-107"
+ },
+ {
+  "a": [
+   "Funeral doom",
+   "Epic doom",
+   "Death/doom",
+   "Drone doom"
+  ],
+  "category": "Subgêneros",
+  "correct": 3,
+  "explanation": "O Sunn O))), de Stephen O'Malley e Greg Anderson, é o nome central do drone doom.",
+  "genre": "Doom metal",
+  "level": 3,
+  "q": "O Sunn O))), duo de acordes sustentados e volume extremo em álbuns como Black One (2005), é referência de qual subgênero?",
+  "id": "L3-108"
+ },
+ {
+  "a": [
+   "Jello Biafra",
+   "East Bay Ray",
+   "Klaus Flouride",
+   "D. H. Peligro"
+  ],
+  "category": "Músicos",
+  "correct": 0,
+  "explanation": "Jello Biafra foi o vocalista e letrista satírico do Dead Kennedys.",
+  "genre": "Punk/hardcore",
+  "level": 3,
+  "q": "Quem era o vocalista do Dead Kennedys, autor das letras satíricas de 'Holiday in Cambodia' e 'California Über Alles'?",
+  "id": "L3-109"
+ },
+ {
+  "a": [
+   "Nova York",
+   "Los Angeles",
+   "Washington, D.C.",
+   "Chicago"
+  ],
+  "category": "Cenas",
+  "correct": 2,
+  "explanation": "O Bad Brains surgiu em Washington, D.C., em 1976 (ainda como Mind Power), misturando hardcore e reggae.",
+  "genre": "Punk/hardcore",
+  "level": 3,
+  "q": "O Bad Brains, pioneiro do hardcore que misturava reggae em álbuns como I Against I (1986), surgiu em qual cidade?",
+  "id": "L3-110"
+ },
+ {
+  "a": [
+   "New Day Rising",
+   "Zen Arcade",
+   "Flip Your Wig",
+   "Candy Apple Grey"
+  ],
+  "category": "Álbuns",
+  "correct": 1,
+  "explanation": "Zen Arcade (1984) é o álbum duplo conceitual do Hüsker Dü.",
+  "genre": "Punk/hardcore",
+  "level": 3,
+  "q": "Qual álbum duplo conceitual de 1984 do Hüsker Dü expandiu o hardcore americano para melodias e psicodelia?",
+  "id": "L3-111"
+ },
+ {
+  "a": [
+   "Steve Albini",
+   "Spot",
+   "Martin Hannett",
+   "Ray Manzarek"
+  ],
+  "category": "Músicos",
+  "correct": 3,
+  "explanation": "Ray Manzarek, tecladista do The Doors, produziu os primeiros álbuns do X.",
+  "genre": "Punk/hardcore",
+  "level": 3,
+  "q": "Quem produziu Los Angeles (1980), estreia da banda X, clássico do punk californiano?",
+  "id": "L3-112"
+ },
+ {
+  "a": [
+   "Penis Envy",
+   "Stations of the Crass",
+   "The Feeding of the 5000",
+   "Christ – The Album"
+  ],
+  "category": "Álbuns",
+  "correct": 2,
+  "explanation": "The Feeding of the 5000 (1978) é a estreia do Crass, marco do anarcho-punk.",
+  "genre": "Punk/hardcore",
+  "level": 3,
+  "q": "Qual álbum de estreia de 1978 do Crass, com 'Do They Owe Us a Living?', fundou o anarcho-punk inglês?",
+  "id": "L3-113"
+ },
+ {
+  "a": [
+   "Victim in Pain",
+   "Cause for Alarm",
+   "Liberty and Justice for...",
+   "One Voice"
+  ],
+  "category": "Álbuns",
+  "correct": 0,
+  "explanation": "Victim in Pain (1984) é a estreia do Agnostic Front e um marco do NYHC.",
+  "genre": "Punk/hardcore",
+  "level": 3,
+  "q": "Qual álbum de estreia de 1984 do Agnostic Front é considerado um marco do hardcore nova-iorquino (NYHC)?",
+  "id": "L3-114"
+ },
+ {
+  "a": [
+   "Kaleidoscope",
+   "A Kiss in the Dreamhouse",
+   "Tinderbox",
+   "Juju"
+  ],
+  "category": "Álbuns",
+  "correct": 3,
+  "explanation": "Juju (1981), com 'Spellbound' e 'Arabian Knights', é o álbum gótico clássico do Siouxsie and the Banshees.",
+  "genre": "Gótico/Post-Punk",
+  "level": 3,
+  "q": "Qual álbum de 1981 do Siouxsie and the Banshees, com 'Spellbound', é referência do rock gótico?",
+  "id": "L3-115"
+ },
+ {
+  "a": [
+   "First and Last and Always",
+   "Floodland",
+   "Vision Thing",
+   "Some Girls Wander by Mistake"
+  ],
+  "category": "Álbuns",
+  "correct": 1,
+  "explanation": "Floodland (1987) traz 'This Corrosion' e 'Lucretia My Reflection', do The Sisters of Mercy.",
+  "genre": "Gótico/Post-Punk",
+  "level": 3,
+  "q": "Qual álbum de 1987 do The Sisters of Mercy, de Andrew Eldritch, traz 'This Corrosion'?",
+  "id": "L3-116"
+ },
+ {
+  "a": [
+   "Carl McCoy",
+   "Andrew Eldritch",
+   "Wayne Hussey",
+   "Peter Murphy"
+  ],
+  "category": "Músicos",
+  "correct": 0,
+  "explanation": "Carl McCoy é o vocalista e líder do Fields of the Nephilim.",
+  "genre": "Gótico/Post-Punk",
+  "level": 3,
+  "q": "Quem é o vocalista de voz cavernosa do Fields of the Nephilim, banda de Elizium (1990)?",
+  "id": "L3-117"
+ },
+ {
+  "a": [
+   "Seventeen Seconds",
+   "Faith",
+   "Pornography",
+   "The Top"
+  ],
+  "category": "Álbuns",
+  "correct": 2,
+  "explanation": "Pornography (1982) fecha a trilogia sombria inicial do The Cure.",
+  "genre": "Gótico/Post-Punk",
+  "level": 3,
+  "q": "Qual álbum de 1982 do The Cure, com 'One Hundred Years', fecha a trilogia sombria iniciada por Seventeen Seconds e Faith?",
+  "id": "L3-118"
+ },
+ {
+  "a": [
+   "Mask",
+   "In the Flat Field",
+   "The Sky's Gone Out",
+   "Burning from the Inside"
+  ],
+  "category": "Álbuns",
+  "correct": 1,
+  "explanation": "In the Flat Field (1980) é o álbum de estreia do Bauhaus.",
+  "genre": "Gótico/Post-Punk",
+  "level": 3,
+  "q": "Qual é o álbum de estreia do Bauhaus, lançado em 1980 com 'Dark Entries' e 'Stigmata Martyr'?",
+  "id": "L3-119"
+ },
+ {
+  "a": [
+   "Dave Vanian",
+   "Glenn Danzig",
+   "Nik Fiend",
+   "Rozz Williams"
+  ],
+  "category": "Músicos",
+  "correct": 3,
+  "explanation": "Rozz Williams fundou o Christian Death em Los Angeles, em 1979.",
+  "genre": "Gótico/Post-Punk",
+  "level": 3,
+  "q": "Quem fundou e cantava no Christian Death, pioneiro americano do deathrock com Only Theatre of Pain (1982)?",
+  "id": "L3-120"
+ },
+ {
+  "a": [
    "1968",
    "1970",
    "1972",
@@ -3929,6 +6434,801 @@ export const QUESTIONS = [
  },
  {
   "a": [
+   "1971",
+   "1970",
+   "1972",
+   "1969"
+  ],
+  "category": "Álbuns",
+  "correct": 0,
+  "explanation": "Led Zeppelin IV, o álbum de 'Stairway to Heaven', saiu em 1971.",
+  "genre": "Hard Rock",
+  "level": 4,
+  "q": "Em que ano foi lançado o álbum Led Zeppelin IV?",
+  "id": "L4-068"
+ },
+ {
+  "a": [
+   "1971",
+   "1973",
+   "1975",
+   "1972"
+  ],
+  "category": "Álbuns",
+  "correct": 1,
+  "explanation": "The Dark Side of the Moon, do Pink Floyd, foi lançado em 1973.",
+  "genre": "Prog Rock",
+  "level": 4,
+  "q": "Em que ano o Pink Floyd lançou The Dark Side of the Moon?",
+  "id": "L4-069"
+ },
+ {
+  "a": [
+   "1974",
+   "1975",
+   "1976",
+   "1977"
+  ],
+  "category": "Álbuns",
+  "correct": 2,
+  "explanation": "Destroyer, quarto álbum de estúdio do Kiss, foi lançado em 1976.",
+  "genre": "Hard Rock",
+  "level": 4,
+  "q": "Em que ano o Kiss lançou Destroyer, álbum de 'Detroit Rock City' e 'Beth'?",
+  "id": "L4-070"
+ },
+ {
+  "a": [
+   "1989",
+   "1990",
+   "1992",
+   "1991"
+  ],
+  "category": "Álbuns",
+  "correct": 3,
+  "explanation": "Nevermind, do Nirvana, foi lançado em 1991.",
+  "genre": "Grunge",
+  "level": 4,
+  "q": "Em que ano o Nirvana lançou Nevermind?",
+  "id": "L4-071"
+ },
+ {
+  "a": [
+   "1985",
+   "1986",
+   "1987",
+   "1988"
+  ],
+  "category": "Estreia",
+  "correct": 1,
+  "explanation": "Master of Puppets, terceiro álbum de estúdio do Metallica, saiu em 1986.",
+  "genre": "Thrash Metal",
+  "level": 4,
+  "q": "Em que ano saiu Master of Puppets, álbum clássico do Metallica?",
+  "id": "L4-072"
+ },
+ {
+  "a": [
+   "Heaven and Hell",
+   "Mob Rules",
+   "Born Again",
+   "Sabotage"
+  ],
+  "category": "Discografia",
+  "correct": 0,
+  "explanation": "Heaven and Hell (1980) foi o primeiro álbum do Black Sabbath com Ronnie James Dio.",
+  "genre": "Heavy Metal",
+  "level": 4,
+  "q": "Qual foi o primeiro álbum de estúdio do Black Sabbath com Ronnie James Dio nos vocais?",
+  "id": "L4-073"
+ },
+ {
+  "a": [
+   "Powerage",
+   "Back in Black",
+   "Highway to Hell",
+   "Dirty Deeds Done Dirt Cheap"
+  ],
+  "category": "Discografia",
+  "correct": 2,
+  "explanation": "Highway to Hell (1979) foi o último álbum do AC/DC com Bon Scott.",
+  "genre": "Hard Rock",
+  "level": 4,
+  "q": "Qual foi o último álbum de estúdio do AC/DC com Bon Scott nos vocais?",
+  "id": "L4-074"
+ },
+ {
+  "a": [
+   "Master of Reality",
+   "Vol. 4",
+   "Sabbath Bloody Sabbath",
+   "Paranoid"
+  ],
+  "category": "Álbuns",
+  "correct": 3,
+  "explanation": "'War Pigs' abre Paranoid (1970), do Black Sabbath.",
+  "genre": "Heavy Metal",
+  "level": 4,
+  "q": "'War Pigs' é a faixa de abertura de qual álbum do Black Sabbath?",
+  "id": "L4-075"
+ },
+ {
+  "a": [
+   "1986",
+   "1985",
+   "1987",
+   "1988"
+  ],
+  "category": "Álbuns",
+  "correct": 0,
+  "explanation": "Peace Sells... but Who's Buying?, do Megadeth, saiu em 1986.",
+  "genre": "Thrash Metal",
+  "level": 4,
+  "q": "Em que ano o Megadeth lançou Peace Sells... but Who's Buying?",
+  "id": "L4-076"
+ },
+ {
+  "a": [
+   "1988",
+   "1989",
+   "1990",
+   "1991"
+  ],
+  "category": "Álbuns",
+  "correct": 2,
+  "explanation": "Cowboys from Hell, do Pantera, foi lançado em 1990.",
+  "genre": "Groove Metal",
+  "level": 4,
+  "q": "Em que ano o Pantera lançou Cowboys from Hell?",
+  "id": "L4-077"
+ },
+ {
+  "a": [
+   "Schizophrenia",
+   "Beneath the Remains",
+   "Chaos A.D.",
+   "Roots"
+  ],
+  "category": "Discografia",
+  "correct": 1,
+  "explanation": "Beneath the Remains (1989) veio logo antes de Arise (1991) na discografia do Sepultura.",
+  "genre": "Thrash Metal",
+  "level": 4,
+  "q": "Qual álbum de estúdio do Sepultura veio imediatamente antes de Arise?",
+  "id": "L4-078"
+ },
+ {
+  "a": [
+   "1991",
+   "1992",
+   "1994",
+   "1993"
+  ],
+  "category": "Estreia",
+  "correct": 3,
+  "explanation": "Angels Cry, álbum de estreia do Angra, saiu em 1993.",
+  "genre": "Power Metal",
+  "level": 4,
+  "q": "Em que ano saiu Angels Cry, álbum de estreia do Angra?",
+  "id": "L4-079"
+ },
+ {
+  "a": [
+   "1985",
+   "1984",
+   "1986",
+   "1987"
+  ],
+  "category": "Estreia",
+  "correct": 0,
+  "explanation": "Walls of Jericho, álbum de estreia do Helloween, foi lançado em 1985.",
+  "genre": "Speed Metal",
+  "level": 4,
+  "q": "Em que ano saiu Walls of Jericho, álbum de estreia do Helloween?",
+  "id": "L4-080"
+ },
+ {
+  "a": [
+   "1987",
+   "1988",
+   "1989",
+   "1990"
+  ],
+  "category": "Álbuns",
+  "correct": 1,
+  "explanation": "Keeper of the Seven Keys Part II, do Helloween, saiu em 1988.",
+  "genre": "Power Metal",
+  "level": 4,
+  "q": "Em que ano o Helloween lançou Keeper of the Seven Keys Part II?",
+  "id": "L4-081"
+ },
+ {
+  "a": [
+   "1988",
+   "1989",
+   "1990",
+   "1991"
+  ],
+  "category": "Álbuns",
+  "correct": 2,
+  "explanation": "Painkiller, do Judas Priest, foi lançado em 1990.",
+  "genre": "Heavy Metal",
+  "level": 4,
+  "q": "Em que ano o Judas Priest lançou Painkiller?",
+  "id": "L4-082"
+ },
+ {
+  "a": [
+   "1979",
+   "1981",
+   "1982",
+   "1980"
+  ],
+  "category": "Estreia",
+  "correct": 3,
+  "explanation": "Blizzard of Ozz, estreia solo de Ozzy Osbourne, saiu em 1980.",
+  "genre": "Heavy Metal",
+  "level": 4,
+  "q": "Em que ano saiu Blizzard of Ozz, álbum de estreia solo de Ozzy Osbourne?",
+  "id": "L4-083"
+ },
+ {
+  "a": [
+   "1978",
+   "1977",
+   "1979",
+   "1980"
+  ],
+  "category": "Estreia",
+  "correct": 0,
+  "explanation": "O álbum de estreia homônimo do Van Halen foi lançado em 1978.",
+  "genre": "Hard Rock",
+  "level": 4,
+  "q": "Em que ano saiu o álbum de estreia do Van Halen?",
+  "id": "L4-084"
+ },
+ {
+  "a": [
+   "1968",
+   "1969",
+   "1970",
+   "1967"
+  ],
+  "category": "Álbuns",
+  "correct": 1,
+  "explanation": "Abbey Road, dos Beatles, foi lançado em 1969.",
+  "genre": "Rock Clássico",
+  "level": 4,
+  "q": "Em que ano os Beatles lançaram Abbey Road?",
+  "id": "L4-085"
+ },
+ {
+  "a": [
+   "1969",
+   "1970",
+   "1971",
+   "1972"
+  ],
+  "category": "Álbuns",
+  "correct": 2,
+  "explanation": "Who's Next, do The Who, saiu em 1971.",
+  "genre": "Hard Rock",
+  "level": 4,
+  "q": "Em que ano o The Who lançou Who's Next?",
+  "id": "L4-086"
+ },
+ {
+  "a": [
+   "1969",
+   "1970",
+   "1972",
+   "1971"
+  ],
+  "category": "Álbuns",
+  "correct": 3,
+  "explanation": "Fragile, quarto álbum de estúdio do Yes, com 'Roundabout', saiu em 1971.",
+  "genre": "Prog Rock",
+  "level": 4,
+  "q": "Em que ano o Yes lançou Fragile, álbum de 'Roundabout'?",
+  "id": "L4-087"
+ },
+ {
+  "a": [
+   "Symbolic",
+   "Individual Thought Patterns",
+   "Spiritual Healing",
+   "The Sound of Perseverance"
+  ],
+  "category": "Discografia",
+  "correct": 1,
+  "explanation": "Individual Thought Patterns (1993) sucedeu Human (1991) na discografia do Death.",
+  "genre": "Death Metal",
+  "level": 4,
+  "q": "Qual álbum do Death veio logo depois de Human?",
+  "id": "L4-088"
+ },
+ {
+  "a": [
+   "1989",
+   "1987",
+   "1988",
+   "1990"
+  ],
+  "category": "Álbuns",
+  "correct": 0,
+  "explanation": "Agent Orange, do Sodom, foi lançado em 1989.",
+  "genre": "Thrash Metal",
+  "level": 4,
+  "q": "Em que ano o Sodom lançou Agent Orange?",
+  "id": "L4-089"
+ },
+ {
+  "a": [
+   "Walk",
+   "Fucking Hostile",
+   "Mouth for War",
+   "Cowboys from Hell"
+  ],
+  "category": "Álbuns",
+  "correct": 2,
+  "explanation": "'Mouth for War' abre Vulgar Display of Power (1992), do Pantera.",
+  "genre": "Groove Metal",
+  "level": 4,
+  "q": "Qual faixa abre o álbum Vulgar Display of Power, do Pantera?",
+  "id": "L4-090"
+ },
+ {
+  "a": [
+   "Chaos A.D.",
+   "Against",
+   "Nation",
+   "Roots"
+  ],
+  "category": "Discografia",
+  "correct": 3,
+  "explanation": "Roots (1996) foi o último álbum do Sepultura com Max Cavalera.",
+  "genre": "Groove Metal",
+  "level": 4,
+  "q": "Qual foi o último álbum de estúdio do Sepultura com Max Cavalera?",
+  "id": "L4-091"
+ },
+ {
+  "a": [
+   "1998",
+   "1995",
+   "2002",
+   "1990"
+  ],
+  "category": "Discografia",
+  "correct": 0,
+  "explanation": "Nightfall in Middle-Earth, do Blind Guardian, saiu em 1998.",
+  "genre": "Power Metal",
+  "level": 4,
+  "q": "Em que ano o Blind Guardian lançou Nightfall in Middle-Earth?",
+  "id": "L4-092"
+ },
+ {
+  "a": [
+   "Technical Ecstasy",
+   "Never Say Die!",
+   "Sabotage",
+   "Heaven and Hell"
+  ],
+  "category": "Discografia",
+  "correct": 1,
+  "explanation": "Never Say Die! (1978) foi o último álbum da primeira passagem de Ozzy Osbourne pelo Black Sabbath.",
+  "genre": "Heavy Metal",
+  "level": 4,
+  "q": "Qual foi o último álbum de estúdio do Black Sabbath com Ozzy Osbourne em sua primeira passagem pela banda?",
+  "id": "L4-093"
+ },
+ {
+  "a": [
+   "Powerslave",
+   "Seventh Son of a Seventh Son",
+   "Somewhere in Time",
+   "Fear of the Dark"
+  ],
+  "category": "Discografia",
+  "correct": 2,
+  "explanation": "Somewhere in Time (1986) sucedeu Powerslave (1984) entre os álbuns de estúdio do Iron Maiden.",
+  "genre": "Heavy Metal",
+  "level": 4,
+  "q": "Qual álbum de estúdio do Iron Maiden veio logo depois de Powerslave?",
+  "id": "L4-094"
+ },
+ {
+  "a": [
+   "Bruce Dickinson",
+   "Paul Di'Anno",
+   "Blaze Bayley",
+   "Dennis Wilcock"
+  ],
+  "category": "Formação",
+  "correct": 1,
+  "explanation": "Paul Di'Anno cantou nos dois primeiros álbuns do Iron Maiden, de 1980 e 1981, antes da entrada de Bruce Dickinson.",
+  "genre": "Heavy/NWOBHM",
+  "level": 4,
+  "q": "Quem era o vocalista do Iron Maiden nos álbuns 'Iron Maiden' (1980) e 'Killers' (1981)?",
+  "id": "L4-095"
+ },
+ {
+  "a": [
+   "Paul Di'Anno",
+   "Dennis Wilcock",
+   "Steve Harris",
+   "Blaze Bayley"
+  ],
+  "category": "Formação",
+  "correct": 3,
+  "explanation": "Blaze Bayley assumiu os vocais do Iron Maiden após a saída de Bruce Dickinson e estreou em 'The X Factor' (1995).",
+  "genre": "Heavy metal clássico",
+  "level": 4,
+  "q": "Quem assumiu os vocais do Iron Maiden após a saída de Bruce Dickinson, estreando em 'The X Factor' (1995)?",
+  "id": "L4-096"
+ },
+ {
+  "a": [
+   "Kai Hansen",
+   "Roland Grapow",
+   "Andi Deris",
+   "Michael Kiske"
+  ],
+  "category": "Formação",
+  "correct": 0,
+  "explanation": "Kai Hansen acumulava guitarra e vocais no Helloween até Michael Kiske assumir o microfone na era 'Keeper'.",
+  "genre": "Power metal",
+  "level": 4,
+  "q": "Quem era o vocalista original do Helloween, cantando em 'Walls of Jericho' (1985) antes da chegada de Michael Kiske?",
+  "id": "L4-097"
+ },
+ {
+  "a": [
+   "Robert Trujillo",
+   "Dave Ellefson",
+   "Jason Newsted",
+   "Ron McGovney"
+  ],
+  "category": "Formação",
+  "correct": 2,
+  "explanation": "Jason Newsted, vindo do Flotsam and Jetsam, entrou no Metallica após a morte de Cliff Burton em 1986.",
+  "genre": "Thrash metal",
+  "level": 4,
+  "q": "Qual baixista entrou no Metallica após a morte de Cliff Burton, em 1986?",
+  "id": "L4-098"
+ },
+ {
+  "a": [
+   "Andreas Kisser",
+   "Derrick Green",
+   "Eloy Casagrande",
+   "Jean Dolabella"
+  ],
+  "category": "Formação",
+  "correct": 1,
+  "explanation": "O americano Derrick Green assumiu os vocais do Sepultura após a saída de Max Cavalera, estreando em 'Against' (1998).",
+  "genre": "Metal Brasileiro",
+  "level": 4,
+  "q": "Quem assumiu os vocais do Sepultura após a saída de Max Cavalera, em 1996?",
+  "id": "L4-099"
+ },
+ {
+  "a": [
+   "Edu Falaschi",
+   "Rafael Bittencourt",
+   "Andre Matos",
+   "Fabio Lione"
+  ],
+  "category": "Formação",
+  "correct": 0,
+  "explanation": "Edu Falaschi entrou no Angra após a saída de Andre Matos e estreou no álbum 'Rebirth', de 2001.",
+  "genre": "Power metal",
+  "level": 4,
+  "q": "Qual vocalista estreou no Angra no álbum 'Rebirth' (2001), após a saída de Andre Matos?",
+  "id": "L4-100"
+ },
+ {
+  "a": [
+   "Rob Halford",
+   "Michael Sweet",
+   "Ralf Scheepers",
+   "Tim 'Ripper' Owens"
+  ],
+  "category": "Formação",
+  "correct": 3,
+  "explanation": "Tim 'Ripper' Owens, descoberto em uma banda tributo, cantou no Judas Priest em 'Jugulator' e 'Demolition'.",
+  "genre": "Heavy metal clássico",
+  "level": 4,
+  "q": "Quem foi o vocalista do Judas Priest em 'Jugulator' (1997), durante o afastamento de Rob Halford?",
+  "id": "L4-101"
+ },
+ {
+  "a": [
+   "Johan Liiva",
+   "Angela Gossow",
+   "Alissa White-Gluz",
+   "Jeff Loomis"
+  ],
+  "category": "Formação",
+  "correct": 2,
+  "explanation": "A canadense Alissa White-Gluz substituiu Angela Gossow nos vocais do Arch Enemy em 2014.",
+  "genre": "Melodic death metal",
+  "level": 4,
+  "q": "Qual vocalista substituiu Angela Gossow no Arch Enemy, em 2014?",
+  "id": "L4-102"
+ },
+ {
+  "a": [
+   "Dave Evans",
+   "Brian Johnson",
+   "Mark Evans",
+   "Bon Scott"
+  ],
+  "category": "Formação",
+  "correct": 0,
+  "explanation": "Dave Evans foi o primeiro vocalista do AC/DC, em 1974, antes de Bon Scott assumir o posto.",
+  "genre": "Hard rock",
+  "level": 4,
+  "q": "Quem foi o vocalista original do AC/DC, antes da entrada de Bon Scott?",
+  "id": "L4-103"
+ },
+ {
+  "a": [
+   "Les Binks",
+   "Scott Travis",
+   "Simon Phillips",
+   "Dave Holland"
+  ],
+  "category": "Músicos",
+  "correct": 1,
+  "explanation": "'Painkiller' (1990) marcou a estreia do baterista Scott Travis no Judas Priest.",
+  "genre": "Heavy metal clássico",
+  "level": 4,
+  "q": "Qual baterista estreou no Judas Priest no álbum 'Painkiller' (1990)?",
+  "id": "L4-104"
+ },
+ {
+  "a": [
+   "Gary Holt",
+   "Rob Dukes",
+   "Steve 'Zetro' Souza",
+   "Paul Baloff"
+  ],
+  "category": "Músicos",
+  "correct": 3,
+  "explanation": "Paul Baloff era o vocalista do Exodus na estreia 'Bonded by Blood', de 1985.",
+  "genre": "Thrash metal",
+  "level": 4,
+  "q": "Quem era o vocalista do Exodus no álbum de estreia 'Bonded by Blood' (1985)?",
+  "id": "L4-105"
+ },
+ {
+  "a": [
+   "Chuck Behler",
+   "Gar Samuelson",
+   "Nick Menza",
+   "Jimmy DeGrasso"
+  ],
+  "category": "Músicos",
+  "correct": 2,
+  "explanation": "Nick Menza tocou bateria na formação clássica do Megadeth de 'Rust in Peace' e 'Countdown to Extinction'.",
+  "genre": "Thrash metal",
+  "level": 4,
+  "q": "Quem era o baterista do Megadeth em 'Rust in Peace' (1990)?",
+  "id": "L4-106"
+ },
+ {
+  "a": [
+   "'Metal Massacre', coletânea com Metallica e Ratt",
+   "'Kill 'Em All', do Metallica",
+   "'Show No Mercy', do Slayer",
+   "'Fistful of Metal', do Anthrax"
+  ],
+  "category": "Selos",
+  "correct": 0,
+  "explanation": "A Metal Blade nasceu com a coletânea 'Metal Massacre' (1982), que trazia a primeira gravação do Metallica.",
+  "genre": "Selos e produção",
+  "level": 4,
+  "q": "Qual foi o primeiro lançamento da Metal Blade Records, em 1982?",
+  "id": "L4-107"
+ },
+ {
+  "a": [
+   "Karl-Ulrich Walterbach",
+   "Monte Conner",
+   "Markus Staiger",
+   "Digby Pearson"
+  ],
+  "category": "Selos",
+  "correct": 3,
+  "explanation": "Digby Pearson fundou a Earache Records em Nottingham, em 1985, a partir de um fanzine e da venda de discos pelo correio.",
+  "genre": "Selos e produção",
+  "level": 4,
+  "q": "Quem fundou a gravadora inglesa Earache Records?",
+  "id": "L4-108"
+ },
+ {
+  "a": [
+   "Metal Blade Records",
+   "Megaforce Records",
+   "Roadrunner Records",
+   "Combat Records"
+  ],
+  "category": "Selos",
+  "correct": 1,
+  "explanation": "A Megaforce, de Jon e Marsha Zazula, lançou 'Kill 'Em All' em 1983, após o Metallica não conseguir contrato com selos maiores.",
+  "genre": "Selos e produção",
+  "level": 4,
+  "q": "Por qual selo saiu 'Kill 'Em All' (1983), álbum de estreia do Metallica?",
+  "id": "L4-109"
+ },
+ {
+  "a": [
+   "Earache Records",
+   "Noise Records",
+   "Combat Records",
+   "Steamhammer"
+  ],
+  "category": "Selos",
+  "correct": 2,
+  "explanation": "A Combat Records lançou a estreia do Megadeth em 1985; a Capitol assumiu a banda a partir do álbum seguinte.",
+  "genre": "Selos e produção",
+  "level": 4,
+  "q": "Qual selo lançou 'Killing Is My Business... and Business Is Good!' (1985), estreia do Megadeth?",
+  "id": "L4-110"
+ },
+ {
+  "a": [
+   "Noise Records",
+   "Century Media",
+   "Roadrunner Records",
+   "Nuclear Blast"
+  ],
+  "category": "Selos",
+  "correct": 0,
+  "explanation": "A alemã Noise Records lançou os primeiros álbuns do Kreator, incluindo 'Pleasure to Kill', de 1986.",
+  "genre": "Selos e produção",
+  "level": 4,
+  "q": "Por qual selo alemão saiu 'Pleasure to Kill' (1986), do Kreator?",
+  "id": "L4-111"
+ },
+ {
+  "a": [
+   "Chakal",
+   "Overdose",
+   "Mutilator",
+   "Sarcófago"
+  ],
+  "category": "Selos",
+  "correct": 1,
+  "explanation": "O split de 1985 da Cogumelo juntou 'Bestial Devastation', do Sepultura, e 'Século XX', do Overdose.",
+  "genre": "Metal Brasileiro",
+  "level": 4,
+  "q": "Com qual banda mineira o Sepultura dividiu o split lançado pela Cogumelo em 1985?",
+  "id": "L4-112"
+ },
+ {
+  "a": [
+   "Fenriz",
+   "Satyr",
+   "Varg Vikernes",
+   "Euronymous"
+  ],
+  "category": "Selos",
+  "correct": 3,
+  "explanation": "Euronymous, guitarrista do Mayhem, criou a Deathlike Silence Productions, que lançou o primeiro álbum do Burzum.",
+  "genre": "Selos e produção",
+  "level": 4,
+  "q": "Quem fundou a Deathlike Silence Productions, selo norueguês que lançou a estreia do Burzum?",
+  "id": "L4-113"
+ },
+ {
+  "a": [
+   "Scott Burns",
+   "Andy Wallace",
+   "Ross Robinson",
+   "Bob Rock"
+  ],
+  "category": "Produção",
+  "correct": 0,
+  "explanation": "Scott Burns produziu 'Beneath the Remains' no Morrisound, em Tampa, ligando o Sepultura à cena death metal da Flórida.",
+  "genre": "Selos e produção",
+  "level": 4,
+  "q": "Quem produziu 'Beneath the Remains' (1989), do Sepultura?",
+  "id": "L4-114"
+ },
+ {
+  "a": [
+   "Dave Mustaine",
+   "Max Norman",
+   "Andy Sneap",
+   "Colin Richardson"
+  ],
+  "category": "Produção",
+  "correct": 2,
+  "explanation": "Andy Sneap coproduziu (com Dave Mustaine) e mixou 'Endgame' (2009), um dos álbuns mais elogiados da fase tardia do Megadeth.",
+  "genre": "Selos e produção",
+  "level": 4,
+  "q": "Quem produziu o álbum 'Endgame' (2009), do Megadeth?",
+  "id": "L4-115"
+ },
+ {
+  "a": [
+   "Brendan O'Brien",
+   "Rick Rubin",
+   "Butch Vig",
+   "Terry Date"
+  ],
+  "category": "Produção",
+  "correct": 3,
+  "explanation": "Terry Date produziu a sequência clássica do Pantera de 'Cowboys from Hell' a 'The Great Southern Trendkill'.",
+  "genre": "Selos e produção",
+  "level": 4,
+  "q": "Quem produziu 'Cowboys from Hell' (1990), do Pantera?",
+  "id": "L4-116"
+ },
+ {
+  "a": [
+   "Peter Tägtgren",
+   "Tomas Skogsberg",
+   "Dan Swanö",
+   "Fredrik Nordström"
+  ],
+  "category": "Produção",
+  "correct": 1,
+  "explanation": "Tomas Skogsberg comandava o Sunlight Studio, em Estocolmo, berço do som 'buzzsaw' do death metal sueco.",
+  "genre": "Selos e produção",
+  "level": 4,
+  "q": "Quem comandava o Sunlight Studio, em Estocolmo, onde o Entombed gravou 'Left Hand Path' (1990)?",
+  "id": "L4-117"
+ },
+ {
+  "a": [
+   "Peter Tägtgren",
+   "Mikael Åkerfeldt",
+   "Jesper Strömblad",
+   "Anders Fridén"
+  ],
+  "category": "Produção",
+  "correct": 0,
+  "explanation": "Peter Tägtgren, do Hypocrisy, é o dono e produtor do Abyss Studio, na Suécia.",
+  "genre": "Selos e produção",
+  "level": 4,
+  "q": "Qual músico e produtor sueco comanda o Abyss Studio, usado por bandas como Dimmu Borgir e Immortal?",
+  "id": "L4-118"
+ },
+ {
+  "a": [
+   "Ihsahn",
+   "Hellhammer",
+   "Pytten (Eirik Hundvin)",
+   "Kristian 'Gaahl' Espedal"
+  ],
+  "category": "Produção",
+  "correct": 2,
+  "explanation": "Pytten, nome artístico de Eirik Hundvin, produziu clássicos do black metal norueguês no Grieghallen, em Bergen.",
+  "genre": "Selos e produção",
+  "level": 4,
+  "q": "Quem era o produtor e engenheiro do Grieghallen, estúdio de Bergen onde Emperor e Enslaved gravaram clássicos dos anos 1990?",
+  "id": "L4-119"
+ },
+ {
+  "a": [
+   "Abbey Road, em Londres",
+   "Compass Point, nas Bahamas",
+   "Sunset Sound, em Los Angeles",
+   "Electric Lady, em Nova York"
+  ],
+  "category": "Produção",
+  "correct": 1,
+  "explanation": "O AC/DC gravou 'Back in Black' no Compass Point Studios, em Nassau, nas Bahamas, com produção de Mutt Lange.",
+  "genre": "Selos e produção",
+  "level": 4,
+  "q": "Em qual estúdio o AC/DC gravou 'Back in Black' (1980)?",
+  "id": "L4-120"
+ },
+ {
+  "a": [
    "Brighton",
    "Liverpool",
    "Blackpool",
@@ -4871,5 +8171,860 @@ export const QUESTIONS = [
   "level": 5,
   "q": "Qual elemento é especialmente associado ao Death Metal dissonante/cavernoso?",
   "id": "L5-063"
+ },
+ {
+  "a": [
+   "Motocicletas de grande cilindrada",
+   "Scooters italianas como Vespa e Lambretta",
+   "Carros conversíveis americanos",
+   "Bicicletas de corrida francesas"
+  ],
+  "category": "Subculturas",
+  "correct": 1,
+  "explanation": "Os mods adotaram scooters italianas, ternos ajustados e parkas, enquanto os rockers preferiam motos e jaquetas de couro.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "Nos anos 1960 britânicos, qual veículo virou marca registrada dos mods, em contraste com as motocicletas dos rockers?",
+  "id": "L5-064"
+ },
+ {
+  "a": [
+   "Ska, rocksteady e o reggae inicial",
+   "Death metal e grindcore",
+   "Synthpop e new romantic",
+   "Country e bluegrass"
+  ],
+  "category": "Subculturas",
+  "correct": 0,
+  "explanation": "A primeira geração skinhead era de jovens trabalhadores influenciados pelos rude boys jamaicanos e pela música negra caribenha.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "Os skinheads originais, surgidos na Inglaterra no fim dos anos 1960, ouviam principalmente quais ritmos?",
+  "id": "L5-065"
+ },
+ {
+  "a": [
+   "Madness",
+   "The Selecter",
+   "The Specials",
+   "Bad Manners"
+  ],
+  "category": "História",
+  "correct": 2,
+  "explanation": "Jerry Dammers, dos Specials, criou a 2 Tone, que misturou ska, punk e new wave com o xadrez preto e branco como símbolo.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "O selo 2 Tone Records, de Coventry, foi fundado em 1979 por Jerry Dammers, tecladista de qual banda?",
+  "id": "L5-066"
+ },
+ {
+  "a": [
+   "Sham 69",
+   "Cockney Rejects",
+   "Angelic Upstarts",
+   "UK Subs"
+  ],
+  "category": "Origens de termos",
+  "correct": 1,
+  "explanation": "Bushell, da revista Sounds, pegou o 'Oi! Oi! Oi!' dos Cockney Rejects para batizar aquela vertente do punk em 1980.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "O termo Oi!, para o punk de rua britânico, foi popularizado pelo jornalista Garry Bushell a partir do grito de guerra de qual banda?",
+  "id": "L5-067"
+ },
+ {
+  "a": [
+   "The Police",
+   "Squeeze",
+   "XTC",
+   "The Jam"
+  ],
+  "category": "História",
+  "correct": 3,
+  "explanation": "O The Jam liderou o revival mod de 1978-79, retomando ternos, scooters e o som dos anos 1960 com energia punk.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "Qual banda de Paul Weller foi o nome central do mod revival britânico do fim dos anos 1970?",
+  "id": "L5-068"
+ },
+ {
+  "a": [
+   "Na era eduardiana, do início do século XX",
+   "No faroeste americano do século XIX",
+   "Nos uniformes da Segunda Guerra Mundial",
+   "Na moda futurista da ficção científica"
+  ],
+  "category": "Subculturas",
+  "correct": 0,
+  "explanation": "Os teddy boys adaptaram a alfaiataria eduardiana (de Eduardo VII) e foram a primeira subcultura jovem britânica ligada ao rock'n'roll.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "O visual dos teddy boys britânicos dos anos 1950, com casacos longos e sapatos de sola grossa, era inspirado em qual época?",
+  "id": "L5-069"
+ },
+ {
+  "a": [
+   "Allen Ginsberg",
+   "Ken Kesey",
+   "Timothy Leary",
+   "Ram Dass"
+  ],
+  "category": "História",
+  "correct": 2,
+  "explanation": "O psicólogo Timothy Leary lançou a frase em 1966-67, defendendo a expansão da consciência e o abandono das convenções.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "Quem popularizou o lema hippie 'turn on, tune in, drop out' nos anos 1960?",
+  "id": "L5-070"
+ },
+ {
+  "a": [
+   "Japão e Coreia do Sul",
+   "Índia e Nepal",
+   "Austrália e Nova Zelândia",
+   "México e Guatemala"
+  ],
+  "category": "História",
+  "correct": 1,
+  "explanation": "Milhares de hippies viajaram por terra da Europa até a Índia e o Nepal em busca de espiritualidade e vida alternativa.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "A chamada Hippie Trail, rota terrestre percorrida por jovens nos anos 1960 e 1970, ligava a Europa principalmente a quais destinos?",
+  "id": "L5-071"
+ },
+ {
+  "a": [
+   "Sniffin' Glue",
+   "Ripped and Torn",
+   "Punk",
+   "Sideburns"
+  ],
+  "category": "Revistas e mídia",
+  "correct": 3,
+  "explanation": "O diagrama dos três acordes foi publicado no fanzine Sideburns, de Tony Moon, e virou manifesto do faça-você-mesmo punk.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "O famoso diagrama punk 'isto é um acorde, isto é outro, isto é um terceiro — agora monte uma banda' saiu em 1977 em qual fanzine?",
+  "id": "L5-072"
+ },
+ {
+  "a": [
+   "Identificar menores de idade que não podiam receber bebida alcoólica",
+   "Marcar quem já tinha pago a entrada",
+   "Indicar os organizadores do show",
+   "Sinalizar luto por músicos mortos"
+  ],
+  "category": "Subculturas",
+  "correct": 0,
+  "explanation": "Clubes marcavam as mãos dos menores com um X; jovens straight edge adotaram a marca como símbolo de abstinência.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "O 'X' desenhado nas mãos, símbolo do straight edge, nasceu nos shows all-ages para quê?",
+  "id": "L5-073"
+ },
+ {
+  "a": [
+   "Los Angeles, com o L7",
+   "Olympia, com o Bikini Kill",
+   "Nova York, com o Sonic Youth",
+   "Chicago, com Liz Phair"
+  ],
+  "category": "Subculturas",
+  "correct": 1,
+  "explanation": "Em Olympia, Washington, bandas como Bikini Kill uniram punk, feminismo e fanzines no movimento riot grrrl.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "O movimento riot grrrl, punk feminista do início dos anos 1990, surgiu em qual cidade e teve qual banda como símbolo?",
+  "id": "L5-074"
+ },
+ {
+  "a": [
+   "Wave-Gotik-Treffen",
+   "M'era Luna",
+   "Whitby Goth Weekend",
+   "Amphi Festival"
+  ],
+  "category": "Subculturas",
+  "correct": 2,
+  "explanation": "O Whitby Goth Weekend reúne góticos na cidade costeira onde Bram Stoker ambientou parte de 'Drácula'.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "Qual encontro gótico acontece duas vezes por ano em Whitby, cidade inglesa ligada ao romance 'Drácula'?",
+  "id": "L5-075"
+ },
+ {
+  "a": [
+   "Nova York",
+   "Londres",
+   "Berlim",
+   "Los Angeles"
+  ],
+  "category": "Subculturas",
+  "correct": 3,
+  "explanation": "O deathrock surgiu na cena punk de Los Angeles, misturando horror, glam e pós-punk sombrio.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "A cena deathrock, de bandas como Christian Death e 45 Grave, nasceu no início dos anos 1980 em qual cidade?",
+  "id": "L5-076"
+ },
+ {
+  "a": [
+   "Bad Brains",
+   "Minor Threat",
+   "Black Flag",
+   "Cro-Mags"
+  ],
+  "category": "Origens de termos",
+  "correct": 0,
+  "explanation": "Fãs do Bad Brains teriam ouvido 'mosh' no lugar de 'mash', gíria jamaicana para esmagar/amassar, e o termo pegou.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "Segundo o relato mais difundido, o termo 'mosh' nasceu quando fãs entenderam errado o grito 'mash' de qual banda hardcore?",
+  "id": "L5-077"
+ },
+ {
+  "a": [
+   "Electronic modern",
+   "Emotional hardcore",
+   "Extreme metal opera",
+   "English mod revival"
+  ],
+  "category": "Origens de termos",
+  "correct": 1,
+  "explanation": "Emo vem de 'emotional hardcore', nome dado à vertente mais emotiva e confessional do hardcore dos anos 1980.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "Originalmente, a palavra 'emo' é abreviação de qual expressão em inglês?",
+  "id": "L5-078"
+ },
+ {
+  "a": [
+   "Washington, D.C.",
+   "Chicago",
+   "San Diego",
+   "Seattle"
+  ],
+  "category": "Subculturas",
+  "correct": 2,
+  "explanation": "San Diego foi o berço do screamo, hardcore caótico e gritado ligado a selos independentes locais.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "O screamo, com bandas como Heroin e Antioch Arrow, surgiu no início dos anos 1990 em qual cidade americana?",
+  "id": "L5-079"
+ },
+ {
+  "a": [
+   "The Batcave",
+   "Studio 54",
+   "The Haçienda",
+   "Blitz"
+  ],
+  "category": "Subculturas",
+  "correct": 3,
+  "explanation": "No Blitz nasceram o visual andrógino e teatral dos new romantics, de bandas como Visage, Duran Duran e Spandau Ballet.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "Qual clube londrino, comandado por Steve Strange, foi o centro da subcultura new romantic no início dos anos 1980?",
+  "id": "L5-080"
+ },
+ {
+  "a": [
+   "Proteger contra o mau-olhado",
+   "Pedir sorte em jogos de azar",
+   "Comemorar vitória esportiva",
+   "Pedir silêncio em cerimônias"
+  ],
+  "category": "Origens de termos",
+  "correct": 0,
+  "explanation": "A mano cornuta italiana é um amuleto contra o mau-olhado; Ronnie James Dio a aprendeu com a avó e a levou ao metal.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "Na Itália, o gesto dos chifres com indicador e mindinho, a 'mano cornuta', era usado tradicionalmente para quê?",
+  "id": "L5-081"
+ },
+ {
+  "a": [
+   "Heavy Metal Records",
+   "Neat Records",
+   "Music for Nations",
+   "Ebony Records"
+  ],
+  "category": "Subculturas",
+  "correct": 1,
+  "explanation": "A Neat Records, de David Wood, em Wallsend, foi o selo de Venom, Raven e Tygers of Pan Tang na NWOBHM.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "Qual selo de Wallsend, fundado por David Wood, lançou Venom, Raven e Tygers of Pan Tang na era da NWOBHM?",
+  "id": "L5-082"
+ },
+ {
+  "a": [
+   "Suécia",
+   "Japão",
+   "Alemanha",
+   "Canadá"
+  ],
+  "category": "Origens de termos",
+  "correct": 2,
+  "explanation": "Na Alemanha, o colete de patches do metalhead é a Kutte, peça central da cultura dos festivais de metal.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "Em qual país a battle jacket cheia de patches é tradicionalmente chamada de 'Kutte'?",
+  "id": "L5-083"
+ },
+ {
+  "a": [
+   "Vender ingressos de shows pelo correio",
+   "Gravar programas de rádio em fita para revender",
+   "Trocar instrumentos usados entre bandas",
+   "Trocar cópias de demos e gravações pelo correio, usando listas e flyers"
+  ],
+  "category": "História",
+  "correct": 3,
+  "explanation": "Fãs copiavam demos em cassete e as enviavam pelo correio ao mundo todo, espalhando bandas sem gravadora.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "Antes da internet, no que consistia a prática do tape trading no underground do metal e do punk?",
+  "id": "L5-084"
+ },
+ {
+  "a": [
+   "Aaron Elliott",
+   "Tim Yohannan",
+   "Mark Perry",
+   "Ian MacKaye"
+  ],
+  "category": "Revistas e mídia",
+  "correct": 0,
+  "explanation": "Aaron Elliott publica o Cometbus desde a adolescência, com crônicas da cena punk de Berkeley e de viagens.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "Quem criou, em 1981, o fanzine punk Cometbus, um dos mais longevos do underground americano?",
+  "id": "L5-085"
+ },
+ {
+  "a": [
+   "Estados Unidos",
+   "Reino Unido",
+   "Alemanha",
+   "França"
+  ],
+  "category": "Revistas e mídia",
+  "correct": 1,
+  "explanation": "A Metal Hammer nasceu no Reino Unido em 1983 e depois ganhou edições em vários países, como a alemã.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "A revista Metal Hammer, uma das maiores publicações de metal do mundo, foi lançada em 1983 em qual país?",
+  "id": "L5-086"
+ },
+ {
+  "a": [
+   "Ozzy Osbourne",
+   "Lemmy Kilmister",
+   "Angus Young, do AC/DC",
+   "Bruce Dickinson, do Iron Maiden"
+  ],
+  "category": "Revistas e mídia",
+  "correct": 2,
+  "explanation": "Angus Young, de uniforme escolar e guitarra, foi a capa inaugural da Kerrang! em 1981.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "Quem estampou a capa da primeira edição da revista Kerrang!, em junho de 1981?",
+  "id": "L5-087"
+ },
+ {
+  "a": [
+   "Lester Bangs",
+   "Nick Kent",
+   "Charles Shaar Murray",
+   "Geoff Barton"
+  ],
+  "category": "Revistas e mídia",
+  "correct": 3,
+  "explanation": "Geoff Barton batizou a New Wave of British Heavy Metal na Sounds e depois ajudou a fundar a Kerrang!.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "Qual jornalista cunhou a sigla NWOBHM nas páginas da revista britânica Sounds, em 1979?",
+  "id": "L5-088"
+ },
+ {
+  "a": [
+   "Corre em círculo ao redor de um espaço aberto em frente ao palco",
+   "Fica imóvel de braços cruzados observando a banda",
+   "Senta no chão em roda durante as baladas",
+   "Forma uma fila para subir ao palco um a um"
+  ],
+  "category": "Origens de termos",
+  "correct": 0,
+  "explanation": "No circle pit, os fãs geralmente correm em círculo no sentido anti-horário ao redor da roda aberta diante do palco.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "No circle pit, o que o público faz durante o show?",
+  "id": "L5-089"
+ },
+ {
+  "a": [
+   "O público escala a parede do fundo da casa de shows",
+   "O público se divide em dois lados e os dois grupos avançam um contra o outro",
+   "A banda derruba uma parede de amplificadores no palco",
+   "Os fãs formam uma parede humana para proteger o palco"
+  ],
+  "category": "Origens de termos",
+  "correct": 1,
+  "explanation": "No wall of death, a plateia se parte em dois blocos que correm um contra o outro quando a música explode.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "O que acontece no chamado wall of death durante um show de metal ou hardcore?",
+  "id": "L5-090"
+ },
+ {
+  "a": [
+   "Nancy Reagan",
+   "Hillary Clinton",
+   "Tipper Gore",
+   "Barbara Bush"
+  ],
+  "category": "História",
+  "correct": 2,
+  "explanation": "Tipper Gore cofundou o PMRC, cuja campanha ajudou a difundir o selo Parental Advisory nos discos.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "Quem cofundou em 1985 o PMRC, grupo americano que pressionou a indústria fonográfica por selos de alerta nas letras?",
+  "id": "L5-091"
+ },
+ {
+  "a": [
+   "Ozzy Osbourne",
+   "Black Sabbath",
+   "AC/DC",
+   "Judas Priest"
+  ],
+  "category": "História",
+  "correct": 3,
+  "explanation": "O Judas Priest foi julgado após o suicídio de dois fãs; o juiz encerrou o caso sem responsabilizar a banda.",
+  "genre": "Subculturas",
+  "level": 5,
+  "q": "Qual banda foi a julgamento em Nevada, em 1990, acusada de esconder mensagens subliminares na música 'Better By You, Better Than Me'?",
+  "id": "L5-092"
+ },
+ {
+  "a": [
+   "Studio Fredman",
+   "Sunlight Studio",
+   "Morrisound Recording",
+   "Unisound"
+  ],
+  "category": "Cenas por país",
+  "correct": 0,
+  "explanation": "Fredrik Nordström fundou o Studio Fredman em Gotemburgo, referência na produção do death metal melódico.",
+  "genre": "Cenas regionais",
+  "level": 5,
+  "q": "Qual estúdio de Gotemburgo, fundado por Fredrik Nordström, moldou o som de In Flames, At the Gates e Arch Enemy?",
+  "id": "L5-093"
+ },
+ {
+  "a": [
+   "Obituary",
+   "Cannibal Corpse",
+   "Deicide",
+   "Morbid Angel"
+  ],
+  "category": "Cenas por país",
+  "correct": 1,
+  "explanation": "O Cannibal Corpse surgiu em Buffalo em 1988 e depois se radicou em Tampa, na Flórida.",
+  "genre": "Cenas regionais",
+  "level": 5,
+  "q": "Qual banda associada ao death metal da Flórida na verdade se formou em Buffalo e só depois se mudou para Tampa?",
+  "id": "L5-094"
+ },
+ {
+  "a": [
+   "Mabuhay Gardens",
+   "The Stone",
+   "Ruthie's Inn",
+   "CBGB"
+  ],
+  "category": "Cenas por país",
+  "correct": 2,
+  "explanation": "O Ruthie's Inn, em Berkeley, foi palco central do thrash da Bay Area nos anos 1980.",
+  "genre": "Cenas regionais",
+  "level": 5,
+  "q": "Qual casa de shows em Berkeley foi palco central da Bay Area thrash, recebendo Exodus, Possessed e Vio-lence no início dos anos 1980?",
+  "id": "L5-095"
+ },
+ {
+  "a": [
+   "Dortmund e Bochum",
+   "Düsseldorf e Colônia",
+   "Frankfurt e Stuttgart",
+   "Essen e Gelsenkirchen"
+  ],
+  "category": "Cenas por país",
+  "correct": 3,
+  "explanation": "O Kreator surgiu em Essen e o Sodom em Gelsenkirchen, ambas na região industrial do Ruhr.",
+  "genre": "Cenas regionais",
+  "level": 5,
+  "q": "Kreator e Sodom, pilares do thrash teutônico, surgiram respectivamente em quais cidades da região do Ruhr?",
+  "id": "L5-096"
+ },
+ {
+  "a": [
+   "Wagner Lamounier",
+   "Max Cavalera",
+   "Jairo Guedz",
+   "Andreas Kisser"
+  ],
+  "category": "Cenas por país",
+  "correct": 0,
+  "explanation": "Wagner 'Antichrist' Lamounier foi o vocalista inicial do Sepultura e depois liderou o Sarcófago.",
+  "genre": "Cenas regionais",
+  "level": 5,
+  "q": "Quem foi o vocalista inicial do Sepultura em 1984, saiu antes da estreia e depois liderou o Sarcófago na cena de Belo Horizonte?",
+  "id": "L5-097"
+ },
+ {
+  "a": [
+   "Oslo",
+   "Notodden",
+   "Bergen",
+   "Trondheim"
+  ],
+  "category": "Cenas por país",
+  "correct": 1,
+  "explanation": "O Emperor foi formado em 1991 em Notodden, na Noruega, por Ihsahn e Samoth.",
+  "genre": "Cenas regionais",
+  "level": 5,
+  "q": "O Emperor, de Ihsahn e Samoth, formou-se em 1991 em qual cidade norueguesa?",
+  "id": "L5-098"
+ },
+ {
+  "a": [
+   "Varsóvia",
+   "Cracóvia",
+   "Gdańsk",
+   "Poznań"
+  ],
+  "category": "Cenas por país",
+  "correct": 2,
+  "explanation": "O Behemoth foi formado em 1991 em Gdańsk, cidade portuária no norte da Polônia.",
+  "genre": "Cenas regionais",
+  "level": 5,
+  "q": "O Behemoth, liderado por Nergal, formou-se em 1991 em qual cidade portuária polonesa?",
+  "id": "L5-099"
+ },
+ {
+  "a": [
+   "San Jose",
+   "Oakland",
+   "Berkeley",
+   "Huntington Park"
+  ],
+  "category": "Cenas por país",
+  "correct": 3,
+  "explanation": "O Slayer surgiu em Huntington Park, no condado de Los Angeles, fora da Bay Area.",
+  "genre": "Cenas regionais",
+  "level": 5,
+  "q": "O Slayer formou-se em 1981 em qual cidade da área de Los Angeles, diferente da Bay Area do thrash?",
+  "id": "L5-100"
+ },
+ {
+  "a": [
+   "Mutilator",
+   "Dorsal Atlântica",
+   "Vulcano",
+   "Korzus"
+  ],
+  "category": "Cenas por país",
+  "correct": 0,
+  "explanation": "A coletânea Warfare Noise reuniu Sarcófago, Holocausto, Chakal e Mutilator, quatro bandas mineiras.",
+  "genre": "Cenas regionais",
+  "level": 5,
+  "q": "A coletânea Warfare Noise (1986), marco da cena de Belo Horizonte, reuniu Sarcófago, Holocausto, Chakal e qual outra banda?",
+  "id": "L5-101"
+ },
+ {
+  "a": [
+   "Baviera",
+   "Schleswig-Holstein",
+   "Renânia do Norte-Vestfália",
+   "Saxônia"
+  ],
+  "category": "Festivais",
+  "correct": 1,
+  "explanation": "A vila de Wacken fica em Schleswig-Holstein, no norte da Alemanha.",
+  "genre": "Festivais e cultura",
+  "level": 5,
+  "q": "O Wacken Open Air acontece na vila de Wacken, em qual estado alemão?",
+  "id": "L5-102"
+ },
+ {
+  "a": [
+   "Motocultor",
+   "Download France",
+   "Fury Fest",
+   "Resurrection Fest"
+  ],
+  "category": "Festivais",
+  "correct": 2,
+  "explanation": "O festival de Clisson começou como Fury Fest em 2002 e virou Hellfest em 2006.",
+  "genre": "Festivais e cultura",
+  "level": 5,
+  "q": "O Hellfest, de Clisson, nasceu em 2002 com qual nome, adotando o nome atual em 2006?",
+  "id": "L5-103"
+ },
+ {
+  "a": [
+   "Reading Festival",
+   "Glastonbury",
+   "Sonisphere",
+   "Monsters of Rock"
+  ],
+  "category": "Festivais",
+  "correct": 3,
+  "explanation": "O Download ocupou Donington Park a partir de 2003, sucedendo o Monsters of Rock no mesmo local.",
+  "genre": "Festivais e cultura",
+  "level": 5,
+  "q": "O Download Festival, realizado em Donington Park desde 2003, é considerado sucessor de qual festival clássico no mesmo local?",
+  "id": "L5-104"
+ },
+ {
+  "a": [
+   "2004",
+   "2006",
+   "2008",
+   "2010"
+  ],
+  "category": "Festivais",
+  "correct": 0,
+  "explanation": "A primeira edição do Rock in Rio fora do Brasil foi em Lisboa, em 2004.",
+  "genre": "Festivais e cultura",
+  "level": 5,
+  "q": "Em que ano o Rock in Rio teve sua primeira edição fora do Brasil, em Lisboa?",
+  "id": "L5-105"
+ },
+ {
+  "a": [
+   "Anhembi",
+   "Estádio do Pacaembu",
+   "Estádio do Morumbi",
+   "Autódromo de Interlagos"
+  ],
+  "category": "Festivais",
+  "correct": 1,
+  "explanation": "A estreia brasileira do Monsters of Rock foi no Pacaembu, em São Paulo, em 1994.",
+  "genre": "Festivais e cultura",
+  "level": 5,
+  "q": "A primeira edição brasileira do Monsters of Rock, com Kiss, Slayer e Black Sabbath, ocorreu em 1994 em qual local paulistano?",
+  "id": "L5-106"
+ },
+ {
+  "a": [
+   "Knotfest Brasil",
+   "Lollapalooza Brasil",
+   "Summer Breeze Brasil",
+   "Monsters of Rock"
+  ],
+  "category": "Festivais",
+  "correct": 2,
+  "explanation": "O festival paulistano foi Summer Breeze Brasil em 2023 e 2024 e virou Bangers Open Air em 2025.",
+  "genre": "Festivais e cultura",
+  "level": 5,
+  "q": "O Bangers Open Air, em São Paulo, chamava-se como nas edições de 2023 e 2024?",
+  "id": "L5-107"
+ },
+ {
+  "a": [
+   "Aniversário de 30 anos",
+   "Mudança de cidade",
+   "Fusão com o Download",
+   "Acúmulo de adiamentos da pandemia"
+  ],
+  "category": "Festivais",
+  "correct": 3,
+  "explanation": "A edição dupla de 2022 compensou os cancelamentos causados pela pandemia de Covid-19.",
+  "genre": "Festivais e cultura",
+  "level": 5,
+  "q": "Por que o Hellfest de 2022 teve uma edição excepcional de sete dias, em dois fins de semana?",
+  "id": "L5-108"
+ },
+ {
+  "a": [
+   "Fortaleza de Josefov",
+   "Castelo de Praga",
+   "Mina de carvão",
+   "Anfiteatro romano"
+  ],
+  "category": "Festivais",
+  "correct": 0,
+  "explanation": "O Brutal Assault acontece dentro da fortaleza militar de Josefov, em Jaroměř.",
+  "genre": "Festivais e cultura",
+  "level": 5,
+  "q": "O Brutal Assault, festival extremo tcheco, acontece dentro de qual local histórico em Jaroměř?",
+  "id": "L5-109"
+ },
+ {
+  "a": [
+   "Iron Maiden",
+   "Guns N' Roses",
+   "Metallica",
+   "Kiss"
+  ],
+  "category": "Festivais",
+  "correct": 1,
+  "explanation": "Dois fãs morreram esmagados durante o show do Guns N' Roses no Monsters of Rock de 1988.",
+  "genre": "Festivais e cultura",
+  "level": 5,
+  "q": "A tragédia do Monsters of Rock de 1988 em Donington, com dois fãs mortos esmagados, ocorreu durante o show de qual banda?",
+  "id": "L5-110"
+ },
+ {
+  "a": [
+   "Yanomami",
+   "Guarani",
+   "Xavante",
+   "Kayapó"
+  ],
+  "category": "Metal brasileiro",
+  "correct": 2,
+  "explanation": "'Itsári' foi gravada com os Xavante na aldeia Pimentel Barbosa, em Mato Grosso, durante as sessões de Roots (1996).",
+  "genre": "Metal Brasileiro",
+  "level": 5,
+  "q": "A faixa 'Itsári', do álbum Roots do Sepultura, foi gravada com músicos de qual povo indígena?",
+  "id": "L5-111"
+ },
+ {
+  "a": [
+   "Lamb of God",
+   "Mastodon",
+   "Trivium",
+   "Slipknot"
+  ],
+  "category": "Metal brasileiro",
+  "correct": 3,
+  "explanation": "Eloy Casagrande foi anunciado como baterista do Slipknot em 2024.",
+  "genre": "Metal Brasileiro",
+  "level": 5,
+  "q": "Eloy Casagrande deixou o Sepultura em 2024 para assumir a bateria de qual banda americana?",
+  "id": "L5-112"
+ },
+ {
+  "a": [
+   "Secret Garden",
+   "Ømni",
+   "Aqua",
+   "Cycles of Pain"
+  ],
+  "category": "Metal brasileiro",
+  "correct": 0,
+  "explanation": "Secret Garden (2014) marcou a estreia de Fabio Lione, ex-Rhapsody, nos vocais do Angra.",
+  "genre": "Metal Brasileiro",
+  "level": 5,
+  "q": "Qual foi o primeiro álbum de estúdio do Angra com Fabio Lione nos vocais, lançado em 2014?",
+  "id": "L5-113"
+ },
+ {
+  "a": [
+   "Moyses Kolesne",
+   "Max Kolesne",
+   "Alex Camargo",
+   "Jairo Guedz"
+  ],
+  "category": "Metal brasileiro",
+  "correct": 1,
+  "explanation": "Max Kolesne é o baterista; Moyses toca guitarra e Alex Camargo canta e toca baixo.",
+  "genre": "Metal Brasileiro",
+  "level": 5,
+  "q": "No trio Krisiun, qual dos irmãos é o baterista?",
+  "id": "L5-114"
+ },
+ {
+  "a": [
+   "Soldiers of Sunrise",
+   "Evolution",
+   "Theatre of Fate",
+   "Coma Rage"
+  ],
+  "category": "Metal brasileiro",
+  "correct": 2,
+  "explanation": "Theatre of Fate, segundo álbum do Viper, trouxe 'Living for the Night' com Andre Matos nos vocais.",
+  "genre": "Metal Brasileiro",
+  "level": 5,
+  "q": "Qual álbum do Viper de 1989, com Andre Matos, trouxe 'Living for the Night' e consolidou a banda?",
+  "id": "L5-115"
+ },
+ {
+  "a": [
+   "Reason",
+   "Immortal",
+   "Origins",
+   "Ritual"
+  ],
+  "category": "Metal brasileiro",
+  "correct": 3,
+  "explanation": "Ritual (2002) foi a estreia do Shaman; Reason veio depois, em 2005.",
+  "genre": "Metal Brasileiro",
+  "level": 5,
+  "q": "O Shaman, formado por Andre Matos e os irmãos Mariutti após a saída do Angra, estreou em 2002 com qual álbum?",
+  "id": "L5-116"
+ },
+ {
+  "a": [
+   "Mayara Puertas",
+   "Fernanda Lira",
+   "Prika Amaral",
+   "Diva Satanica"
+  ],
+  "category": "Metal brasileiro",
+  "correct": 0,
+  "explanation": "Mayara Puertas entrou no Torture Squad em 2015 e estreou em álbum com Far Beyond Existence.",
+  "genre": "Metal Brasileiro",
+  "level": 5,
+  "q": "Quem assumiu os vocais do Torture Squad em 2015, estreando em álbum com Far Beyond Existence (2017)?",
+  "id": "L5-117"
+ },
+ {
+  "a": [
+   "Campinas",
+   "Leme",
+   "Sorocaba",
+   "Bauru"
+  ],
+  "category": "Metal brasileiro",
+  "correct": 1,
+  "explanation": "O Claustrofobia foi formado em 1994 em Leme, no interior de São Paulo.",
+  "genre": "Metal Brasileiro",
+  "level": 5,
+  "q": "O Claustrofobia, liderado por Marcus D'Angelo, surgiu em 1994 em qual cidade do interior paulista?",
+  "id": "L5-118"
+ },
+ {
+  "a": [
+   "Mudança para os Estados Unidos",
+   "Carreira política",
+   "Conversão evangélica",
+   "Lesão nas cordas vocais"
+  ],
+  "category": "História",
+  "correct": 2,
+  "explanation": "Rodolfo Abrantes saiu dos Raimundos em 2001 após sua conversão evangélica.",
+  "genre": "Rock brasileiro",
+  "level": 5,
+  "q": "Rodolfo Abrantes deixou os Raimundos em 2001 após qual mudança pessoal decisiva?",
+  "id": "L5-119"
+ },
+ {
+  "a": [
+   "Pena Schmidt",
+   "Carlos Eduardo Miranda",
+   "Rick Bonadio",
+   "Liminha"
+  ],
+  "category": "História",
+  "correct": 3,
+  "explanation": "Liminha, ex-Mutantes, produziu Cabeça Dinossauro, marco dos Titãs lançado em 1986.",
+  "genre": "Rock brasileiro",
+  "level": 5,
+  "q": "Quem produziu Cabeça Dinossauro (1986), álbum dos Titãs com 'Polícia' e 'Bichos Escrotos'?",
+  "id": "L5-120"
  }
 ];
