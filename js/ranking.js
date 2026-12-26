@@ -60,8 +60,20 @@ async function loadGlobal(){
     snap.forEach(doc=>{
       const r = doc.data(); i++;
       const d = document.createElement("div"); d.className = "ranking-item";
-      const left = document.createElement("span");
-      left.textContent = `#${i} · ${r.name} · Nível ${r.level} · ${r.correct}/${r.total} acertos`;
+      const left = document.createElement("span"); left.className = "ranking-main";
+      if(r.photo){
+        const avatar = document.createElement("img");
+        avatar.className = "ranking-avatar";
+        avatar.src = r.photo;
+        avatar.alt = `Avatar de ${r.name}`;
+        avatar.loading = "eager";
+        avatar.referrerPolicy = "no-referrer";
+        avatar.onerror = () => avatar.remove();
+        left.appendChild(avatar);
+      }
+      const label = document.createElement("span");
+      label.textContent = `#${i} · ${r.name} · Nível ${r.level} · ${r.correct}/${r.total} acertos`;
+      left.appendChild(label);
       const right = document.createElement("strong"); right.textContent = `${r.score} pts`;
       d.append(left, right); list.appendChild(d);
     });
