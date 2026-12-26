@@ -219,8 +219,22 @@ $("saveGlobalButton").addEventListener("click", async ()=>{
 $("nextButton").addEventListener("click", nextQuestion);
 $("hintButton").addEventListener("click", useHint);
 $("rankingButton").addEventListener("click", ()=>{ renderRanking(); if(window.__mqLoadGlobal) window.__mqLoadGlobal(); showScreen("rankingScreen"); });
+let clearConfirmTimer = null;
 $("clearLocalRankingButton").addEventListener("click", ()=>{
-  if(!confirm("Apagar suas melhores marcas deste aparelho?")) return;
+  const btn = $("clearLocalRankingButton");
+  if(!btn.classList.contains("confirming")){
+    btn.classList.add("confirming");
+    btn.textContent = "TEM CERTEZA? CLIQUE PARA APAGAR";
+    clearTimeout(clearConfirmTimer);
+    clearConfirmTimer = setTimeout(()=>{
+      btn.classList.remove("confirming");
+      btn.textContent = "APAGAR MINHAS MARCAS DESTE APARELHO";
+    }, 5000);
+    return;
+  }
+  clearTimeout(clearConfirmTimer);
+  btn.classList.remove("confirming");
+  btn.textContent = "APAGAR MINHAS MARCAS DESTE APARELHO";
   try{ localStorage.removeItem("metalquiz_ranking"); }catch(e){}
   renderRanking();
   toast("Marcas deste aparelho apagadas.");
