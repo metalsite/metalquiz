@@ -1,29 +1,29 @@
-// Banco de perguntas do Metal Quiz — 650 perguntas (130 por nível), expansão horária +10/hora sem limite desde 26/12/2026.
+// Banco de perguntas do Metal Quiz — 660 perguntas (132 por nível), expansão horária +10/hora sem limite desde 26/12/2026.
 export const LEVELS = [
  {
+  "description": "Clássicos de rock e metal que todo mundo conhece.",
   "level": 1,
-  "name": "Fã de Rock",
-  "description": "Clássicos de rock e metal que todo mundo conhece."
+  "name": "Fã de Rock"
  },
  {
+  "description": "Os gêneros principais do metal e do rock pesado.",
   "level": 2,
-  "name": "Headbanger",
-  "description": "Os gêneros principais do metal e do rock pesado."
+  "name": "Headbanger"
  },
  {
+  "description": "Cenas, subgêneros e territórios extremos.",
   "level": 3,
-  "name": "Underground",
-  "description": "Cenas, subgêneros e territórios extremos."
+  "name": "Underground"
  },
  {
+  "description": "Discografias, formações, selos e produtores.",
   "level": 4,
-  "name": "Arquivista",
-  "description": "Discografias, formações, selos e produtores."
+  "name": "Arquivista"
  },
  {
+  "description": "História, cultura e cenas do mundo inteiro.",
   "level": 5,
-  "name": "Mestre das Subculturas",
-  "description": "História, cultura e cenas do mundo inteiro."
+  "name": "Mestre das Subculturas"
  }
 ];
 export const QUESTIONS = [
@@ -1979,6 +1979,36 @@ export const QUESTIONS = [
 },
 {
  "a": [
+  "Love at First Sting",
+  "Crazy World",
+  "Blackout",
+  "Savage Amusement"
+ ],
+ "category": "Álbuns",
+ "correct": 1,
+ "explanation": "'Wind of Change' saiu em Crazy World (1990), álbum do Scorpions lançado na época da queda do Muro de Berlim.",
+ "genre": "Hard rock",
+ "id": "L1-131",
+ "level": 1,
+ "q": "'Wind of Change', balada famosa do Scorpions, pertence a qual álbum da banda?"
+},
+{
+ "a": [
+  "Trash",
+  "Hey Stoopid",
+  "Constrictor",
+  "Raise Your Fist and Yell"
+ ],
+ "category": "Álbuns",
+ "correct": 0,
+ "explanation": "'Poison' é a faixa de abertura de Trash (1989), álbum de sucesso de Alice Cooper.",
+ "genre": "Hard rock",
+ "id": "L1-132",
+ "level": 1,
+ "q": "'Poison', sucesso de Alice Cooper de 1989, pertence a qual álbum?"
+},
+{
+ "a": [
   "Judas Priest",
   "Saxon",
   "Iron Maiden",
@@ -3926,6 +3956,36 @@ export const QUESTIONS = [
  "id": "L2-130",
  "level": 2,
  "q": "O Sabaton, banda de power metal com letras sobre guerras históricas, veio de qual país?"
+},
+{
+ "a": [
+  "Corey Beaulieu",
+  "Paolo Gregoletto",
+  "Matt Heafy",
+  "Alex Bent"
+ ],
+ "category": "Músicos",
+ "correct": 2,
+ "explanation": "Matt Heafy é vocalista e guitarrista do Trivium desde a formação da banda, em Orlando.",
+ "genre": "Metalcore",
+ "id": "L2-131",
+ "level": 2,
+ "q": "Quem é o vocalista e guitarrista do Trivium, banda de álbuns como Ascendancy (2005)?"
+},
+{
+ "a": [
+  "Ben Gordon",
+  "Winston McCall",
+  "Jeff Ling",
+  "Jia O'Connor"
+ ],
+ "category": "Músicos",
+ "correct": 1,
+ "explanation": "Winston McCall é o vocalista do Parkway Drive, banda australiana de Byron Bay.",
+ "genre": "Metalcore",
+ "id": "L2-132",
+ "level": 2,
+ "q": "Quem é o vocalista do Parkway Drive, banda australiana de metalcore?"
 },
 {
  "a": [
@@ -5879,6 +5939,36 @@ export const QUESTIONS = [
 },
 {
  "a": [
+  "Dallas Toler-Wade",
+  "George Kollias",
+  "Karl Sanders",
+  "Dan Vadim Von"
+ ],
+ "category": "Músicos",
+ "correct": 2,
+ "explanation": "Karl Sanders fundou o Nile e é seu guitarrista e vocalista, com temática do Egito antigo.",
+ "genre": "Technical death metal",
+ "id": "L3-131",
+ "level": 3,
+ "q": "Quem fundou o Nile, banda de death metal técnico com temática do Egito antigo?"
+},
+{
+ "a": [
+  "Kevin Hufnagel",
+  "Colin Marston",
+  "Patrice Hamelin",
+  "Luc Lemay"
+ ],
+ "category": "Músicos",
+ "correct": 3,
+ "explanation": "Luc Lemay fundou o Gorguts no Canadá e é seu vocalista e guitarrista.",
+ "genre": "Technical death metal",
+ "id": "L3-132",
+ "level": 3,
+ "q": "Quem é o vocalista, guitarrista e fundador do Gorguts, banda canadense de death metal técnico?"
+},
+{
+ "a": [
   "1968",
   "1970",
   "1972",
@@ -7829,6 +7919,36 @@ export const QUESTIONS = [
 },
 {
  "a": [
+  "Cees Wessels",
+  "Monte Conner",
+  "Dino Cazares",
+  "Markus Staiger"
+ ],
+ "category": "Selos",
+ "correct": 0,
+ "explanation": "A Roadrunner Records foi fundada em 1980, na Holanda, por Cees Wessels.",
+ "genre": "Selos",
+ "id": "L4-131",
+ "level": 4,
+ "q": "Quem fundou a Roadrunner Records, selo histórico do metal, em 1980?"
+},
+{
+ "a": [
+  "Oliver Withöft",
+  "Robert Kampf",
+  "Thomas Jensen",
+  "Andy Farrow"
+ ],
+ "category": "Selos",
+ "correct": 1,
+ "explanation": "A Century Media foi fundada em 1988, em Dortmund, por Robert Kampf.",
+ "genre": "Selos",
+ "id": "L4-132",
+ "level": 4,
+ "q": "Quem fundou a Century Media, selo alemão de metal, em 1988?"
+},
+{
+ "a": [
   "Brighton",
   "Liverpool",
   "Blackpool",
@@ -9776,5 +9896,35 @@ export const QUESTIONS = [
  "id": "L5-130",
  "level": 5,
  "q": "O Party.San Open Air, festival underground de death e black metal, acontece em qual país?"
+},
+{
+ "a": [
+  "Gotemburgo",
+  "Malmö",
+  "Sölvesborg",
+  "Estocolmo"
+ ],
+ "category": "Festivais",
+ "correct": 2,
+ "explanation": "O Sweden Rock Festival acontece em Sölvesborg, no sul da Suécia, desde 1992.",
+ "genre": "Festivais e cultura",
+ "id": "L5-131",
+ "level": 5,
+ "q": "O Sweden Rock Festival, grande festival sueco de rock e metal, acontece em qual cidade?"
+},
+{
+ "a": [
+  "Autódromo de Nürburgring",
+  "Estádio Olímpico de Berlim",
+  "Parque Olímpico de Munique",
+  "Arena de Hamburgo"
+ ],
+ "category": "Festivais",
+ "correct": 0,
+ "explanation": "O Rock am Ring acontece no autódromo de Nürburgring, na Alemanha, desde 1985.",
+ "genre": "Festivais e cultura",
+ "id": "L5-132",
+ "level": 5,
+ "q": "O Rock am Ring, festival alemão criado em 1985, acontece em qual local?"
 }
 ];
