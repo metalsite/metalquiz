@@ -1,4 +1,4 @@
-// Banco de perguntas do Metal Quiz — 680 perguntas (136 por nível), expansão horária +10/hora sem limite desde 26/12/2026.
+// Banco de perguntas do Metal Quiz — 690 perguntas (138 por nível), expansão horária +10/hora sem limite desde 26/12/2026.
 export const LEVELS = [
  {
   "description": "Clássicos de rock e metal que todo mundo conhece.",
@@ -2069,6 +2069,36 @@ export const QUESTIONS = [
 },
 {
  "a": [
+  "The Heartbreakers",
+  "The Silver Bullet Band",
+  "The E Street Band",
+  "Crazy Horse"
+ ],
+ "category": "Bandas",
+ "correct": 0,
+ "explanation": "Tom Petty liderou os Heartbreakers, de clássicos como 'American Girl' e 'Refugee'.",
+ "genre": "Rock clássico",
+ "id": "L1-137",
+ "level": 1,
+ "q": "Tom Petty, de 'Free Fallin'', liderava qual banda de apoio?"
+},
+{
+ "a": [
+  "Reginald Dwight",
+  "Bernie Taupin",
+  "Declan MacManus",
+  "Gordon Sumner"
+ ],
+ "category": "Músicos",
+ "correct": 0,
+ "explanation": "Elton John nasceu Reginald Kenneth Dwight e adotou o nome artístico nos anos 1960.",
+ "genre": "Rock clássico",
+ "id": "L1-138",
+ "level": 1,
+ "q": "Qual é o nome de nascimento do cantor e pianista Elton John?"
+},
+{
+ "a": [
   "Judas Priest",
   "Saxon",
   "Iron Maiden",
@@ -4106,6 +4136,36 @@ export const QUESTIONS = [
  "id": "L2-136",
  "level": 2,
  "q": "Quem é o vocalista do Deftones, banda do álbum 'White Pony' (2000)?"
+},
+{
+ "a": [
+  "Matt Tuck",
+  "Oli Sykes",
+  "Sam Carter",
+  "Jesse Leach"
+ ],
+ "category": "Músicos",
+ "correct": 1,
+ "explanation": "Oliver 'Oli' Sykes é o vocalista e fundador do Bring Me the Horizon, de Sheffield.",
+ "genre": "Metalcore",
+ "id": "L2-137",
+ "level": 2,
+ "q": "Quem é o vocalista do Bring Me the Horizon, banda de 'Sempiternal' (2013)?"
+},
+{
+ "a": [
+  "Howard Jones",
+  "Randy Blythe",
+  "Sam Carter",
+  "Tim McIlrath"
+ ],
+ "category": "Músicos",
+ "correct": 2,
+ "explanation": "Sam Carter é o vocalista do Architects, banda britânica de metalcore de Brighton.",
+ "genre": "Metalcore",
+ "id": "L2-138",
+ "level": 2,
+ "q": "Quem canta no Architects, banda britânica autora de 'Holy Hell' (2018)?"
 },
 {
  "a": [
@@ -6149,6 +6209,36 @@ export const QUESTIONS = [
 },
 {
  "a": [
+  "Coreia do Sul",
+  "Japão",
+  "Taiwan",
+  "Tailândia"
+ ],
+ "category": "Cenas",
+ "correct": 1,
+ "explanation": "O Boris é um trio experimental japonês de Tóquio, nome tirado de uma música dos Melvins.",
+ "genre": "Drone / experimental",
+ "id": "L3-137",
+ "level": 3,
+ "q": "O Boris, trio experimental de 'Pink' (2005) e 'Akuma no Uta', vem de qual país?"
+},
+{
+ "a": [
+  "Nova Zelândia",
+  "Canadá",
+  "Austrália",
+  "África do Sul"
+ ],
+ "category": "Cenas",
+ "correct": 2,
+ "explanation": "O Ne Obliviscaris é de Melbourne, na Austrália, e mistura metal extremo com violino.",
+ "genre": "Metal extremo progressivo",
+ "id": "L3-138",
+ "level": 3,
+ "q": "O Ne Obliviscaris, banda extrema com violino de 'Portal of I' (2012), é de qual país?"
+},
+{
+ "a": [
   "1968",
   "1970",
   "1972",
@@ -8189,6 +8279,36 @@ export const QUESTIONS = [
 },
 {
  "a": [
+  "Storm Thorgerson",
+  "H. R. Giger",
+  "Derek Riggs",
+  "Ed Repka"
+ ],
+ "category": "Capas",
+ "correct": 1,
+ "explanation": "A arte de 'To Mega Therion' (1985), do Celtic Frost, é do artista suíço H. R. Giger.",
+ "genre": "Capas e arte",
+ "id": "L4-137",
+ "level": 4,
+ "q": "Qual artista suíço assinou a capa de 'To Mega Therion' (1985), do Celtic Frost?"
+},
+{
+ "a": [
+  "Rick Rubin",
+  "Ross Robinson",
+  "Terry Date",
+  "Butch Vig"
+ ],
+ "category": "Produtores",
+ "correct": 1,
+ "explanation": "Ross Robinson produziu a estreia do Slipknot (1999), assim como clássicos do Korn e do Limp Bizkit.",
+ "genre": "Produtores",
+ "id": "L4-138",
+ "level": 4,
+ "q": "Quem produziu o álbum de estreia do Slipknot, lançado em 1999?"
+},
+{
+ "a": [
   "Brighton",
   "Liverpool",
   "Blackpool",
@@ -10226,5 +10346,35 @@ export const QUESTIONS = [
  "id": "L5-136",
  "level": 5,
  "q": "Qual festival itinerante americano, criado em 1994 por Kevin Lyman, virou referência do punk e do hardcore?"
+},
+{
+ "a": [
+  "Metallica",
+  "Slipknot",
+  "Korn",
+  "Pantera"
+ ],
+ "category": "Festivais",
+ "correct": 1,
+ "explanation": "O Knotfest foi criado em 2012 pelo Slipknot como festival próprio da banda.",
+ "genre": "Festivais e cultura",
+ "id": "L5-137",
+ "level": 5,
+ "q": "O Knotfest, festival criado em 2012, é o evento oficial de qual banda americana?"
+},
+{
+ "a": [
+  "Perry Farrell",
+  "Dave Grohl",
+  "Billy Corgan",
+  "Trent Reznor"
+ ],
+ "category": "Festivais",
+ "correct": 0,
+ "explanation": "Perry Farrell, do Jane's Addiction, criou o Lollapalooza em 1991 como turnê de despedida da banda.",
+ "genre": "Festivais e cultura",
+ "id": "L5-138",
+ "level": 5,
+ "q": "Quem criou o festival Lollapalooza, lançado em 1991 nos Estados Unidos?"
 }
 ];
