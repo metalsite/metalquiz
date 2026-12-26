@@ -1,4 +1,4 @@
-// Banco de perguntas do Metal Quiz — 600 perguntas (120 por nível), incluindo as 23 do Death Metal Quiz original. Fase 2 concluída.
+// Banco de perguntas do Metal Quiz — 610 perguntas (122 por nível), expansão horária +10/hora sem limite desde 26/12/2026.
 export const LEVELS = [
  {
   "level": 1,
@@ -1829,6 +1829,36 @@ export const QUESTIONS = [
  },
  {
   "a": [
+   "...And Justice for All",
+   "Metallica (Black Album)",
+   "Load",
+   "Master of Puppets"
+  ],
+  "category": "Álbuns",
+  "correct": 1,
+  "explanation": "'Enter Sandman' abre o álbum homônimo do Metallica, de 1991, conhecido como Black Album.",
+  "genre": "Heavy metal clássico",
+  "level": 1,
+  "q": "A música 'Enter Sandman', do Metallica, faz parte de qual álbum de 1991?",
+  "id": "L1-121"
+ },
+ {
+  "a": [
+   "The Byrds",
+   "The Doors",
+   "Steppenwolf",
+   "Jefferson Airplane"
+  ],
+  "category": "Música",
+  "correct": 2,
+  "explanation": "'Born to Be Wild' (1968), do Steppenwolf, virou hino dos motoqueiros após o filme Easy Rider (1969).",
+  "genre": "Rock clássico",
+  "level": 1,
+  "q": "Qual banda gravou 'Born to Be Wild', hino dos motoqueiros eternizado no filme Easy Rider?",
+  "id": "L1-122"
+ },
+ {
+  "a": [
    "Judas Priest",
    "Saxon",
    "Iron Maiden",
@@ -3626,6 +3656,36 @@ export const QUESTIONS = [
   "level": 2,
   "q": "Qual álbum do Architects, de 2018, traz a faixa 'Doomsday'?",
   "id": "L2-120"
+ },
+ {
+  "a": [
+   "Suécia",
+   "França",
+   "Finlândia",
+   "Alemanha"
+  ],
+  "category": "Cenas regionais",
+  "correct": 1,
+  "explanation": "O Gojira surgiu em Bayonne, na França, liderado pelos irmãos Joe e Mario Duplantier.",
+  "genre": "Death metal",
+  "level": 2,
+  "q": "A banda Gojira, dos irmãos Duplantier, surgiu em qual país?",
+  "id": "L2-121"
+ },
+ {
+  "a": [
+   "Tobias Forge",
+   "Mikael Åkerfeldt",
+   "Johan Hegg",
+   "Anders Fridén"
+  ],
+  "category": "Artista",
+  "correct": 0,
+  "explanation": "Tobias Forge é o criador e vocalista do Ghost, interpretando os personagens Papa Emeritus.",
+  "genre": "Heavy Metal",
+  "level": 2,
+  "q": "Quem é o líder e vocalista por trás dos personagens Papa Emeritus, da banda Ghost?",
+  "id": "L2-122"
  },
  {
   "a": [
@@ -5429,6 +5489,36 @@ export const QUESTIONS = [
  },
  {
   "a": [
+   "Noruega",
+   "Suécia",
+   "Polônia",
+   "Ucrânia"
+  ],
+  "category": "Cenas regionais",
+  "correct": 2,
+  "explanation": "O Mgła é de Cracóvia, na Polônia, e se destacou com 'Exercises in Futility' (2015).",
+  "genre": "Black Metal",
+  "level": 3,
+  "q": "A banda de black metal Mgła, de 'Exercises in Futility' (2015), é de qual país?",
+  "id": "L3-121"
+ },
+ {
+  "a": [
+   "Japão",
+   "Indonésia",
+   "Malásia",
+   "Singapura"
+  ],
+  "category": "Cenas regionais",
+  "correct": 3,
+  "explanation": "O Wormrot é um trio de grindcore de Singapura, conhecido por 'Abuse' (2009) e 'Hiss' (2022).",
+  "genre": "Grindcore",
+  "level": 3,
+  "q": "O trio de grindcore Wormrot, de 'Abuse' (2009), vem de qual país asiático?",
+  "id": "L3-122"
+ },
+ {
+  "a": [
    "1968",
    "1970",
    "1972",
@@ -7229,6 +7319,36 @@ export const QUESTIONS = [
  },
  {
   "a": [
+   "H. R. Giger",
+   "Roger Dean",
+   "Storm Thorgerson",
+   "Derek Riggs"
+  ],
+  "category": "Capas",
+  "correct": 3,
+  "explanation": "Derek Riggs criou Eddie e pintou as capas clássicas do Iron Maiden nos anos 1980.",
+  "genre": "Heavy/NWOBHM",
+  "level": 4,
+  "q": "Qual artista criou Eddie, o mascote do Iron Maiden, e pintou as capas clássicas da banda nos anos 1980?",
+  "id": "L4-121"
+ },
+ {
+  "a": [
+   "Bob Rock",
+   "Flemming Rasmussen",
+   "Terry Date",
+   "Max Norman"
+  ],
+  "category": "Produção",
+  "correct": 1,
+  "explanation": "Flemming Rasmussen produziu 'Ride the Lightning', 'Master of Puppets' e '...And Justice for All' nos estúdios Sweet Silence, em Copenhague.",
+  "genre": "Thrash metal",
+  "level": 4,
+  "q": "Quem produziu 'Master of Puppets' (1986), do Metallica?",
+  "id": "L4-122"
+ },
+ {
+  "a": [
    "Brighton",
    "Liverpool",
    "Blackpool",
@@ -7483,18 +7603,18 @@ export const QUESTIONS = [
   "id": "L5-017"
  },
  {
-  "level": 5,
-  "genre": "Festivais",
-  "category": "História",
-  "q": "O Graspop Metal Meeting, um dos maiores festivais de metal da Europa, acontece em Dessel, em qual país?",
   "a": [
    "Holanda",
    "Bélgica",
    "Alemanha",
    "França"
   ],
+  "category": "História",
   "correct": 1,
   "explanation": "O Graspop Metal Meeting é realizado em Dessel, na Bélgica, desde 1996.",
+  "genre": "Festivais",
+  "level": 5,
+  "q": "O Graspop Metal Meeting, um dos maiores festivais de metal da Europa, acontece em Dessel, em qual país?",
   "id": "L5-018"
  },
  {
@@ -9026,5 +9146,35 @@ export const QUESTIONS = [
   "level": 5,
   "q": "Quem produziu Cabeça Dinossauro (1986), álbum dos Titãs com 'Polícia' e 'Bichos Escrotos'?",
   "id": "L5-120"
+ },
+ {
+  "a": [
+   "Los Angeles",
+   "Chicago",
+   "Nova York",
+   "Detroit"
+  ],
+  "category": "Locais",
+  "correct": 2,
+  "explanation": "O CBGB ficava no Bowery, em Manhattan, Nova York, e foi berço do punk de Ramones e Television até fechar em 2006.",
+  "genre": "Punk",
+  "level": 5,
+  "q": "O lendário clube CBGB, berço do punk rock, ficava em qual cidade?",
+  "id": "L5-121"
+ },
+ {
+  "a": [
+   "Num navio de cruzeiro",
+   "Num castelo medieval",
+   "Numa ilha deserta",
+   "Num deserto"
+  ],
+  "category": "Festivais",
+  "correct": 0,
+  "explanation": "O 70000 Tons of Metal acontece a bordo de um navio de cruzeiro que parte da Flórida rumo ao Caribe.",
+  "genre": "Festivais e cultura",
+  "level": 5,
+  "q": "O festival 70000 Tons of Metal acontece em qual tipo de local?",
+  "id": "L5-122"
  }
 ];
